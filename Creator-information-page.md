@@ -26,14 +26,14 @@ Table of contents
 5. The outside world - history since the third world war
 6. Saint Alancia's School for Girls
 7. Sapphory City
-   7a Lady Flower Estate
-   7b Honeypot Fields
-   7c Lady Gardens
-   7d The Red Light District
-   7e The Great Arena
-   7f The Royal Palace
-   7g Mount Pleasant
-   7h Kusankhana Hospital
+-   7a Lady Flower Estate
+-   7b Honeypot Fields
+-   7c Lady Gardens
+-   7d The Red Light District
+-   7e The Great Arena
+-   7f The Royal Palace
+-   7g Mount Pleasant
+-   7h Kusankhana Hospital
 8. Female Asexual Reproduction
 9. The Sapphorian economy
 10. The nobility
