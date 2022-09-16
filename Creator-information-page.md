@@ -1,4 +1,4 @@
-Welcome to the Sapphory wiki!
+# Welcome to the Sapphory wiki!
 
 **What this page is**
 
@@ -12,7 +12,7 @@ The page is not intended for general public consumption, unless you're a _seriou
 
 I will attempt to make the wiki as easy to navigate as possible, placing a full schema on this page for quick navigation.
 
-Requests for information
+**Requests for information**
 
 You can request information be added to this wiki by [emailing me](mailto:saintalancias@outlook.com) or joining [my Discord.](https://discord.gg/kmfkMFXZs2).
 
