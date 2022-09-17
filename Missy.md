@@ -1,0 +1,38 @@
+# Missy - Main Character
+
+_This article contains spoiler information on the main storyline._
+
+Missy is an 18-year-old schoolgirl and the protagonist of the game.  She is 5'9", 130lbs and has blonde hair and blue eyes.  Her cup size is 36C.  She is considered very attractive.  She is a Sapphorian, born through the process of Female Asexual Reproduction, and, like all Sapphorians, is a lesbian.  Her natal mother is Ezra and her progenitor mother is Renée.  
+
+Missy is a first year high school girl, attending Saint Alancia's School for Girls in Miss Paris's class.  Prior to this, she attended Sapphory City Central Middle School.  She is considered to be of above-average intelligence, but conceals this with ditziness and inattentiveness, which can sometimes land her in trouble.
+
+Family
+
+Missy has two mothers, Renée and Ezra.  She is an only child.  Both are wanted slavers on the run from the authorities.  Missy was convicted of helping them to flee the guards before they could be arrested and was placed with her current carer Karen as a punishment.
+
+**Early Life**
+
+Missy lived in Sapphory City with her mothers Ezra and Renée, attending school and having a normal life, all the while unaware that her mothers were operating an illegal slaving operation.  Her childhood was fairly idyllic, and she recalls that her mothers were strict, which is normal for Sapphorians, but also very loving towards her.  Renée informs Missy later on that her and her wife's entire reasoning for having a child was so that they would have someone to whom they could leave the fortune they had amassed.  She attended Mariana Primary School, then Sapphory City Central Middle School.
+
+When Missy was 17, the authorities managed to piece together enough information to realise that her mothers were slavers, and from that moment, Missy's life turned upside down.  The town guards raided their home in the early hours of the morning.  However, her mothers had a mole in their ranks who warned them it was coming, though not in enough time to escape.  They were forced to make use of an escape tunnel they had dug under the house for exactly this eventuality, but when the moment came, they had insufficient time to cover their tracks.  Their only option was to have Missy conceal the entrance from above in order to allow them to escape, figuring they would return for her later.
+
+Unfortunately, when the authorities found the tunnel, they worked out that Missy had aided her mothers' escape.  Missy was arrested and brought before the Sapphorian youth court where she was charged with aiding and abetting slavers.  Her advocate, Miss Tupp failed to convince the justices that she was unaware of her mothers' activities and had aided them out of a misguided belief that the women coming for them were "bad women" and not, in fact town guards.  Missy was found guilty on all counts and her sentence was to be placed in the care of Karen until her 25th birthday.  With her 18th birthday rapidly approaching, she would shortly be old enough for stripping, spanking and humiliation to be used to punish her, and Karen was empowered to use all of these methods, though strictly forbidden from going further.
+
+Missy was immediately moved into Karen's home, where the remainder of her 17th year gave her a brief respite before the real nightmare started.
+
+Home Life
+
+Missy lives in Lady Flower Estate with Karen and Stacey.  Both she and Stacey are prisoners, compelled to live under Karen's regime by court order.  The terms of Missy's sentence stipulate that she may not spend the night anywhere else more than once per month, and must be home by midnight each night.  Karen's own rules, which are absolute and not open to negotiation, require her to be home by 11.  Karen's only reason for imposing this rule was that this was the first number that came into her head, and she wanted to be even tougher than the court requred.
+
+Missy is regularly punished at home for even the most trivial - or even made up reasons.  Among the reasons given have been "wiggling her bottom in an overly-provocative manner" and being in the way when Karen entered a room.  Punishments range from being stripped naked and/or spanked, to being forced to stand (usually naked, but sometimes in her underwear if Karen is feeling charitable) at the naughty window - a large bay window at the front of the house which looks out onto Lady Flower Estate.  From here, her nude form can be seen from the outside.  She is made to stand with her legs apart and her hands on her head, unable to cover her modesty for several hours at a time.
+
+Missy's adopted sibling Stacey does not make her life any better, and the two have an antagonistic relationship (see her article.)
+
+Missy must complete a number of daily chores at home, risking punishment if she fails to do so in a timely manner.  Karen has been known to strip Missy naked for failing to do her chores quickly enough.
+
+Karen is forbidden by the court from forcing Missy to have sex with her, or perform any sort of sexual act or inciting her to do so.  She is constantly trying to find ways around this restriction.  She has been known to impose harsh punishments, then waive them in return for sexual favours, since nothing in the court's mandate prevents Missy from _willingly_ sleeping with or performing sexual favours for Karen.
+
+Saint Alancia's
+
+Missy is in her second term at Saint Alancia's.  During her first term, she was taught by Gladys Boceta, an elderly lady widely reviled amongst the school's cohort as a pervert who abused her position in order to strip and touch young women.  Miss Boceta left the school after Missy's first term due to ill health and was replaced by Eva Paris, a much younger and more vivacious woman.  Miss Paris is very strict and frequently punishes Missy for a variety of misbehaviours.  See her article for more information.
+
