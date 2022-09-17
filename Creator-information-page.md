@@ -16,24 +16,47 @@ I will attempt to make the wiki as easy to navigate as possible, placing a full 
 
 You can request information be added to this wiki by [emailing me](mailto:saintalancias@outlook.com) or joining [my Discord.](https://discord.gg/kmfkMFXZs2).
 
+***
+
 Table of contents
 
-0. Information page (you are here.)
-1. [The island of Sapphory - Geographical and topographical information](https://github.com/TrinianGames/Sapphory/wiki/Island-of-Sapphory)
-2. The complete history of Sapphory
-3. The founding mothers and their influence on Sapphorian culture
-4. Sapphorian laws and customs
-5. The outside world - history since the third world war
-6. Saint Alancia's School for Girls
-7. Sapphory City
--   7a Lady Flower Estate
--   7b Honeypot Fields
--   7c Lady Gardens
--   7d The Red Light District
--   7e The Great Arena
--   7f The Royal Palace
--   7g Mount Pleasant
--   7h Kusankhana Hospital
-8. Female Asexual Reproduction
-9. The Sapphorian economy
-10. The nobility
+Information page (you are here.)
+
+[The island of Sapphory - Geographical and topographical information](https://github.com/TrinianGames/Sapphory/wiki/Island-of-Sapphory)
+
+[Missy](Missy)
+
+The complete history of Sapphory
+
+The founding mothers and their influence on Sapphorian culture
+
+Sapphorian laws and customs
+
+The outside world - history since the third world war
+
+Saint Alancia's School for Girls
+
+Sapphory City
+
+Lady Flower Estate
+
+Honeypot Fields
+
+Lady Gardens
+
+The Red Light District
+
+The Great Arena
+
+The Royal Palace
+
+Mount Pleasant
+
+Kusankhana Hospital
+
+Female Asexual Reproduction
+
+The Sapphorian economy
+
+The nobility
+
