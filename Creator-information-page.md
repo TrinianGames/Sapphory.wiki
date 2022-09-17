@@ -26,7 +26,7 @@ Information page (you are here.)
 
 [Missy](Missy)
 
-The complete history of Sapphory
+[The Complete History of Sapphory](The-complete-History-of-Sapphory)
 
 The founding mothers and their influence on Sapphorian culture
 
