@@ -19,7 +19,7 @@ You can request information be added to this wiki by [emailing me](mailto:sainta
 Table of contents
 
 0. Information page (you are here.)
-1. The island of Sapphory - Geographical and topographical information
+[1. The island of Sapphory - Geographical and topographical information](https://github.com/TrinianGames/Sapphory/wiki/Island-of-Sapphory)
 2. The complete history of Sapphory
 3. The founding mothers and their influence on Sapphorian culture
 4. Sapphorian laws and customs
