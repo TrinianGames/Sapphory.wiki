@@ -6,11 +6,11 @@ Missy is an 18-year-old schoolgirl and the protagonist of the game.  She is 5'9"
 
 Missy is a first year high school girl, attending Saint Alancia's School for Girls in Miss Paris's class.  Prior to this, she attended Sapphory City Central Middle School.  She is considered to be of above-average intelligence, but conceals this with ditziness and inattentiveness, which can sometimes land her in trouble.
 
-Family
+### Family
 
 Missy has two mothers, Renée and Ezra.  She is an only child.  Both are wanted slavers on the run from the authorities.  Missy was convicted of helping them to flee the guards before they could be arrested and was placed with her current carer Karen as a punishment.
 
-**Early Life**
+### Early Life
 
 Missy lived in Sapphory City with her mothers Ezra and Renée, attending school and having a normal life, all the while unaware that her mothers were operating an illegal slaving operation.  Her childhood was fairly idyllic, and she recalls that her mothers were strict, which is normal for Sapphorians, but also very loving towards her.  Renée informs Missy later on that her and her wife's entire reasoning for having a child was so that they would have someone to whom they could leave the fortune they had amassed.  She attended Mariana Primary School, then Sapphory City Central Middle School.
 
@@ -20,7 +20,7 @@ Unfortunately, when the authorities found the tunnel, they worked out that Missy
 
 Missy was immediately moved into Karen's home, where the remainder of her 17th year gave her a brief respite before the real nightmare started.
 
-Home Life
+### Home Life
 
 Missy lives in Lady Flower Estate with Karen and Stacey.  Both she and Stacey are prisoners, compelled to live under Karen's regime by court order.  The terms of Missy's sentence stipulate that she may not spend the night anywhere else more than once per month, and must be home by midnight each night.  Karen's own rules, which are absolute and not open to negotiation, require her to be home by 11.  Karen's only reason for imposing this rule was that this was the first number that came into her head, and she wanted to be even tougher than the court requred.
 
@@ -32,7 +32,7 @@ Missy must complete a number of daily chores at home, risking punishment if she 
 
 Karen is forbidden by the court from forcing Missy to have sex with her, or perform any sort of sexual act or inciting her to do so.  She is constantly trying to find ways around this restriction.  She has been known to impose harsh punishments, then waive them in return for sexual favours, since nothing in the court's mandate prevents Missy from _willingly_ sleeping with or performing sexual favours for Karen.
 
-Saint Alancia's
+### Saint Alancia's
 
 Missy is in her second term at Saint Alancia's.  During her first term, she was taught by Gladys Boceta, an elderly lady widely reviled amongst the school's cohort as a pervert who abused her position in order to strip and touch young women.  Miss Boceta left the school after Missy's first term due to ill health and was replaced by Eva Paris, a much younger and more vivacious woman.  Miss Paris is very strict and frequently punishes Missy for a variety of misbehaviours.  See her article for more information.
 
