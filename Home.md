@@ -34,6 +34,10 @@ The nobility<br>
 [Missy](Missy-(Character))<br>
 [Abbie](Abbie)<br>
 [Jessica](Jessica)<br>
+[Poppy](Poppy)<br>
+<br>
+[The Bad Girls](Bad-Girls)
+[The Popular Girls](Popular-Girls)
 
 **Game Locations**<br>
 [Saint Alancia's School for Girls](Saint-Alancia's)<br>
