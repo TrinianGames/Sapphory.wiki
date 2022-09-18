@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Rebecca Bonita, known to her friends as Becky, is an 18-year-old schoolgirl attending [Saint Alancia's](Saint-Alancia's) where she is in first year.  She lives in [Lady Gardens](Lady-Gardens) and is a member of the [Popular Girls](Popular-Girls).  She is elegant and attractive, with brown eyes and hair which she wears in a ponytail.  Despite her high status at school, she is kind and friendly to Missy, and while somewhat aloof has not let her popularity go to her head.  Becky is genuinely loved by other members of her class, whereas other popular girls are simply feared.
