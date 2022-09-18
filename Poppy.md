@@ -1,3 +1,3 @@
 _This article is a stub.  It will be expanded in the future._
 
-Poppy is a 22-year-old schoolgirl attending [Saint Alancia's](Saint-Alancia's) school where she is in fourth year.  She is a member of the [Bad Girls](Bad-Girls) and, as one of the oldest and easily the toughest, their de-facto leader.  She has mousey brown hair, grey-green eyes and is tall and powerfully built.  She is exceptionally cruel and capricious, and scares even the popular girls.
+Poppy is a 22-year-old schoolgirl attending [Saint Alancia's](Saint-Alancia's) school where she is in fourth year.  She is a member of the [Bad Girls](Bad-Girls) and, as one of the oldest and easily the toughest, their de-facto leader.  She has mousey brown hair, grey-green eyes and is tall and powerfully built.  She is exceptionally cruel and capricious, and scares even the [popular girls](Popular-Girls).
