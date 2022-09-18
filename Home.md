@@ -47,7 +47,7 @@ The nobility<br>
 [Lady Gardens](Lady-Gardens)<br>
 [The Red Light District](The-Red-Light-District)<br>
 [The Great Arena](The-Great-Arena)<br>
-The Royal Palace<br>
+[The Royal Palace](The-Royal-Palace)<br>
 Mount Pleasant<br>
 Kusankhana Hospital<br>
 
