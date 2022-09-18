@@ -1,5 +1,3 @@
-# The complete History of Sapphory
-
 _This article is incomplete.  It will be expanded in the future._
 
 ### Discovery
