@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Missy is a 2021 video game created by Trinian Games.  It is in early access.  The game follows the life of the title character [Missy](Missy-(Character)) as she goes about her life in [Sapphory](Island-of-Sapphory).  It is an adult title, with themes centered around lesbians, humiliation, domination and submission, public nudity (ENF) and slavery.
