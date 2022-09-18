@@ -36,6 +36,10 @@ The Nobility<br>
 [Abbie](Abbie)<br>
 [Jessica](Jessica)<br>
 [Poppy](Poppy)<br>
+[Miss Paris](Eva-Paris)
+<br>
+[Renée](Renee)
+[Ezra](Ezra)
 <br>
 [The Bad Girls](Bad-Girls)<br>
 [The Popular Girls](Popular-Girls)
