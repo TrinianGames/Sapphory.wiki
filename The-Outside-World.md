@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+"The outside world" refers to everything on planet Earth that is not part of the [Sapphorian Archipelago](Island-of-Sapphory) and its territorial waters.  It is sometimes also referred to as the World of Men, despite being a roughly 50/50 mix of men and women.  It is described as a largely lawless wasteland, in which men and women live among post-apocalyptic ruins.  Sapphory has little official formal contact with it, though the port-city of [Fivaviana](Fivaviana) does a significant amount of trade with several ports on the outside.  Immigration is low-level and a largely one-way process, with a few hundred women a year seeking to enter Sapphory and only a handful trying to leave.
