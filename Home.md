@@ -28,7 +28,8 @@ Sapphorian laws and customs<br>
 The outside world - history since the third world war<br>
 Female Asexual Reproduction<br>
 The Sapphorian economy<br>
-The nobility<br>
+[Princess Selina III](Princess-Selina)<br>
+The Nobility<br>
 
 **Character information**<br>
 [Missy](Missy-(Character))<br>
