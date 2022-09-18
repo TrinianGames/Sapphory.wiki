@@ -4,7 +4,7 @@ Saint Alancia's School for Girls is a High School in central [Sapphory City](Sap
 
 ### Etymology
 
-Saint Alancia's is named after Founding Mother Alancia, who is credited with bringing universal education to Sapphory.
+Saint Alancia's is named after Founding Mother Alancia, who is credited with bringing universal education to [Sapphory](Island-of-Sapphory).
 
 ### Curriculum and Ethos
 
