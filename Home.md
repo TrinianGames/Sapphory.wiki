@@ -54,7 +54,7 @@ The Nobility<br>
 [The Great Arena](The-Great-Arena)<br>
 [The Royal Palace](The-Royal-Palace)<br>
 [Mount Pleasant](Mount-Pleasant)<br>
-Kusankhana Hospital<br>
+[Kusankhana Hospital](Kusankhana-Hospital)<br>
 [Fivaviana](Fivaviana)<br>
 
 
