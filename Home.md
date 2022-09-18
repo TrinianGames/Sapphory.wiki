@@ -18,6 +18,12 @@ I will attempt to make the wiki as easy to navigate as possible, placing a full 
 
 You can request information be added to this wiki by [emailing me](mailto:saintalancias@outlook.com) or joining [my Discord.](https://discord.gg/kmfkMFXZs2).
 
+**Oh, and one last thing...**
+
+I **LOVE** seeing your fan-made content!  It brings me great joy to see my world come alive to the extent that it inspires others to create works in it, and I have created this resource to help you to do so.  Please remember to send me links to your work so that I can see it for myself!
+
+Trinian.
+
 ***
 
 Table of contents
