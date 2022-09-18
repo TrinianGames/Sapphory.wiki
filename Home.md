@@ -53,7 +53,7 @@ The Nobility<br>
 [The Red Light District](The-Red-Light-District)<br>
 [The Great Arena](The-Great-Arena)<br>
 [The Royal Palace](The-Royal-Palace)<br>
-[Mount Pleasant](Mount Pleasant)<br>
+[Mount Pleasant](Mount-Pleasant)<br>
 Kusankhana Hospital<br>
 [Fivaviana](Fivaviana)<br>
 
