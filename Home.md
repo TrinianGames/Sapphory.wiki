@@ -38,9 +38,6 @@ The Nobility<br>
 [Lola](Lola)<br>
 [Miss Paris](Eva-Paris)<br>
 <br>
-[Renée](Renee)<br>
-[Ezra](Ezra)<br>
-<br>
 **[The Bad Girls](Bad-Girls)<br>**
 [Jessica](Jessica)<br>
 [Poppy](Poppy)<br>
@@ -49,13 +46,16 @@ The Nobility<br>
 [Chantelle](Chantelle)<br>
 <br>
 **[The Popular Girls](Popular-Girls)<br>**
-Becky<br>
+[Becky](Becky)<br>
 Megan<br>
 Sherry<br>
 Malia<br>
 Melanie<br>
 Ruby<br>
 Jennifer<br>
+<br>
+[Renée](Renee)<br>
+[Ezra](Ezra)<br>
 <br>
 **Game Locations**<br>
 [Saint Alancia's School for Girls](Saint-Alancia's)<br>
