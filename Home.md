@@ -30,8 +30,8 @@ The outside world - history since the third world war<br>
 [Saint Alancia's School for Girls](Saint-Alancia's)<br>
 [Sapphory City](Sapphory-City)<br>
 [Lady Flower Estate](Lady-Flower-Estate)<br>
-Honeypot Fields<br>
-Lady Gardens<br>
+[Honeypot Fields](Honeypot-Fields)<br>
+[Lady Gardens](Lady-Gardens)<br>
 The Red Light District<br>
 The Great Arena<br>
 The Royal Palace<br>
