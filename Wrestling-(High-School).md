@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+High School Wrestling is a sport popular at Sapphorian schools.  It differs slightly from the contests seen at [The Great Arena](The-Great-Arena) and its offshoots, in that schoolgirls are not expected (or allowed) to strip one another's clothing as part of the fight.  Instead, combatants must force their opponent to submit either using a submission hold, by tickling her or (usually) both.
