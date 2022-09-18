@@ -70,5 +70,6 @@ Jennifer<br>
 [Kusankhana Hospital](Kusankhana-Hospital)<br>
 [Fivaviana](Fivaviana)<br>
 
-
+**Misc. Game Concepts**<br>
+[Uniform Inspection](Uniform-Inspection)<br>
 
