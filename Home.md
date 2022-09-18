@@ -36,7 +36,7 @@ The nobility<br>
 [Jessica](Jessica)<br>
 [Poppy](Poppy)<br>
 <br>
-[The Bad Girls](Bad-Girls)
+[The Bad Girls](Bad-Girls)<br>
 [The Popular Girls](Popular-Girls)
 
 **Game Locations**<br>
