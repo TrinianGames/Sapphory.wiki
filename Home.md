@@ -36,6 +36,7 @@ The Nobility<br>
 [Missy](Missy-(Character))<br>
 [Abbie](Abbie)<br>
 [Jessica](Jessica)<br>
+[Lola](Lola)<br>
 [Poppy](Poppy)<br>
 [Miss Paris](Eva-Paris)<br>
 <br>
