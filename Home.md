@@ -30,6 +30,7 @@ Sapphorian laws and customs<br>
 The Sapphorian economy<br>
 [Princess Selina III](Princess-Selina)<br>
 The Nobility<br>
+[Homo Sapphorians](Homo-sapphorians)<br>
 
 **Character information**<br>
 [Missy](Missy-(Character))<br>
