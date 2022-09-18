@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Chantelle is an 18-year-old schoolgirl who is in first year at [Saint Alancia's](Saint-Alancia's).  She has green eyes and wears her dark hair in twin ponytails.  She is a member of the [Bad Girls](Bad-Girls) and lives in [The Red Light District](The-Red-Light-District) because both of her mothers work as lap dancers at Cervexa Club.  She is worried that she will end up following in their footsteps.
