@@ -18,4 +18,4 @@ The Saint Alancia's Uniform is a plain white blouse with a plunging neckline and
 
 ### Discipline
 
-Like all Sapphorian High Schools, Saint Alancia's uses a number of disciplinary methods which violate human rights and dignity, concepts which no longer exist in Sapphory.  Common punishments include being stripped, either to one's underwear or completely naked and being displayed, either to the class, in a corridor or on the punishment plinth.  Girls can also be spanked, 
+Like all Sapphorian High Schools, Saint Alancia's uses a number of disciplinary methods which violate human rights and dignity, concepts which no longer exist in Sapphory.  Common punishments include being stripped, either to one's underwear or completely naked and being displayed, either to the class, in a corridor or on the punishment plinth.  Girls can also be spanked, made to assume and hold humiliating poses and in extreme cases even bound or made to wear a "punishment outfit" - a thin, sheer dress bearing the words "naughty girl" which leaves nothing to the imagination.
