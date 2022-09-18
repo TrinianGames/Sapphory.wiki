@@ -44,12 +44,19 @@ The Nobility<br>
 **[The Bad Girls](Bad-Girls)<br>**
 [Jessica](Jessica)<br>
 [Poppy](Poppy)<br>
-[Emma](Emma)
-[Vicky](Vicky)
-[Chantelle](Chantelle)
+[Emma](Emma)<br>
+[Vicky](Vicky)<br>
+[Chantelle](Chantelle)<br>
 <br>
-[The Popular Girls](Popular-Girls)<br>
-
+**[The Popular Girls](Popular-Girls)<br>**
+Becky<br>
+Megan<br>
+Sherry<br>
+Malia<br>
+Melanie<br>
+Ruby<br>
+Jennifer<br>
+<br>
 **Game Locations**<br>
 [Saint Alancia's School for Girls](Saint-Alancia's)<br>
 [Sapphory City](Sapphory-City)<br>
