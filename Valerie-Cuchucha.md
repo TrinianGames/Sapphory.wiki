@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Miss Valerie Cuchucha is the fourth year teacher at [Saint Alancia's](Saint-Alancia's).  She is 41 years old, tall and dusky, being of latin descent, with black hair and dark eyes.  She is elegant and very beautiful.  She is an unrelenting disciplinarian, and girls joining her class after spending a year with the relatively relaxed [Miss Pupusa](Stephanie-Pupusa) often receive something of a culture shock.  She is very keen on sports and heads up most of the school's sporting programs, including [after-school wrestling](Wrestling-(High-School)).
