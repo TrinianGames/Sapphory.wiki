@@ -36,7 +36,9 @@ The Nobility<br>
 [Missy](Missy-(Character))<br>
 [Abbie](Abbie)<br>
 [Lola](Lola)<br>
+<br>
 [Miss Paris](Eva-Paris)<br>
+[Miss Cuchucha](Valerie-Cuchucha)
 <br>
 **[The Bad Girls](Bad-Girls)<br>**
 [Jessica](Jessica)<br>
