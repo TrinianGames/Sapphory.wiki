@@ -6,7 +6,7 @@ This page is intended to provide in-depth information for creators writing fan-m
 
 **What this page is not**
 
-The page is not intended for general public consumption, unless you're a _serious_ lore buff interested in the most in-depth aspects of the world of Missy.  I will not be attempting to make it sexy, funny or entertaining, as that is not its purpose.
+The page is not intended for general public consumption, unless you're a _serious_ lore buff interested in the most in-depth aspects of the world of Missy.  I will not be attempting to make it sexy, funny or even entertaining, as that is not its purpose.  It is a dry description of the inner-workings of my fictional world to aid fan authors.
 
 **Using this wiki**
 
