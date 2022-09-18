@@ -28,28 +28,16 @@ The founding mothers and their influence on Sapphorian culture<br>
 Sapphorian laws and customs<br>
 The outside world - history since the third world war<br>
 [Saint Alancia's School for Girls](Saint-Alancia's)<br>
-
-[Sapphory City](Sapphory-City)
-
-Lady Flower Estate
-
-Honeypot Fields
-
-Lady Gardens
-
-The Red Light District
-
-The Great Arena
-
-The Royal Palace
-
-Mount Pleasant
-
-Kusankhana Hospital
-
-Female Asexual Reproduction
-
-The Sapphorian economy
-
-The nobility
+[Sapphory City](Sapphory-City)<br>
+Lady Flower Estate<br>
+Honeypot Fields<br>
+Lady Gardens<br>
+The Red Light District<br>
+The Great Arena<br>
+The Royal Palace<br>
+Mount Pleasant<br>
+Kusankhana Hospital<br>
+Female Asexual Reproduction<br>
+The Sapphorian economy<br>
+The nobility<br>
 
