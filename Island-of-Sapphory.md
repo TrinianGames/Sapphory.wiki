@@ -1,5 +1,3 @@
-# The Island of Sapphory
-
 Location: Central Pacific Ocean<br>
 Discovered: SY 0<br>
 Discoverers: The Founding Mothers.<br>
