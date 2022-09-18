@@ -20,21 +20,14 @@ You can request information be added to this wiki by [emailing me](mailto:sainta
 
 Table of contents
 
-Information page (you are here.)
-
-[The island of Sapphory - Geographical and topographical information](https://github.com/TrinianGames/Sapphory/wiki/Island-of-Sapphory)
-
-[Missy](Missy)
-
-[The Complete History of Sapphory](The-complete-History-of-Sapphory)
-
-The founding mothers and their influence on Sapphorian culture
-
-Sapphorian laws and customs
-
-The outside world - history since the third world war
-
-Saint Alancia's School for Girls
+Information page (you are here.)<br>
+[The island of Sapphory - Geographical and topographical information](https://github.com/TrinianGames/Sapphory/wiki/Island-of-Sapphory)<br>
+[Missy](Missy)<br>
+[The Complete History of Sapphory](The-complete-History-of-Sapphory)<br>
+The founding mothers and their influence on Sapphorian culture<br>
+Sapphorian laws and customs<br>
+The outside world - history since the third world war<br>
+[Saint Alancia's School for Girls](Saint-Alancia's)<br>
 
 [Sapphory City](Sapphory-City)
 
