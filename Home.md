@@ -32,7 +32,8 @@ The nobility<br>
 
 **Character information**<br>
 [Missy](Missy-(Character))<br>
-
+[Abbie](Abbie)<br>
+[Jessica](Jessica)<br>
 
 **Game Locations**<br>
 [Saint Alancia's School for Girls](Saint-Alancia's)<br>
