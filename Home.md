@@ -2,7 +2,7 @@
 
 **What this page is**
 
-This page is intended to provide in-depth information for creators writing fan-made content for the world of Sapphory.  You can use it to find information on whatever subject you are writing about, to ensure that your work is consistent with the canon of the Missy universe.  It will grow and expand over time as I add more content.
+This page is intended to provide in-depth information for creators writing fan-made content for the world of Sapphory.  You can use it to find information on whatever subject you are writing about, to ensure that your work is consistent with the canon of the [Missy](Missy-(Game)) universe.  It will grow and expand over time as I add more content.
 
 **What this page is not**
 
