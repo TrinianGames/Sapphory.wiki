@@ -25,7 +25,7 @@ Table of contents
 [The Complete History of Sapphory](The-Complete-History-of-Sapphory)<br>
 [The Founding Mothers](The-Founding-Mothers)<br>
 Sapphorian laws and customs<br>
-The outside world - history since the third world war<br>
+[The Outside World](The-Outside-World)<br>
 [Female Asexual Reprodution](Female-Asexual-Reproduction)<br>
 The Sapphorian economy<br>
 [Princess Selina III](Princess-Selina)<br>
