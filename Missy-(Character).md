@@ -1,5 +1,4 @@
 _This article contains spoiler information on the main storyline._<br>
-_This article is a stub.  It will be expanded in the future._
 
 Missy is an 18-year-old schoolgirl and the protagonist of the game.  She is 5'9", 130lbs and has blonde hair and blue eyes.  Her cup size is 36C.  She is considered very attractive.  She is a Sapphorian, born through the process of Female Asexual Reproduction, and, like all Sapphorians, is a lesbian.  Her natal mother is Ezra and her progenitor mother is Renée.  
 
