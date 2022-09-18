@@ -23,7 +23,7 @@ Table of contents
 Information page (you are here.)<br>
 [The island of Sapphory - Geographical and topographical information](https://github.com/TrinianGames/Sapphory/wiki/Island-of-Sapphory)<br>
 [Missy](Missy-(Character))<br>
-[The Complete History of Sapphory](The-complete-History-of-Sapphory)<br>
+[The Complete History of Sapphory](The-Complete-History-of-Sapphory)<br>
 The founding mothers and their influence on Sapphorian culture<br>
 Sapphorian laws and customs<br>
 The outside world - history since the third world war<br>
