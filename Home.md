@@ -26,7 +26,7 @@ Table of contents
 [The Founding Mothers](The-Founding-Mothers)<br>
 Sapphorian laws and customs<br>
 The outside world - history since the third world war<br>
-Female Asexual Reproduction<br>
+[Female Asexual Reprodution](Female-Asexual-Reproduction)<br>
 The Sapphorian economy<br>
 [Princess Selina III](Princess-Selina)<br>
 The Nobility<br>
