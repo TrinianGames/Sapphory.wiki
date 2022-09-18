@@ -38,7 +38,7 @@ The Nobility<br>
 [Lola](Lola)<br>
 <br>
 [Miss Paris](Eva-Paris)<br>
-[Miss Cuchucha](Valerie-Cuchucha)
+[Miss Cuchucha](Valerie-Cuchucha)<br>
 <br>
 **[The Bad Girls](Bad-Girls)<br>**
 [Jessica](Jessica)<br>
