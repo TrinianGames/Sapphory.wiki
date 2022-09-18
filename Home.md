@@ -20,24 +20,32 @@ You can request information be added to this wiki by [emailing me](mailto:sainta
 
 Table of contents
 
-Information page (you are here.)<br>
-[The island of Sapphory - Geographical and topographical information](https://github.com/TrinianGames/Sapphory/wiki/Island-of-Sapphory)<br>
-[Missy](Missy-(Character))<br>
+**World information**<br>
+[The island of Sapphory](Island-of-Sapphory)<br>
 [The Complete History of Sapphory](The-Complete-History-of-Sapphory)<br>
-The founding mothers and their influence on Sapphorian culture<br>
+[The Founding Mothers](The-Founding-Mothers)<br>
 Sapphorian laws and customs<br>
 The outside world - history since the third world war<br>
+Female Asexual Reproduction<br>
+The Sapphorian economy<br>
+The nobility<br>
+
+**Character information**<br>
+[Missy](Missy-(Character))<br>
+
+
+**Game Locations**<br>
 [Saint Alancia's School for Girls](Saint-Alancia's)<br>
 [Sapphory City](Sapphory-City)<br>
 [Lady Flower Estate](Lady-Flower-Estate)<br>
 [Honeypot Fields](Honeypot-Fields)<br>
 [Lady Gardens](Lady-Gardens)<br>
 [The Red Light District](The-Red-Light-District)<br>
-The Great Arena<br>
+[The Great Arena](The-Great-Arena)<br>
 The Royal Palace<br>
 Mount Pleasant<br>
 Kusankhana Hospital<br>
-Female Asexual Reproduction<br>
-The Sapphorian economy<br>
-The nobility<br>
+
+
+
 
