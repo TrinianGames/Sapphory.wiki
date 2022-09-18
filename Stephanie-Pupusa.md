@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Miss Stephanie Pupusa is the third year teacher at [Saint Alancia's](Saint-Alancia's).  She is 34 years old, has blonde hair and brown eyes and is diminutive and friendly, giving her a cute sort of quality.  She is a favourite among girls at the school as she is far more fair with them than her peers, being more willing to investigate squabbles and punish the guilty party rather than just punish everyone.  This has made girls mistake her for a soft touch, which they later discover to their cost that she is not.  She lives in [Honeypot Fields](Honeypot-Fields) and describes herself as a country girl.
