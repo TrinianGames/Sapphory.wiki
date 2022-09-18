@@ -1,4 +1,4 @@
-# Missy - Main Character
+# Missy
 
 _This article contains spoiler information on the main storyline._
 
