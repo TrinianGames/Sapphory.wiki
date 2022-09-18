@@ -4,3 +4,5 @@ Honeypot Fields is a neighbourhood in [Sapphory City](Sapphory-City).  Located i
 
 ### Trivia
 Like all of the residential estates in the game, its name is a euphamism for female genitalia.
+
+In the early versions of the game, it was named "Honeypot Estate."  This was changed to add a greater diversity to the names of the residential areas and accentuate its more rural feel.
