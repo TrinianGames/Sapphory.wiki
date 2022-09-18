@@ -36,7 +36,7 @@ The outside world - history since the third world war
 
 Saint Alancia's School for Girls
 
-Sapphory City
+[Sapphory City](Sapphory-City)
 
 Lady Flower Estate
 
