@@ -1,5 +1,3 @@
-# Saint Alancia's School for Girls
-
 _This article is a stub.  It will be expanded in the future._
 
 Saint Alancia's School for Girls is a High School in central [Sapphory City](Sapphory-City).  Its cohort are 18-23.  It is considered the best high school in Sapphory City.
