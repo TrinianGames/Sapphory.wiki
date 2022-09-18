@@ -38,13 +38,15 @@ When the families realised this, they swiftly moved to popularise the notion tha
 
 With the band-aid ripped off, the Sapphorian citizenry quickly fell in behind their new ruler.  Propaganda of the time depicted Isabella standing alone, shielding Sapphory against the fury of the world of men, urging all loyal Sapphorians to support her.  The overwhelming majority did.  As per the agreement they'd made in secret, the other families were all given noble status, and allowed to administer their various territories as non-sovereign duchies under the rule of the Queen.
 
-### The First Era
+## The First Era
 
-With the Queen crowned, what has come to be known as the first era of Sapphory began.  The whole island had now been claimed and the major cities were growing quickly.  The population stood at around 15,000,000 by the tenth anniversary of the island's discovery, when the Queen and Founding Mothers led a week-long celebration.  It was also at around this time that Founding Mother Kusankhana unveiled Female Asexual Reproduction - an amazing new technology that completely obviated the need for male genetic material.  Up until this point, the Sapphorians had imported sperm from the outside world in order to conceive children, the technology to control the sex of the fetus having already existed for some time.
+With the Queen crowned, what has come to be known as the first era of Sapphory began.  The whole island had now been claimed and the major cities were growing quickly.  The population stood at around 15,000,000 by the tenth anniversary of the island's discovery, when the Queen and Founding Mothers led a week-long celebration.  It was also at around this time that Founding Mother Kusankhana unveiled [Female Asexual Reprodution](Female-Asexual-Reproduction) - an amazing new technology that completely obviated the need for male genetic material.  Up until this point, the Sapphorians had imported sperm from the outside world in order to conceive children, the technology to control the sex of the fetus having already existed for some time.
 
 These triumphs, together with the relentless propaganda urging Sapphorian Unity had managed to paper over the problems in Okonrin for some time, but those resentments continued to bubble away under the surface, and the new Queen and her courtiers began to work out what should be done about it.  However, the next major event in the country's history was the unexpected death of Founding Mother Mara, and Sapphory entered a period of mourning while the Royals, the Okonrin separatists and Sapphory's enemies in the outside world all plotted their next moves.
 
 The Third World War
+
+The Okinrin Uprising
 
 The Second Era
 
