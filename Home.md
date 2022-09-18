@@ -26,7 +26,7 @@ Trinian.
 
 ***
 
-Table of contents
+# Table of contents
 
 **World information**<br>
 [The island of Sapphory](Island-of-Sapphory)<br>
