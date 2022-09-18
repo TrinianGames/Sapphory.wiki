@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+The Red Light District is the name given to an area of [Sapphory City](Sapphory-City)'s commercial district which has fallen into disrepair and ill-repute.  It is the home of a number of strip clubs, brothels and wrestling pits.  The area's focus on the sex trade has created a self-reinforcing cobbler street effect, resulting in most of the city's vice and sex-related businesses being drawn there.  It is located between [Lady Flower Estate](Lady-Flower-Estate) and the Great Arena.
