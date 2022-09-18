@@ -36,13 +36,13 @@ The Nobility<br>
 [Abbie](Abbie)<br>
 [Jessica](Jessica)<br>
 [Poppy](Poppy)<br>
-[Miss Paris](Eva-Paris)
+[Miss Paris](Eva-Paris)<br>
 <br>
-[Renée](Renee)
-[Ezra](Ezra)
+[Renée](Renee)<br>
+[Ezra](Ezra)<br>
 <br>
 [The Bad Girls](Bad-Girls)<br>
-[The Popular Girls](Popular-Girls)
+[The Popular Girls](Popular-Girls)<br>
 
 **Game Locations**<br>
 [Saint Alancia's School for Girls](Saint-Alancia's)<br>
