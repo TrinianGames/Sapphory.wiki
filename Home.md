@@ -41,7 +41,7 @@ The Nobility<br>
 [Renée](Renee)<br>
 [Ezra](Ezra)<br>
 <br>
-[The Bad Girls](Bad-Girls)<br>
+**[The Bad Girls](Bad-Girls)<br>**
 [Jessica](Jessica)<br>
 [Poppy](Poppy)<br>
 [Emma](Emma)
