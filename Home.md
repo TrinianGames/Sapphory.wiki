@@ -35,15 +35,19 @@ The Nobility<br>
 **Character information**<br>
 [Missy](Missy-(Character))<br>
 [Abbie](Abbie)<br>
-[Jessica](Jessica)<br>
 [Lola](Lola)<br>
-[Poppy](Poppy)<br>
 [Miss Paris](Eva-Paris)<br>
 <br>
 [Renée](Renee)<br>
 [Ezra](Ezra)<br>
 <br>
 [The Bad Girls](Bad-Girls)<br>
+[Jessica](Jessica)<br>
+[Poppy](Poppy)<br>
+[Emma](Emma)
+[Vicky](Vicky)
+[Chantelle](Chantelle)
+<br>
 [The Popular Girls](Popular-Girls)<br>
 
 **Game Locations**<br>
