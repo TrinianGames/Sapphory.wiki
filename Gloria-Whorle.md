@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Miss Gloria Whorle is the Headmistress of [Saint Alancia's school for girls.](Saint-Alancia's) She is 45 years old but little else has been established so far, as she has not yet appeared in the game.  She is even more dreaded than [Miss Argolla](Beth-Argolla) as only extremely badly behaved girls are sent to see her, and their punishments are usually correspondingly devastating, such as spending days on end naked on the punishment plinth, being banned from wearing parts of their uniform for a period of days or weeks, or even physically restrained in a manner similar to the punishments meted out in the [town square](Town-Square-(Sapphory-City)).
