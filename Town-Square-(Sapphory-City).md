@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+The Town Square is a location in [Sapphory City](Sapphory-City).  It is located between [Lady Flower Estate](Lady-Flower-Estate) and [Fallulah Park](Fallulah-Park). It is the location of [Jan Winters](Jan-Winters), [Farji's](Farjis), [Stardoes](Stardoes) and many other businesses.  As a busy thoroughfare, it is the perfect place to display criminals, where they will be seen (and in some cases, touched) by the maximum number of women.  Town Square contains several stockades and the Arch of Shame, where a convicted woman can be literally hung up for observation by all.
