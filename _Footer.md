@@ -64,6 +64,7 @@ Silka |
 Taiwhanga 
 <br>
 [Sapphory City Central Middle School](Sapphory-City-Central-Middle-School) | 
+[Superior Court of Sapphory](Superior-Court-of-Sapphory) |
 [Ubufazi College](Ubufazi-College)
 
 ## Misc. Game Concepts
