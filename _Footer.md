@@ -28,8 +28,8 @@ The Nobility |
 [Allison](Allison)
 ### [The Popular Girls](Popular-Girls)
 [Becky](Becky) | 
-Megan | 
-Sherry | 
+[Megan](Megan) | 
+[Sherry](Sherry) | 
 [Malia](Malia) | 
 [Melanie](Melanie) | 
 Ruby | 
