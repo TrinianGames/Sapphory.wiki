@@ -1,3 +1,3 @@
 _This article is a stub.  It will be expanded in the future._
 
-Britney is a 19-year-old schoolgirl in her second year at [Saint Alancia's](Saint-Alancia's).  She is a member of the [Bad Girls](Bad-Girls) and part of [Poppy](Poppy)'s entourage.  She has been known to lurk outside the school and blackmail latecomers into allowing her to capture lewd photographs of them.  It is not clear how she avoids punishment for being out of class.
+Britney is a 19-year-old schoolgirl in her second year at [Saint Alancia's](Saint-Alancia's).  She has brown hair and blue eyes.  She is a member of the [Bad Girls](Bad-Girls) and part of [Poppy](Poppy)'s entourage.  She has been known to lurk outside the school and blackmail latecomers into allowing her to capture lewd photographs of them.  It is not clear how she avoids punishment for being out of class.
