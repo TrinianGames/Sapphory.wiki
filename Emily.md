@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Emily d'Amico is a resident of [Lady Flower Estate](Lady-Flower-Estate).  She is 39 years old with brown hair and dark eyes.  She is independently wealthy and does not need to work, which is highly unusual for anyone outside the nobility.  Emily has a penchant for hiring prostitutes so that she can humiliate them.  Degrading young (and sometimes older) women is her kink, and she has quite specific tastes.
