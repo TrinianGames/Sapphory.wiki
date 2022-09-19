@@ -1,0 +1,56 @@
+## World information
+[The island of Sapphory](Island-of-Sapphory) | 
+[The Complete History of Sapphory](The-Complete-History-of-Sapphory) | 
+[The Founding Mothers](The-Founding-Mothers) | 
+Sapphorian laws and customs | 
+[The Outside World](The-Outside-World) | 
+[Female Asexual Reprodution](Female-Asexual-Reproduction) | 
+The Sapphorian economy | 
+[Princess Selina III](Princess-Selina) | 
+The Nobility | 
+[Homo Sapphorians](Homo-sapphorians)
+## Character information
+### Schoolgirls
+[Missy](Missy-(Character)) | 
+[Abbie](Abbie) | 
+[Lola](Lola) | 
+[Mary](Mary)
+### [The Bad Girls](Bad-Girls)
+[Jessica](Jessica) | 
+[Poppy](Poppy) | 
+[Emma](Emma) | 
+[Vicky](Vicky) | 
+[Chantelle](Chantelle) | 
+[Allison](Allison)
+### [The Popular Girls](Popular-Girls)
+[Becky](Becky) | 
+Megan | 
+Sherry | 
+[Malia](Malia) | 
+[Melanie](Melanie) | 
+Ruby | 
+Jennifer
+### The School Staff
+[Miss Paris](Eva-Paris) | 
+[Miss Pupusa](Stephanie-Pupusa) | 
+[Miss Cuchucha](Valerie-Cuchucha)
+### Other characters
+[Emily](Emily) | 
+[Renée](Renee) | 
+[Ezra](Ezra)
+## Game Locations
+[Saint Alancia's School for Girls](Saint-Alancia's) | 
+[Sapphory City](Sapphory-City) | 
+[Lady Flower Estate](Lady-Flower-Estate) | 
+[Honeypot Fields](Honeypot-Fields) | 
+[Lady Gardens](Lady-Gardens) | 
+[The Red Light District](The-Red-Light-District) | 
+[The Great Arena](The-Great-Arena) | 
+[The Royal Palace](The-Royal-Palace) | 
+[Mount Pleasant](Mount-Pleasant) | 
+[Kusankhana Hospital](Kusankhana-Hospital) | 
+[Fivaviana](Fivaviana)
+
+## Misc. Game Concepts
+[Uniform Inspection](Uniform-Inspection) | 
+[High School Wrestling](Wrestling-(High-School))
