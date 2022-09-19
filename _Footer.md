@@ -35,7 +35,7 @@ Sherry |
 Ruby | 
 Jennifer
 
-### The School Staff
+### The School Faculty
 [Miss Argolla](Beth-Argolla) | 
 [Miss Musumi](Francesca-Musumi) |
 [Miss Paris](Eva-Paris) | 
