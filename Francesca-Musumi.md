@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Miss Francesca Musumi is the second year class teacher at [Saint Alancia's](Saint-Alancia's).  She is 31 years old, with black hair and brown eyes.  Her ancestors were Japanese and she retains some of their Asian characteristics.  Miss Musumi is short-tempered with little tolerance for disruptive behaviour.  She is quick to punish and a firm believer in discipline.  She is passionate about cerebral pursuits and manages a number of after school clubs.
