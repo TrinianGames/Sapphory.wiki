@@ -34,10 +34,14 @@ Sherry |
 [Melanie](Melanie) | 
 Ruby | 
 Jennifer
+
 ### The School Staff
+[Miss Argolla](Beth-Argolla) | 
+[Miss Musumi](Francesca-Musumi) |
 [Miss Paris](Eva-Paris) | 
 [Miss Pupusa](Stephanie-Pupusa) | 
-[Miss Cuchucha](Valerie-Cuchucha)
+[Miss Cuchucha](Valerie-Cuchucha) |
+[Miss Whorle](Gloria-Whorle)
 
 ### Other characters
 [Emily](Emily) | 
