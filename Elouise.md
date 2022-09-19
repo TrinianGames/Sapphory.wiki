@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Elouise is a 20-year-old schoolgirl in her third year at [Saint Alancia's](Saint-Alancia's).  She has her hair dyed bright blue, obscuring its true colour and dark brown eyes.  She is a [Bad Girl](Bad-Girls) who happily follows [Poppy's](Poppy) orders.  She is in a relationship with [Letitia](Letitia) and they have been known to bunk off class to enjoy sordid encounters in the girls' toilets.
