@@ -1,6 +1,6 @@
 _This article contains spoiler information on the main storyline._<br>
 
-Missy is an 18-year-old schoolgirl and the protagonist of the game.  She is 5'9", 130lbs and has blonde hair, which she always wears in curled pigtails and blue eyes.  Her cup size is 36C.  She is considered very attractive.  She is a Sapphorian, born through the process of [Female Asexual Reprodution](Female-Asexual-Reproduction), and, like all Sapphorians, is a lesbian.  Her natal mother is [Ezra](Ezra) and her progenitor mother is [Renée](Renee).  
+Missy is an 18-year-old schoolgirl and the protagonist of the game.  She is 5'9", 130lbs and has blue eyes and blonde hair, which she always wears in curled pigtails.  Her cup size is 36C.  She is considered very attractive.  She is a Sapphorian, born through the process of [Female Asexual Reprodution](Female-Asexual-Reproduction), and, like all Sapphorians, is a lesbian.  Her natal mother is [Ezra](Ezra) and her progenitor mother is [Renée](Renee).  
 
 Missy is a first year high school girl, attending [Saint Alancia's School for Girls](Saint-Alancia's) in [Miss Paris](Eva-Paris)'s class.  Prior to this, she attended [Sapphory City Central Middle School](Sapphory-City-Central-Middle-School).  She is considered to be of above-average intelligence, but conceals this with ditziness and inattentiveness, which can sometimes land her in trouble.
 
