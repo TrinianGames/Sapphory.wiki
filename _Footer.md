@@ -58,9 +58,9 @@ Jennifer
 [The Red Light District](The-Red-Light-District) | 
 [The Great Arena](The-Great-Arena) | 
 [The Royal Palace](The-Royal-Palace) | 
+[Town Square](Town-Square-(Sapphory-City)) |
 [Mount Pleasant](Mount-Pleasant) | 
-[Kusankhana Hospital](Kusankhana-Hospital) | 
-
+[Kusankhana Hospital](Kusankhana-Hospital)
 
 ## Non-game locations
 [Fivaviana](Fivaviana) | 
