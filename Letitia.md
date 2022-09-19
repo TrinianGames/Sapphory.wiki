@@ -1,3 +1,3 @@
 _This article is a stub.  It will be expanded in the future._
 
-Letitia is a 21-year-old schoolgirl in her third year at [Saint Alancia's](Saint-Alancia's).  She has black hair and green eyes.  She is a member of the [Bad Girls](Bad-Girls) and can frequently be found bullying other girls, notably [Mary](Mary).  She is in a relationship with [Elouise](Elouise) and the two have been known to excuse themselves from class so that they can meet in the toilets and perform oral sex on one another.
+Letitia is a 20-year-old schoolgirl in her second year at [Saint Alancia's](Saint-Alancia's).  She has black hair and green eyes.  She is a member of the [Bad Girls](Bad-Girls) and can frequently be found bullying other girls, notably [Mary](Mary).  She is in a relationship with [Elouise](Elouise) and the two have been known to excuse themselves from class so that they can meet in the toilets and perform oral sex on one another.
