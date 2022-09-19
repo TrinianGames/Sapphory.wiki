@@ -49,7 +49,18 @@ Jennifer
 [The Royal Palace](The-Royal-Palace) | 
 [Mount Pleasant](Mount-Pleasant) | 
 [Kusankhana Hospital](Kusankhana-Hospital) | 
-[Fivaviana](Fivaviana)
+
+
+## Non-game locations
+[Fivaviana](Fivaviana) | 
+Madivin | 
+[Okonrin](Okonrin) | 
+Saparos | 
+Silka | 
+Taiwhanga 
+<br>
+[Sapphory City Central Middle School](Sapphory-City-Central-Middle-School) | 
+[Ubufazi College](Ubufazi-College)
 
 ## Misc. Game Concepts
 [Uniform Inspection](Uniform-Inspection) | 
