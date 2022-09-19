@@ -11,11 +11,14 @@ The Sapphorian economy |
 The Nobility | 
 [Homo Sapphorians](Homo-sapphorians)
 ## Character information
+
 ### Schoolgirls
 [Missy](Missy-(Character)) | 
 [Abbie](Abbie) | 
 [Lola](Lola) | 
-[Mary](Mary)
+[Mary](Mary) |
+[Stacey](Stacey)
+
 ### [The Bad Girls](Bad-Girls)
 [Jessica](Jessica) | 
 [Poppy](Poppy) | 
