@@ -12,11 +12,11 @@ _First Year_<br>
 
 _Second Year_<br>
 [Britney](Britney)<br>
+[Letitia](Letitia)<br>
 [Shannon](Shannon)<br>
 
 _Third Year_<br>
 [Allison](Allison)<br>
-[Letitia](Letitia)<br>
 [Elouise](Elouise)<br>
 
 _Fourth Year_<br>
