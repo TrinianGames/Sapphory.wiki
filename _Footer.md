@@ -38,10 +38,13 @@ Jennifer
 [Miss Paris](Eva-Paris) | 
 [Miss Pupusa](Stephanie-Pupusa) | 
 [Miss Cuchucha](Valerie-Cuchucha)
+
 ### Other characters
 [Emily](Emily) | 
+[Karen](Karen) |
 [Renée](Renee) | 
 [Ezra](Ezra)
+
 ## Game Locations
 [Saint Alancia's School for Girls](Saint-Alancia's) | 
 [Sapphory City](Sapphory-City) | 
