@@ -11,13 +11,13 @@ _First Year_<br>
 [Chantelle](Chantelle)<br>
 
 _Second Year_<br>
-Britney<br>
-Shannon<br>
+[Britney](Britney)<br>
+[Shannon](Shannon)<br>
 
 _Third Year_<br>
 [Allison](Allison)<br>
-Letitia<br>
-Elouise<br>
+[Letitia](Letitia)<br>
+[Elouise](Elouise)<br>
 
 _Fourth Year_<br>
 [Poppy](Poppy)<br>
