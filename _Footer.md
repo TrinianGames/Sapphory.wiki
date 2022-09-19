@@ -58,7 +58,7 @@ Jennifer
 [The Red Light District](The-Red-Light-District) | 
 [The Great Arena](The-Great-Arena) | 
 [The Royal Palace](The-Royal-Palace) | 
-[Town Square](Town-Square-(Sapphory-City)) |
+[Town Square](Town-Square-(Sapphory-City)) - [Farji's](Farjis) - [Jan Winters](Jan-Winters) - [Stardoes](Stardoes) |
 [Mount Pleasant](Mount-Pleasant) | 
 [Kusankhana Hospital](Kusankhana-Hospital)
 
