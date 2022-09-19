@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Ubufazi College is a high school in [Sapphory City](Sapphory-City).  It is slightly less strict than [Saint Alancia's](Saint-Alancia's) but retains many of the standard rules of a Sapphorian High School, including underwear rules and [inspections](Uniform-Inspection), stripping, spanking and the punishment plinth.  It is not an in-game location, and its only significance is that it was attended by [Nissa](Nissa) before she transferred to [Saint Alancia's](Saint-Alancia's).
