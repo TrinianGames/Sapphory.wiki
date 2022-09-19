@@ -64,4 +64,5 @@ Taiwhanga
 
 ## Misc. Game Concepts
 [Uniform Inspection](Uniform-Inspection) | 
-[High School Wrestling](Wrestling-(High-School))
+[High School Wrestling](Wrestling-(High-School)) |
+[Treaty of Fivaviana, The](Treaty-of-Fivaviana)
