@@ -25,7 +25,12 @@ The Nobility |
 [Emma](Emma) | 
 [Vicky](Vicky) | 
 [Chantelle](Chantelle) | 
-[Allison](Allison)
+[Allison](Allison) |
+[Britney](Britney) |
+[Elouise](Elouise) |
+[Letitia](Letitia) |
+[Shannon](Shannon)
+
 ### [The Popular Girls](Popular-Girls)
 [Becky](Becky) | 
 [Megan](Megan) | 
