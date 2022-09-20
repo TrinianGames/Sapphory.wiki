@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Lara is a 32-year-old Sapphorian woman and the owner of [Cervexa](Cervexa) nightclub.  She is of average height and build with black hair, highlighted purple and brown eyes.  She is cold and unsympathetic to her workers, uncaring of their hang-ups or embarrassment and seeing only the earning potential of their bodies.  She personally interviews her staff, forcing them to lapdance for her as part of their audition.  She also has them make up any shortfall in their nightly quota by sleeping with her.  She is a personal friend of [Rosaleigh](Rosaleigh-Khymer), a rich and connected [Noblewoman,](The-Nobility) which may go some way to explaining her wealth and success.
