@@ -8,7 +8,7 @@ Sapphorian laws and customs |
 [Female Asexual Reprodution](Female-Asexual-Reproduction) | 
 The Sapphorian economy | 
 [Princess Selina III](Princess-Selina) | 
-The Nobility | 
+[The Nobility](The-Nobility) | 
 [Homo Sapphorians](Homo-sapphorians)
 ## Character information
 
@@ -55,6 +55,7 @@ The Nobility |
 ### Other characters
 [Emily](Emily) | 
 [Karen](Karen) |
+[Lara](Lara) |
 [Renée](Renee) | 
 [Rosaleigh](Rosaleigh-Khymer) |
 [Ezra](Ezra)
@@ -65,7 +66,7 @@ The Nobility |
 [Lady Flower Estate](Lady-Flower-Estate) | 
 [Honeypot Fields](Honeypot-Fields) | 
 [Lady Gardens](Lady-Gardens) | 
-[The Red Light District](The-Red-Light-District) | 
+[The Red Light District](The-Red-Light-District) - [Cervexa](Cervexa) - [The Pussy Pit](The-Pussy-Pit) | 
 [The Great Arena](The-Great-Arena) | 
 [The Royal Palace](The-Royal-Palace) | 
 [Town Square](Town-Square-(Sapphory-City)) - [Farji's](Farjis) - [Jan Winters](Jan-Winters) - [Stardoes](Stardoes) |
