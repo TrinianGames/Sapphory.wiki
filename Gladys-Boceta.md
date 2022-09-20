@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Miss Gladys Boceta is a 72-year-old Sapphorian woman and a retired school teacher.  She was formerly the first year class teacher at [Saint Alancia's](Saint-Alancia's) and was succeeded in the role by [Eva Paris](Eva-Paris), a former student of hers.  Miss Boceta taught [Missy](Missy-(Character)) and her friends during their first term at the school, but all of this happened off screen before the beginning of the game.  She was known for abusing her position to force schoolgirls to undress in front of her.
