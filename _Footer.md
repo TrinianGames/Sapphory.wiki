@@ -3,7 +3,7 @@
 [The Complete History of Sapphory](The-Complete-History-of-Sapphory) | 
 [The Founding Mothers](The-Founding-Mothers) | 
 [The Sapphorian Government](Sapphorian-Government) |
-Sapphorian laws and customs | 
+[Sapphorian laws and customs](Laws-of-Sapphory) | 
 [The Outside World](The-Outside-World) | 
 [Female Asexual Reprodution](Female-Asexual-Reproduction) | 
 The Sapphorian economy | 
