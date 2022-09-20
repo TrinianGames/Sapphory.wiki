@@ -56,6 +56,7 @@ The Sapphorian economy |
 [Captain Elysee](Captain-Elysee) | 
 [Emily](Emily) | 
 [Ezra](Ezra) |
+[Gladys Boceta](Gladys-Boceta) |
 [Karen](Karen) |
 [Lara](Lara) |
 [Renée](Renee) | 
