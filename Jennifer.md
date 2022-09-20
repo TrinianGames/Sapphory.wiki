@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Jennifer is a 22-year-old schoolgirl in her fourth year at [Saint Alancia's](Saint-Alancia's).  She has blonde hair and blue eyes and is tall and slender.  She is a member of the [Popular Girls](Popular-Girls) and is often seen with [Malia](Malia), [Melanie](Melanie) and her exclusive girlfriend [Ruby](Ruby).  Jennifer is a very jealous and possessive girl, with a strong dislike for [Natasha](Natasha), to whom she suspects Ruby may be attracted.  This causes significant problems for their relationship, and it is likely that she is the one who demanded exclusivity, an usual arrangement for unmarried Sapphorian girls.
