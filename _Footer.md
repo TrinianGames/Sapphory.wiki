@@ -46,10 +46,10 @@ The Sapphorian economy |
 
 ### The School Faculty
 [Miss Argolla](Beth-Argolla) | 
+[Miss Cuchucha](Valerie-Cuchucha) |
 [Miss Musumi](Francesca-Musumi) |
 [Miss Paris](Eva-Paris) | 
 [Miss Pupusa](Stephanie-Pupusa) | 
-[Miss Cuchucha](Valerie-Cuchucha) |
 [Miss Whorle](Gloria-Whorle)
 
 ### Other characters
