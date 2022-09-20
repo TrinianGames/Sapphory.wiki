@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Natalie is an 18-year-old schoolgirl in her first year at [Saint Alancia's](Saint-Alancia's).  She is small and lithe with black hair and brown eyes.  She is an extremely opinionated young woman with strong political views, and is openly critical of both the school's harsh and authoritarian system and the wider system of oppression that she found herself born into.  Most of the other girls in the class do not take her rantings seriously.
