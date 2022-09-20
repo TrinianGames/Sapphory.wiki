@@ -1,6 +1,6 @@
 _This article is incomplete.  It will be expanded in the future._
 
-## Discovery
+# Discovery
 
 The island of Sapphory was formed by a massive volcanic upheaval, which displaced millions of tonnes of magma and earth in the central Pacific Ocean.  This should have been easily picked up by the geological monitoring equipment of the various nearby nations, and at an earlier point in history would have been, but tensions between the United States and China, and their various respective allies had been rising for decades prior to the event and the Pacific had become something of a neutral zone, with satellites unable to fly overhead without being shot down by a rival for fear that they contained spying equipment or weapons.  Trade had also slowed to a trickle.
 
@@ -44,7 +44,7 @@ When the families realised this, they swiftly moved to popularise the notion tha
 
 With the band-aid ripped off, the Sapphorian citizenry quickly fell in behind their new ruler.  Propaganda of the time depicted Isabella standing alone, shielding Sapphory against the fury of the world of men, urging all loyal Sapphorians to support her.  The overwhelming majority did.  As per the agreement they'd made in secret, the other families were all given noble status, and allowed to administer their various territories as non-sovereign duchies under the rule of the Queen.
 
-## The First Era
+# The First Era
 
 With the Queen crowned, what has come to be known as the first era of Sapphory began.  The whole island had now been claimed and the major cities were growing quickly.  Although some women who had moved to Sapphory early on had now begun to leave, (either through disenchantment with the end of democracy, the realisation among many straight women that they could not live without men or simply because they'd tried it and decided it wasn't for them,) net immigration nonetheless remained very high, and the new Government now moved to begin instituting waiting lists, more stringent criteria, and a host of other measures consistent with realpolitik.  It was not long before the waiting time for consideration exceeded two years, but illegal migration was almost impossible due to the island's position and natural defences, as well as the geopolitical situation.
 
@@ -58,14 +58,14 @@ As the island switched from sperm importation to Female Asexual Reproduction, a 
 
 The first lines in what would become the Sapphorian Government's war on human rights and liberty had been drawn.  The Government was patient, and allowed these challenges to stand, beginning a low-key media narrative that the international treaties that the previous administration had signed were the work of men and served male interests.  (This was a difficult circle to square, given that many of them were, in fact, created to protect women and children _from_ men.)  However, a stalemate had settled in.  The Government could not go against Kusankhana, given that they had put considerable effort into making her a heroine, and she in turn could not go against them, as they were all-powerful and she largely owed her high standing to them.
 
-The Third World War
+### The Third World War
 
-The Okinrin Uprising
+### The Okinrin Uprising
 
-The Treaty of Fivaviana
+### The Treaty of Fivaviana
 
-The Second Era
+# The Second Era
 
-The Third Era
+# The Third Era
 
-The Modern Era
+# The Modern Era
