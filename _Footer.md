@@ -53,6 +53,7 @@ The Sapphorian economy |
 [Miss Whorle](Gloria-Whorle)
 
 ### Other characters
+[Captain Elysee](Captain-Elysee) | 
 [Emily](Emily) | 
 [Ezra](Ezra) |
 [Karen](Karen) |
@@ -90,4 +91,5 @@ Taiwhanga
 [Uniform Inspection](Uniform-Inspection) | 
 [High School Wrestling](Wrestling-(High-School)) |
 [Okonrin Separatist Movement, The](Okonrin-Separatists) |
+[Town Guards](Town-Guards) |
 [Treaty of Fivaviana, The](Treaty-of-Fivaviana)
