@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Cervexa is a fully-licensed legal strip club and brothel in [The Red Light District](The-Red-Light-District) of [Sapphory City](Sapphory-City).  It is the largest venue visible in the area and probably the most well-known.  It employs hundreds of women, in roles ranging from dancers and prostitutes to the bar, cleaning and security staff, backroom management and PR.  Its upper floors boast a lavish hotel, where room are available at hourly rates.  It is owned and managed by [Lara](Lara).
