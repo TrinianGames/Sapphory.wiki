@@ -40,7 +40,7 @@ The Nobility |
 [Ruby](Ruby) | 
 [Jennifer](Jennifer)
 
-### The Prefects
+### [The Prefects](The-Prefects)
 [Cindy](Cindy) |
 [Hayley](Hayley)
 
