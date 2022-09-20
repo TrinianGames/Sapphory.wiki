@@ -56,6 +56,7 @@ The Nobility |
 [Emily](Emily) | 
 [Karen](Karen) |
 [Renée](Renee) | 
+[Rosaleigh](Rosaleigh-Khymer) |
 [Ezra](Ezra)
 
 ## Game Locations
