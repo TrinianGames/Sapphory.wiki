@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Ruby is a 22-year-old schoolgirl in her fourth year at [Saint Alancia's](Saint-Alancia's).  She has red hair and blue eyes, and is of average height and build.  She is a [Popular Girl](Popular-Girls) and close friend of [Malia](Malia).  She is in an exclusive relationship with [Jennifer](Jennifer), which is unusual in Sapphorian culture, but the relationship is rocky and they are regularly seen fighting and/or breaking up, then quickly getting back together.
