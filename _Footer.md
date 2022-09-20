@@ -54,11 +54,12 @@ The Sapphorian economy |
 
 ### Other characters
 [Emily](Emily) | 
+[Ezra](Ezra) |
 [Karen](Karen) |
 [Lara](Lara) |
 [Renée](Renee) | 
-[Rosaleigh](Rosaleigh-Khymer) |
-[Ezra](Ezra)
+[Rosaleigh](Rosaleigh-Khymer)
+
 
 ## Game Locations
 [Sapphory City](Sapphory-City)<br>
