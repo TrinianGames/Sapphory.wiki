@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Cindy Meir is a 23-year-old schoolgirl [prefect](The-Prefects) in her fifth year at [Saint Alancia's](Saint-Alancia's).  She has black hair and brown eyes and is slender.  Her teacher is [Miss Argolla](Beth-Argolla).  Cindy attained the position of prefect through near-perfect behaviour throughout her first four years at the school, and is idealistic, believing that prefects are incorruptable.  [Hayley](Hayley) quickly disabuses her of this fantasy on her first day.
