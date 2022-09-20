@@ -1,6 +1,6 @@
 _This article is incomplete.  It will be expanded in the future._
 
-### Discovery
+## Discovery
 
 The island of Sapphory was formed by a massive volcanic upheaval, which displaced millions of tonnes of magma and earth in the central Pacific Ocean.  This should have been easily picked up by the geological monitoring equipment of the various nearby nations, and at an earlier point in history would have been, but tensions between the United States and China, and their various respective allies had been rising for decades prior to the event and the Pacific had become something of a neutral zone, with satellites unable to fly overhead without being shot down by a rival for fear that they contained spying equipment or weapons.  Trade had also slowed to a trickle.
 
@@ -51,6 +51,8 @@ With the Queen crowned, what has come to be known as the first era of Sapphory b
 The population stood at around 15,000,000 by the tenth anniversary of the island's discovery, when the Queen and Founding Mothers led a week-long celebration.  It was also at around this time that Founding Mother Kusankhana unveiled [Female Asexual Reprodution](Female-Asexual-Reproduction) - an amazing new technology that completely obviated the need for male genetic material.  Up until this point, the Sapphorians had imported sperm from the outside world in order to conceive children, the technology to control the sex of the fetus having already existed for some time.
 
 These triumphs, together with the relentless propaganda urging Sapphorian Unity had managed to paper over the problems in Okonrin for some time, but those resentments continued to bubble away under the surface, and the new Queen and her courtiers began to work out what should be done about it.  However, the next major event in the country's history was the unexpected death of Founding Mother Mara, and Sapphory entered a period of mourning while the Royals, the Okonrin separatists and Sapphory's enemies in the outside world all plotted their next moves.
+
+### Kusankhana and Female Asexual Reproduction
 
 As the island switched from sperm importation to Female Asexual Reproduction, a variety of legal skirmishes were fought over bodily autonomy.  These were to lay the groundwork for everything that was to follow.  The health authorities (under the direct control of the government,) began to mandate invasive medical checks on women using the new technology.  A number of challenges in the courts were made, with some being upheld, even by the Palace-appointed justices, on the basis that they violated international laws on human rights.  When Founding Mother Kusankhana came down on the side of choice, the health authorities backed off, knowing that to challenge her would be unwise.
 
