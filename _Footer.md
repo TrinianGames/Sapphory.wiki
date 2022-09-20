@@ -37,8 +37,12 @@ The Nobility |
 [Sherry](Sherry) | 
 [Malia](Malia) | 
 [Melanie](Melanie) | 
-Ruby | 
-Jennifer
+[Ruby](Ruby) | 
+[Jennifer](Jennifer)
+
+### The Prefects
+[Cindy](Cindy) |
+[Hayley](Hayley)
 
 ### The School Faculty
 [Miss Argolla](Beth-Argolla) | 
