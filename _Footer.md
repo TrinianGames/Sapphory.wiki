@@ -33,6 +33,11 @@ Second Year<br>
 [Nissa](Nissa) | 
 [Sophia](Sophia-Cuchucha)
 
+Fourth Year<br>
+[Isabelle](Isabelle) | 
+[Natasha](Natasha) | 
+[Naomi](Naomi) | 
+[Samira](Samira)
 
 ### [The Bad Girls](Bad-Girls)
 [Jessica](Jessica) | 
