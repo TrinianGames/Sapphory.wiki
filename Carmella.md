@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Carmella is a 43-year-old Sapphorian woman.  She has red hair and green eyes, traits she passed on to both of her daughters.  She is married to [Janette](Janette) and is the natal mother to both [Abbie](Abbie) and [Malia](Malia).  The family live together in [Honeypot Fields](Honeypot-Fields) where Carmella grew up, and wished to stay when she started her family.  She is friendly and house-proud, and adores [Missy](Missy-(Character)) who she sees as almost a third daughter.
