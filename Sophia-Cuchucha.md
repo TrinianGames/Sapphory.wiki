@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Sophia Cuchucha is a 19-year-old schoolgirl in her second year at [Saint Alancia's](Saint-Alancia's).  She is of latin descent, tall and powerful with ash-grey hair and brown eyes.  She is the daughter of [Miss Cuchucha](Valerie-Cuchucha) which has caused her some problems in the past, and she prefers to avoid her mother while they are at school.  She has been raised to be sporty, and is an accomplished athlete, due to her mother pushing her to excel.
