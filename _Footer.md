@@ -12,11 +12,16 @@ The Sapphorian economy |
 [Homo Sapphorians](Homo-sapphorians)
 ## Character information
 
-### Schoolgirls
+### Unaligned Schoolgirls<br>
+
+First Year<br>
 [Missy](Missy-(Character)) | 
 [Abbie](Abbie) |
+[Amy](Amy) |
 [Annie](Annie) | 
+[Chelsea](Chelsea) |
 [Katie](Katie) |
+[Lisa](Lisa) |
 [Lola](Lola) | 
 [Mary](Mary) |
 [Melissa](Melissa) |
