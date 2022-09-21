@@ -1,3 +1,3 @@
 _This article is a stub.  It will be expanded in the future._
 
-Rachel is an 18-year-old schoolgirl in her first year at [Saint Alancia's](Saint-Alancia's).  She is small and slight, with blonde hair and blue eyes.  She is friends with [Stacey](Stacey) and [Rachel](Rachel) and they are usually seen together at school.  She is hostile towards Missy when she is with her friends, but has been known to warm to her a little more when away from them.
+Rachel is an 18-year-old schoolgirl in her first year at [Saint Alancia's](Saint-Alancia's).  She is small and slight, with blonde hair and blue eyes.  She is friends with [Stacey](Stacey) and [Katie](Katie) and they are usually seen together at school.  She is hostile towards Missy when she is with her friends, but has been known to warm to her a little more when away from them.
