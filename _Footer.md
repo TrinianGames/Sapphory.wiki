@@ -42,13 +42,14 @@ First Year<br>
 [Shannon](Shannon)
 
 ### [The Popular Girls](Popular-Girls)
+[Angel](Angel) |
 [Becky](Becky) | 
-[Megan](Megan) | 
-[Sherry](Sherry) | 
+[Jennifer](Jennifer)
 [Malia](Malia) | 
+[Megan](Megan) | 
 [Melanie](Melanie) | 
 [Ruby](Ruby) | 
-[Jennifer](Jennifer)
+[Sherry](Sherry)
 
 ### [The Prefects](The-Prefects)
 [Cindy](Cindy) |
