@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Monica is a 45-year-old Sapphorian woman and [Lola](Lola)'s natal mother.  She lives with her wife [Claire](Claire) and their daughter in [Honeypot Fields](Honeypot-Fields).  She has brown hair and eyes.  While just as strict and controlling as her wife when it comes to their daughter, Monica's personality outside of that is quite a jovial one.  She makes jokes at her daughter's expense, embarrassing her in front of her friends and often speaks without first thinking about it.  [Missy](Missy-(Character)) notes that she has "no filter."
