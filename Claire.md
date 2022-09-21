@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Claire is a 44-year-old Sapphorian woman who lives in [Honeypot Fields](Honeypot-Fields).  She is married to [Monica](Monica) and they have one daughter, [Lola](Lola), to whom she is progenitor mother.  Claire is very house proud and keeps her home very tidy.  She and her wife both have very high expectations of their daughter and [Lola](Lola) is controlled quite tightly, being forced to exercise each day, show them her completed homework and is monitored closely in her movements.
