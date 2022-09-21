@@ -1,3 +1,3 @@
 _This article is a stub.  It will be expanded in the future._
 
-The Isle of Chains is the largest of [Sapphory](Island-of-Sapphory)'s satellite islands, and is used as a penal colony for the worst offenders.  Women sent to this island remain there for life and arrive with nothing - not even any clothes.  Little is known about life on the island, since the only contact it has with the outside is at the small and basic port facility used by ships dropping off new inmates.
+The Isle of Chains is the largest of [Sapphory](Island-of-Sapphory)'s satellite islands, and is used as a penal colony for the worst offenders.  Women sent to this island remain there for life and arrive with nothing - not even any clothes.  Little is known about life on the island, since the only contact it has with the outside is at the small and basic port facility used by ships dropping off new inmates.  It is not currently visitable in-game.
