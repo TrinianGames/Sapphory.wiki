@@ -67,7 +67,9 @@ First Year<br>
 [Carmella](Carmella) |
 [Claire](Claire) |
 [Ezra](Ezra) |
+[Jane](Jane) |
 [Janette](Janette) |
+[Lorna](Lorna) |
 [Monica](Monica) |
 [Renée](Renee) | 
 
