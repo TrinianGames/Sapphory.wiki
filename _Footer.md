@@ -65,8 +65,10 @@ First Year<br>
 
 ### Parents
 [Carmella](Carmella) |
+[Claire](Claire) |
 [Ezra](Ezra) |
 [Janette](Janette) |
+[Monica](Monica) |
 [Renée](Renee) | 
 
 ### Other characters
