@@ -107,6 +107,7 @@ Fourth Year<br>
 
 ## Non-game locations
 [Fivaviana](Fivaviana) | 
+[Isle of Chains](Isle-of-Chains) | 
 Madivin | 
 [Okonrin](Okonrin) | 
 Saparos | 
