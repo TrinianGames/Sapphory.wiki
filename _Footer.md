@@ -16,10 +16,12 @@ The Sapphorian economy |
 [Missy](Missy-(Character)) | 
 [Abbie](Abbie) |
 [Annie](Annie) | 
+[Katie](Katie) |
 [Lola](Lola) | 
 [Mary](Mary) |
 [Melissa](Melissa) |
 [Natalie](Natalie) |
+[Rachel](Rachel) |
 [Stacey](Stacey)
 
 ### [The Bad Girls](Bad-Girls)
