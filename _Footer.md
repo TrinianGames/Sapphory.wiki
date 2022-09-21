@@ -63,14 +63,18 @@ First Year<br>
 [Miss Pupusa](Stephanie-Pupusa) | 
 [Miss Whorle](Gloria-Whorle)
 
+### Parents
+[Carmella](Carmella) |
+[Ezra](Ezra) |
+[Janette](Janette) |
+[Renée](Renee) | 
+
 ### Other characters
 [Captain Elysee](Captain-Elysee) | 
 [Emily](Emily) | 
-[Ezra](Ezra) |
 [Gladys Boceta](Gladys-Boceta) |
 [Karen](Karen) |
 [Lara](Lara) |
-[Renée](Renee) | 
 [Rosaleigh](Rosaleigh-Khymer)
 
 
