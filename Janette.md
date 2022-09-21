@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Janette is a 44-year-old Sapphorian woman.  She has green eyes and brown hair.  She lives in [Honeypot Fields](Honeypot-Fields) with her wife [Carmella](Carmella) and two daughters [Abbie](Abbie) and [Malia](Malia).  She is progenitor mother to both girls.  Janette works at [The Royal Palace](The-Royal-Palace) and is very highly paid.  She is the more strict of the two towards her daughters, but both she and [Carmella](Carmella) are fairly laid back parents by Sapphorian standards.  She is very fond of [Missy](Missy-(Character)) and, like her wife, considers her part of the family.
