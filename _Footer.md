@@ -29,6 +29,11 @@ First Year<br>
 [Rachel](Rachel) |
 [Stacey](Stacey)
 
+Second Year<br>
+[Nissa](Nissa) | 
+[Sophia](Sophia-Cuchucha)
+
+
 ### [The Bad Girls](Bad-Girls)
 [Jessica](Jessica) | 
 [Poppy](Poppy) | 
@@ -71,7 +76,7 @@ First Year<br>
 [Janette](Janette) |
 [Lorna](Lorna) |
 [Monica](Monica) |
-[Renée](Renee) | 
+[Renée](Renee)
 
 ### Other characters
 [Captain Elysee](Captain-Elysee) | 
