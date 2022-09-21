@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Melissa is an 18-year-old schoolgirl in her first year at [Saint Alancia's](Saint-Alancia's) where she is in [Miss Paris](Eva-Paris)'s class.  She is tall and powerfully built with brown hair and green eyes.  She is the strongest and fastest athlete in the class, and is always picked first in sport.  She is a fitness junkie, and will exercise for fun, going so far as complaining about being unable to work out while she is at school.  She dislikes [Jessica](Jessica) and wishes to see the bad girl leader put in her place.
