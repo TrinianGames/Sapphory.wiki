@@ -98,6 +98,7 @@ Fourth Year<br>
 [Lady Flower Estate](Lady-Flower-Estate) | 
 [Honeypot Fields](Honeypot-Fields) | 
 [Lady Gardens](Lady-Gardens) | 
+[Mount Puki](Mount-Puki) | 
 [The Red Light District](The-Red-Light-District) - [Cervexa](Cervexa) - [The Pussy Pit](The-Pussy-Pit) | 
 [The Great Arena](The-Great-Arena) | 
 [The Royal Palace](The-Royal-Palace) | 
@@ -125,3 +126,6 @@ Taiwhanga
 [Town Guards](Town-Guards) |
 [Treaty of Fivaviana, The](Treaty-of-Fivaviana) | 
 [Uniform Inspection](Uniform-Inspection)
+
+## Games
+[Missy](Missy-(Game)) | [Christmas Eva](Christmas Eva)
