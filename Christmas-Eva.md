@@ -14,7 +14,7 @@ During the game, playing as [Miss Paris](Eva-Paris), the player must resolve a n
 
 At the end of the game, it is revealed that none of the events depicted actually transpired, and the whole thing was a sexual fantasy taking place in [Missy](Missy-(Character))'s head as she masturbated at home.  Therefore, the game has no consequences for the story of [Missy](Missy-(Game)).
 
-This was, however, the first time we saw [Miss Paris](Eva-Paris) completely naked and the first time she is depicted having sex with [Missy](Missy-(Character)), even if none of it canonically happened.
+This was, however, the first time we saw [Miss Paris](Eva-Paris) completely naked and the first time she is depicted having sex with [Missy](Missy-(Character)), even if none of it canonically happened.  It is also the first nude appearance of [Mary](Mary) and the first time we see [Jessica](Jessica) having sex with anyone.
 
 ### Christmas Eva MZ
 
