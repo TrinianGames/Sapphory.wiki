@@ -1,0 +1,1 @@
+Mariana Primary School is one of several reception schools in [Sapphory City](Sapphory-City).  It is attended by girls aged 7-12.  Its only significance is that it was attended by [Missy](Missy-(Character)) before she progressed to [Sapphory City Central Middle School](Sapphory-City-Central-Middle-School).
