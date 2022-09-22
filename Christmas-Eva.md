@@ -1,4 +1,4 @@
-Christmas Eva is a 2021 short video game developed by Trinian Games and the second title in the [Missy](Missy-(Game)) universe.  It is a spinoff, but is not considered canon in the main game's story.
+Christmas Eva is a 2021 short video game developed by Trinian Games and the second title in the [Missy](Missy-(Game)) universe.  It is a spinoff, but is not considered canon in the main game's story.  The game is completed and was released to supporters on 20th December 2021 and the general public on 22nd December 2021.
 
 ### Plot
 
