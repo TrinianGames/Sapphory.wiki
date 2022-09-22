@@ -114,6 +114,7 @@ Saparos |
 Silka | 
 Taiwhanga 
 <br>
+[Mariana Primary School](Mariana-Primary-School) | 
 [Sapphory City Central Middle School](Sapphory-City-Central-Middle-School) | 
 [Superior Court of Sapphory](Superior-Court-of-Sapphory) |
 [Ubufazi College](Ubufazi-College)
