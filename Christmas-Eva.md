@@ -22,4 +22,4 @@ The entire game was migrated to the RPG Maker MZ Engine from its previous engine
 
 ### Trivia
 
-The game was produced in just under 72 hours as a Christmas surprise for supporters and fans of [Missy](Missy-(Game)).
+The game was produced over the course of just 72 hours as a Christmas surprise for supporters and fans of [Missy](Missy-(Game)).
