@@ -120,8 +120,8 @@ Taiwhanga
 [Ubufazi College](Ubufazi-College)
 
 ## Misc. Game Concepts
-[Uniform Inspection](Uniform-Inspection) | 
 [High School Wrestling](Wrestling-(High-School)) |
 [Okonrin Separatist Movement, The](Okonrin-Separatists) |
 [Town Guards](Town-Guards) |
-[Treaty of Fivaviana, The](Treaty-of-Fivaviana)
+[Treaty of Fivaviana, The](Treaty-of-Fivaviana) | 
+[Uniform Inspection](Uniform-Inspection)
