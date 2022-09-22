@@ -10,6 +10,8 @@ _From this point onwards, the article contains gameplay spoilers._
 
 During the game, playing as [Miss Paris](Eva-Paris), the player must resolve a number of disputes between the girls, investigating and then deciding what level of punishment to administer for misbehaviour.  [Miss Paris](Eva-Paris) can choose to strip and/or spank the girls for wayward behaviour or spare them.  The player can also choose how involved she will get with the girls sexually (except during the final sequence, in which [Miss Paris](Eva-Paris) comes under the effects of a potent [aphrodisiac](Nyinyo-Weed) and loses control of herself.)  [Missy](Missy-(Character)) repeatedly attempts to convince her teacher to kiss her, using mistletoe.  The player can choose whether or not to kiss [Missy](Missy-(Character)), and later whether or not to invite her to bed, and how far to go with her from there.
 
+The player is able to choose to spank [Mary](Mary), [Jessica](Jessica) and [Stacey](Stacey).  Missy is also spanked as she and [Miss Paris](Eva-Paris) have sex, but the player is given no choice in this matter.
+
 ### Wider Significance
 
 At the end of the game, it is revealed that none of the events depicted actually transpired, and the whole thing was a sexual fantasy taking place in [Missy](Missy-(Character))'s head as she masturbated at home.  Therefore, the game has no consequences for the story of [Missy](Missy-(Game)).
