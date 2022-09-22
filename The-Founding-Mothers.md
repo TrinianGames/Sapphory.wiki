@@ -14,6 +14,6 @@ Information about the Founding Mothers is well documented in [Sapphorian history
 
 **Founding Mother Fallulah**
 
-**Founding Mother Kusankhana**
+**Founding Mother Kusankhana**, also known as Kusankhana the Merciful, from South Korea was the ship's doctor and a brilliant geneticist.  She pioneered the revolutionary [Female Asexual Reprodution](Female-Asexual-Reproduction) process, which was the final piece of the puzzle in establishing and maintaining an all-female society.
 
 **Founding Mother Mara**
