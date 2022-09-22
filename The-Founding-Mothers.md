@@ -10,7 +10,10 @@ Information about the Founding Mothers is well documented in [Sapphorian history
 
 **Founding Mother Alancia**, also known as Alancia the Beautiful, was the leader of the expedition and hailed from France.  She held that all women should have the right to reach their full potential, and it is for this guiding principle that [Saint Alancia's](Saint-Alancia's) was named after her.
 
-Founding Mother Aurora
-Founding Mother Fallulah
-Founding Mother Kusankhana
-Founding Mother Mara
+**Founding Mother Aurora**
+
+**Founding Mother Fallulah**
+
+**Founding Mother Kusankhana**
+
+**Founding Mother Mara**
