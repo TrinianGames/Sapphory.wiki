@@ -4,4 +4,4 @@ Nyinyo Weed is a plant that grows natively in Sapphory.  When consumed it has po
 
 ### Appearances
 
-In [Christmas Eva](Christmas-Eva), Missy uses Nyinyo Weed to compel her classmates and teacher to participate in an orgy.
+In [Christmas Eva](Christmas-Eva), [Missy](Missy-(Character)) uses Nyinyo Weed to compel her classmates and teacher to participate in an orgy.
