@@ -12,8 +12,8 @@ Information about the Founding Mothers is well documented in [Sapphorian history
 
 **Founding Mother Aurora**, also known as Aurora the wise, hailed from Great Britain and was the ship's translator.  A skilled diplomat, Aurora mediated many early disputes among the island's settlers and spearheaded attempts to negotiate with the [outside world](The-Outside-World).  Later, she averted civil war by brokering the [Treaty of Fivaviana](Treaty-of-Fivaviana).
 
-**Founding Mother Fallulah**
+**Founding Mother Fallulah**, also known as Fallulah the Nurturer, had been born in one of the most beautiful parts of her native Finland, and was a keen botanist.  In Sapphory, she set her hand to ensuring that beauty and aesthetics would be at the heart of the colonisation effort, and [Fallulah Park](Fallulah-Park) in [Sapphory City](Sapphory-City) is named in her honour.
 
-**Founding Mother Kusankhana**, also known as Kusankhana the Merciful, from South Korea was the ship's doctor and a brilliant geneticist.  She pioneered the revolutionary [Female Asexual Reprodution](Female-Asexual-Reproduction) process, which was the final piece of the puzzle in establishing and maintaining an all-female society.
+**Founding Mother Kusankhana**, also known as Kusankhana the Merciful, from South Korea was the ship's doctor and a brilliant geneticist.  She pioneered the revolutionary [Female Asexual Reproduction](Female-Asexual-Reproduction) process, which was the final piece of the puzzle in establishing and maintaining an all-female society.
 
-**Founding Mother Mara**
+**Founding Mother Mara**, also known as Mara the Passionate was from Italy.  She believed that faith was central to a good life, and founded Sapphory's church.
