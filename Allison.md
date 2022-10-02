@@ -1,3 +1,3 @@
 _This article is a stub.  It will be expanded in the future._
 
-Allison is a 21-year-old schoolgirl at [Saint Alancia's](Saint-Alancia's) where she is in third year.  She is a redhead with brown eyes and her lithe frame conceals surprisingly high strength.  She is a member of the [Bad Girls](Bad-Girls) and is cruel and violence-loving.  This later helps [Missy](Missy-(Character)) and [Jessica](Jessica) recruit her into [Miss Cuchucha](Valerie-Cuchucha)'s after school [Wrestling Club](Wrestling-(High-School).
+Allison is a 21-year-old schoolgirl at [Saint Alancia's](Saint-Alancia's) where she is in third year.  She is a redhead with brown eyes and her lithe frame conceals surprisingly high strength.  She is a member of the [Bad Girls](Bad-Girls) and is cruel and violence-loving.  This later helps [Missy](Missy-(Character)) and [Jessica](Jessica) recruit her into [Miss Cuchucha](Valerie-Cuchucha)'s after school [Wrestling Club](Wrestling-(High-School)).
