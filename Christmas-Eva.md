@@ -1,5 +1,7 @@
 Christmas Eva is a 2021 short video game developed by Trinian Games and the second title in the [Missy](Missy-(Game)) universe.  It is a spinoff, but is not considered canon in the main game's story.  The game is completed and was released to supporters on 20th December 2021 and the general public on 22nd December 2021.
 
+Like [Missy](Missy-(Game)), Christmas Eva is an adult title featuring graphic depictions of nudity and lesbian sex, and is thus unsuitable for under-18s.
+
 ### Plot
 
 The player takes the role of [Eva Paris](Eva-Paris), the first year teacher at [Saint Alancia's](Saint-Alancia's), who has taken six of her girls, [Missy](Missy-(Character)), [Abbie](Abbie), [Jessica](Jessica), [Lola](Lola), [Stacey](Stacey) and [Mary](Mary) to a winter retreat high on [Mount Puki](Mount-Puki).  The story begins as the women arrive at the cabin.
