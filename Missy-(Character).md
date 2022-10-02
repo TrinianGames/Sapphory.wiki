@@ -4,6 +4,14 @@ Missy is an 18-year-old schoolgirl and the protagonist of the game.  She is 5'9"
 
 Missy is a first year high school girl, attending [Saint Alancia's School for Girls](Saint-Alancia's) in [Miss Paris](Eva-Paris)'s class.  Prior to this, she attended [Sapphory City Central Middle School](Sapphory-City-Central-Middle-School).  She is considered to be of above-average intelligence, but conceals this with ditziness and inattentiveness, which can sometimes land her in trouble.
 
+### Character
+
+Many of Missy's character traits are to be determined by the player, however, she does have some "hard-coded" characteristics that will come through regardless of how she is piloted.  She is naturally somewhat submissive to authority, owing to the way Sapphorian girls are raised to respect and fear those in charge.  She addresses every woman older than herself as "Miss," in the same manner as her schoolteachers.  The only exception appears to be Karen, but this is likely due to familiarity.
+
+She is also a positive and upbeat person, in spite of the harsh regimes under which she suffers both at home and at school.  She frequently responds to humiliation with gallows humour.  She is very girly, to the point of being stereotypical, her main interests being shoes, clothes and beauty.
+
+Missy is a nymphomaniac.  She has a very high sex drive, even for a Sapphorian, and spends much of her time fantasizing about other women.  She masturbates multiple times a day and will frequently reference her desire to sleep with the women around her.  Nonetheless, the player can choose to play her as such or to restrain her from acting upon these impulses.
+
 ### Family
 
 Missy has two mothers, [Renée](Renee) and [Ezra](Ezra).  She is an only child.  Both are wanted slavers on the run from the authorities.  Missy was convicted of helping them to flee the [guards](Town-Guards) before they could be arrested and was placed with her current carer [Karen](Karen) as a punishment.
