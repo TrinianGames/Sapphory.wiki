@@ -1,3 +1,29 @@
-_This article is a stub.  It will be expanded in the future._
+Miss Eva Paris is the first year class teacher at [Saint Alancia's](Saint-Alancia's).  She is 29 years old, has raven-black hair and dark grey eyes.  She is outstandingly attractive, even by Sapphorian standards.  She is usually seen wearing a figure-hugging red dress with a hemline above the knee and matching high heels.  Miss Paris believes above all else that a woman's appearance and demeanour matter, living this reality every day and attempting to instil the same self-discipline within her pupils.
 
-Miss Eva Paris is the first year class teacher at [Saint Alancia's](Saint-Alancia's).  She is 29 years old, has raven-black hair and dark grey eyes.  She is considered outstandingly attractive, even by Sapphorian standards.  She is usually seen wearing a figure-hugging red dress with a hemline above the knee and matching high heels.  Miss Paris believes above all else that a woman's appearance and demeanour matter, living this reality every day and attempting to instil the same self-discipline within her pupils.
+### School days
+
+Eva attended [Saint Alancia's](Saint-Alancia's) for 5 years between the ages of 18 and 23.  She recalls her time at the school as being very strict.  She recalls being punished on numerous occasions, notably for flashing her panties unintentionally.  She is quite open about the indignities she suffered while a pupil at Saint Alancia's and believes it has made her the woman she is today.  In her fifth year, she was offered the position of prefect, a job she took to with gusto, perhaps gaining an appreciation for having power over schoolgirls at that time.
+
+### University
+
+After her fifth year at Saint Alancia's, Miss Paris attended the University of [Okonrin](Okonrin).  It was during her time in the more fractious Eastern Sapphory that her already strong patriotism became a defining aspect of her character, when she realised that there were those who wished to divide [Sapphory](Island-of-Sapphory).  She became heavily involved in pro-Sapphorian student politics.  She also became an amateur nude model during her time at university, and had a casual sexual relationship with her photographer, whom she remembers very fondly.  She graduated university with a First Class Honours Degree in Sapphorian History.
+
+### First Year Teacher
+
+Miss Paris returned to [Sapphory City](Sapphory-City) after university and began her career at Saint Alancia's at the age of 28, working as a cover-supply teacher.  Working alongside many of the women who had only a few years earlier taught (and punished) her was a strange experience for her, but she was praised for her ruthlessness and poise by her new co-workers.  During her first year working at the school, she taught all five year groups at one time or another, and finally, after the First Year class teacher [Gladys Boceta](Gladys-Boceta) retired to fight an illness, Miss Paris was offered the job of replacing her by [the headmistress](Gloria-Whorle).
+
+She found the first year class to be an undisciplined and disobedient group on the whole, punishing [Abbie](Abbie) for talking in class in their very first lesson period.  She was secretly pleased to have been able to make an example of a girl early on.  She is particularly focused on improving the behaviour of [Jessica](Jessica), and (depending on how she is played,) perhaps also [Missy](Missy-(Character)).  Beyond this, however, she does have a (somewhat concealed) fondness for her girls, being especially pleased that they seem so interested in her lessons on History that are her own passion.
+
+Nonetheless, she is determined to punish any and all misbehaviour without fear or favour, being completely convinced that she is doing her girls a favour in preparing them for life in the harsh and unforgiving nation into which they were born.
+
+### Life outside School
+
+Miss Paris lives in the Apartment building close to the school.  Her flat is currently not accessible in game.  Nothing else is yet known about her life outside of teaching.
+
+### Family
+
+Nothing is known so far about Miss Paris's Family.  In [Christmas Eva](Christmas-Eva) she says that her mothers serve in the military, but as the entire game is a fantasy that [Missy](Missy-(Character)) is having, nothing any of the other characters say can be taken as being the truth.
+
+### Trivia
+
+She is the only one of the Saint Alancia's faculty who's name is neither a pun nor a foreign word for "Lesbian," "Woman" or "Vagina."
