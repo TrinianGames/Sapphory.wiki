@@ -9,7 +9,10 @@
 The Sapphorian economy | 
 [Princess Selina III](Princess-Selina) | 
 [The Nobility](The-Nobility) | 
-[Homo Sapphorians](Homo-sapphorians)
+[Homo Sapphorians](Homo-sapphorians) | 
+[Legal Slavery](Slavery-(Legal)) |
+[Illegal Slavery](Slavery-(Illegal))
+
 ## Character information
 
 ### Unaligned Schoolgirls<br>
