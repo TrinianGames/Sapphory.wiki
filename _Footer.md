@@ -10,7 +10,7 @@ The Sapphorian economy |
 [Princess Selina III](Princess-Selina) | 
 [The Nobility](The-Nobility) | 
 [Homo Sapphorians](Homo-sapphorians) | 
-[Legal Slavery](Slavery-(Legal)) |
+[Legal Slavery](Legal-Slavery) |
 [Illegal Slavery](Slavery-(Illegal))
 
 ## Character information
@@ -59,7 +59,7 @@ Fourth Year<br>
 ### [The Popular Girls](Popular-Girls)
 [Angel](Angel) |
 [Becky](Becky) | 
-[Jennifer](Jennifer)
+[Jennifer](Jennifer) | 
 [Malia](Malia) | 
 [Megan](Megan) | 
 [Melanie](Melanie) | 
