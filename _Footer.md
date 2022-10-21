@@ -99,7 +99,7 @@ Fourth Year<br>
 
 ## Game Locations
 [Sapphory City](Sapphory-City)<br>
-[Saint Alancia's School for Girls](Saint-Alancia's) | 
+[Saint Alancia's School for Girls](Saint-Alancia's)  - [The Punishment Plinth](Punishment-Plinth) | 
 [Lady Flower Estate](Lady-Flower-Estate) | 
 [Honeypot Fields](Honeypot-Fields) | 
 [Lady Gardens](Lady-Gardens) | 
