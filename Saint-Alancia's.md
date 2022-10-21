@@ -58,8 +58,8 @@ A sure-fire way to humiliate young women, who are at a very body-conscious age, 
 
 Relatively minor misbehaviour will result in a girl merely being stripped to her underwear.  This is often used to correct smaller breaches of the rules with minimal disruption, and often a teacher will simply make a girl spend the lesson in her underwear, either at her desk or facing the wall, or perhaps perform a few laps of the classroom.  For more serious breaches, her bra and/or panties can also be removed.  The length of time a girl will remain undressed, and in front of how many observers, can also be varied according to the teacher's desire.
 
-**The Punishment Plinth**
-[Main article](The-Punishment-Plinth)
+**The Punishment Plinth**<br>
+[Main article](Punishment-Plinth)
 
 At the centre of the school, on the intersection between the two main corridors is a raised wooden dais known as the Punishment Plinth.  Girls who have misbehaved badly enough are stripped and made to stand on it with their hands on their heads, either in their underwear, panties or in serious cases, completely naked.
 
