@@ -6,4 +6,6 @@ Girls made to stand on the punishment plinth are first stripped of some or all o
 
 Girls are strictly forbidden from touching or photographing girls on the punishment plinth, and they themselves will be put on it if they break these rules.  The school have installed CCTV cameras to monitor the area, though there is a rumour among the pupils that the true purpose of the cameras is to provide the teachers with entertainment.
 
+### Uses in other schools
+
 Punishment plinths are common sights in Sapphorian High Schools, though [Nissa](Nissa) informs [Missy](Missy-(Character)) that her previous school [Ubufazi College](Ubufazi-College) called it by a different name.  Some of [Sapphory City](Sapphory-City)'s more strict middle schools will have their own version, though girls made to stand on it must remain fully clothed as they are under 18.  This practice is mildly frowned upon, but middle schools which do so defend it as being useful in preparing their girls for the much worse version to come when they graduate to high school and lessen the shock.
