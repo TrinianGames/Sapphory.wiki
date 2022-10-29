@@ -12,7 +12,8 @@ The Sapphorian economy |
 [The Nobility](The-Nobility) | 
 [Homo Sapphorians](Homo-sapphorians) | 
 [Legal Slavery](Legal-Slavery) |
-[Illegal Slavery](Illegal-Slavery)
+[Illegal Slavery](Illegal-Slavery) | 
+[Marriage](Marriage)
 
 ## Character information
 
