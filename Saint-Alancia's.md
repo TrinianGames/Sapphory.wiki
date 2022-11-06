@@ -40,7 +40,7 @@ Moderate offences: (eg. rudeness to a teacher, wearing incorrect uniform) A pant
 
 Serious offences: (eg. Fighting, bullying, insubordination.)  The girl will usually be stripped completely naked and/or spanked in front of the class.  She may also be ordered to stand on the punishment plinth.
 
-Repeated serious offences: Girls who's behaviour does not improve may face escalating punishments.  In the first instance, they are sent to see the Headmistress, who will impose a more extreme version of one of the existing punishments.  For very serious and repeat offenders, the school has bondage and the punishment outfit at its disposal.
+Repeated serious offences: A girl who's behaviour does not improve may face escalating punishments.  In the first instance, they are sent to see the Headmistress, who will impose a more extreme version of one of the existing punishments.  For very serious and repeat offenders, the school has bondage and the punishment outfit at its disposal.
 
 After any punishment is completed, the punished pupil is expected to thank her teacher for correcting her.
 
@@ -51,6 +51,8 @@ New arrivals to Saint Alancia's learn quickly that most teachers do not care who
 The staple punishment of teachers at Saint Alancia's is to spank the girls.  There are a number of variations on this theme.  Girls may be spanked with their clothes and underwear on or off.  A girl may be spanked fully clothed, completely naked or anything in between, panties can be up or down, and the correction can occur in private or publicly.  All variants are permissible and are completely at the teacher's discretion.  The number of strokes is also up to the teacher.  It is common for a spanked girl to be made to face the wall for a period of time afterwards, with her reddened backside visible to make it clear what has happened to her.  As an added humiliation, she is made to put her hands on top of her head.
 
 Normally, spankings will take place in a classroom, with the girl made to bend over the teacher's desk.  She is usually forced to face away from the rest of the class so that they can see her bottom.  It has also been known, however, for a teacher to sit in a chair and take the punished girl over her knee.  This is a particularly humiliating position in which to be spanked, especially in front of one's peers.  It is also sometimes the case that a girl will be made to stand hands-on-head facing the class (naked or at least partially undressed) while being spanked standing up, so that her peers can see her face during the punishment.  Again, the only limits to the variations are physics and the teacher's imagination.
+
+Hand spankings are overwhelmingly the most commonly used by Sapphorian high school teachers, as although spanking with implements such as rulers, paddles or even switches are permitted, the teacher must not break the skin nor injure the punished girl.  Since the purpose of spankings is to humiliate, rather than injure, it is not seen as desirable to cause more physical pain than is necessary.
 
 **Stripping**
 
