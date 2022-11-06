@@ -52,7 +52,7 @@ The staple punishment of teachers at Saint Alancia's is to spank the girls.  The
 
 Normally, spankings will take place in a classroom, with the girl made to bend over the teacher's desk.  She is usually forced to face away from the rest of the class so that they can see her bottom.  It has also been known, however, for a teacher to sit in a chair and take the punished girl over her knee.  This is a particularly humiliating position in which to be spanked, especially in front of one's peers.  It is also sometimes the case that a girl will be made to stand hands-on-head facing the class (naked or at least partially undressed) while being spanked standing up, so that her peers can see her face during the punishment.  Again, the only limits to the variations are physics and the teacher's imagination.
 
-Hand spankings are overwhelmingly the most commonly used by Sapphorian high school teachers, as although spanking with implements such as rulers, paddles or even switches are permitted, the teacher must not break the skin nor injure the punished girl.  Since the purpose of spankings is to humiliate, rather than injure, it is not seen as desirable to cause more physical pain than is necessary.
+Hand spankings are overwhelmingly the most commonly used by Sapphorian high school teachers, as although spanking with implements such as rulers, paddles or even switches are permitted, the teacher must not break the skin nor injure the punished girl.  Since the purpose of spankings is to humiliate, rather than hurt, it is not seen as desirable to cause more physical pain than is necessary.
 
 **Stripping**
 
