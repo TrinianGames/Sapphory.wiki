@@ -10,4 +10,4 @@ Her demeanour towards most other characters oscillates between disdain and outri
 
 ### Relationship with Missy
 
-Jessica is overtly hostile to [Missy](Missy-(Character)) and this is a cover for the fact that she is attracted to her.
+Jessica is overtly hostile to [Missy](Missy-(Character)) and this is a cover for the fact that she is attracted to her.  Jessica has been described as a Tsundere, and displays many character traits consistent with this, though will have a character arc partly determined by the player.
