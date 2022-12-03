@@ -1,0 +1,3 @@
+_This article is a stub that refers to a non-game location.  It may be expanded in the future._
+
+Discovery Point is the name given to a coastal promontory north of [Sapphory City](Sapphory-City) which is known to be the place that the ship carrying the [Founding Mothers](The-Founding-Mothers) first made landfall.  It has been turned into a minor tourist attraction, with plaques containing information about the discovery of the island, and a gift shop.  [Missy](Missy-(Character)) explains that from the point-of-view of a teenager, it is incredibly boring.
