@@ -96,8 +96,8 @@ Fourth Year<br>
 [Gladys Boceta](Gladys-Boceta) |
 [Karen](Karen) |
 [Lara](Lara) |
-[Rosaleigh](Rosaleigh-Khymer)
-
+[Rosaleigh](Rosaleigh-Khymer) |
+[Queen Maxine](Queen-Maxine)
 
 ## Game Locations
 [Sapphory City](Sapphory-City)<br>
