@@ -134,7 +134,8 @@ Taiwhanga |
 [Okonrin Separatist Movement, The](Okonrin-Separatists) |
 [Town Guards](Town-Guards) |
 [Treaty of Fivaviana, The](Treaty-of-Fivaviana) | 
-[Uniform Inspection](Uniform-Inspection)
+[Uniform Inspection](Uniform-Inspection) |
+[Young Founders](Young-Founders)
 
 ## Games
 [Missy](Missy-(Game)) | [Christmas Eva](Christmas-Eva) | [A Christmas Karen](A-Christmas-Karen)
