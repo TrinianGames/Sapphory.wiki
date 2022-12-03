@@ -120,7 +120,8 @@ Madivin |
 [Okonrin](Okonrin) | 
 Saparos | 
 Silka | 
-Taiwhanga 
+Taiwhanga |
+[Discovery Point](Discovery-Point)
 <br>
 [Mariana Primary School](Mariana-Primary-School) | 
 [Sapphory City Central Middle School](Sapphory-City-Central-Middle-School) | 
