@@ -7,7 +7,7 @@
 [Sapphorian laws and customs](Laws-of-Sapphory) | 
 [The Outside World](The-Outside-World) | 
 [Female Asexual Reprodution](Female-Asexual-Reproduction) | 
-The Sapphorian economy | 
+[The Sapphorian economy](Sapphorian-Economy) | 
 [Princess Selina III](Princess-Selina) | 
 [The Nobility](The-Nobility) | 
 [Homo Sapphorians](Homo-sapphorians) | 
