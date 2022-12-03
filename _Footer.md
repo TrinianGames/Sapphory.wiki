@@ -13,7 +13,8 @@
 [Homo Sapphorians](Homo-sapphorians) | 
 [Legal Slavery](Legal-Slavery) |
 [Illegal Slavery](Illegal-Slavery) | 
-[Marriage](Marriage)
+[Marriage](Marriage) |
+[The Ancient World](Ancient-World)
 
 ## Character information
 
@@ -99,6 +100,7 @@ Fourth Year<br>
 [Rosaleigh](Rosaleigh-Khymer) |
 [Queen Maxine](Queen-Maxine)
 
+
 ## Game Locations
 [Sapphory City](Sapphory-City)<br>
 [Saint Alancia's School for Girls](Saint-Alancia's)  - [The Punishment Plinth](Punishment-Plinth) | 
@@ -121,7 +123,8 @@ Madivin |
 Saparos | 
 Silka | 
 Taiwhanga |
-[Discovery Point](Discovery-Point)
+[Discovery Point](Discovery-Point) | 
+[Wild Sapphory](Wild-Sapphory)
 <br>
 [Mariana Primary School](Mariana-Primary-School) | 
 [Sapphory City Central Middle School](Sapphory-City-Central-Middle-School) | 
@@ -134,7 +137,7 @@ Taiwhanga |
 [Okonrin Separatist Movement, The](Okonrin-Separatists) |
 [Town Guards](Town-Guards) |
 [Treaty of Fivaviana, The](Treaty-of-Fivaviana) | 
-[Uniform Inspection](Uniform-Inspection) |
+[Uniform Inspection](Uniform-Inspection) | 
 [Young Founders](Young-Founders)
 
 ## Games
