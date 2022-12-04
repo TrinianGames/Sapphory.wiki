@@ -1,5 +1,3 @@
-_This article is a stub.  It will be expanded in the future._
-
 "Wild Sapphory" is the name given to the vast majority of the [Sapphorian landmass](Island-of-Sapphory) that exists outside of the cities and towns.  The name is a misnomer, for although the monarchy's control is less stifling here than it is in the large population centres, the [Sapphorian Government](Sapphorian-Government) does nonetheless exert complete control of the entire country.  The citizens out here have a greater degree of freedom and autonomy than those in the cities, but there are still [town guards](Town-Guards) on every street and no one escapes [tribute](Sapphorian-Economy) or the reach of the law.
 
 ### Composition
