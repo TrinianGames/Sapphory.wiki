@@ -12,6 +12,10 @@ The setting of Missy is [Sapphory](Island-of-Sapphory), an island nation inhabit
 
 The game's primary gameplay loop follows a repeating, procedurally generated school day.  This consists of 4 lesson periods, with morning, lunchtime and afternoon breaks in between, plus an after-school period in which the player may join an after school club or activity unless Missy has been ordered to report for punishment.
 
+### Free Roaming
+
+The player controls the progression of time and can start a new school day by going to Missy's bed.  After each school day is over, the player may free roam around the game world for as long as they like before initiating the next day.  The main game overworld is [Sapphory City](Sapphory-City) and a number of the game's quests take place entirely outside of school.
+
 ### Characters
 
 The game has a large and growing cast of characters, including Missy's school friends and teachers, family and many other inhabitants of Sapphory.  Each of the 20 other girls in Missy's class at school has her own name, unique personality and character model, as do many of the girls in other year groups at the school.
