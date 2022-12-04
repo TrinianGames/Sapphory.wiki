@@ -1,5 +1,3 @@
-_This article is a stub.  It will be expanded in the future._
-
 Jessica Merkin is an 18-year-old schoolgirl who lives in [Lady Gardens](Lady-Gardens) in [Sapphory City](Sapphory-City) and is in first year at [Saint Alancia's](Saint-Alancia's). She has brown hair and eyes, is of average height, weight and build and is very beautiful and highly intelligent, though she conceals this well.
 
 Jessica is a member of the [Bad Girls](Bad-Girls), acting as the de-facto leader of the first year group.  She wears their trademark red ribbons in her hair, and is somewhat proud of her membership of the group.
