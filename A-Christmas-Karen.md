@@ -21,6 +21,6 @@ After Missy ravishes her, [Karen](Karen) finds herself back home in bed, unsure 
 
 ### Wider Significance
 
-The game has very little impact on the story of [Missy](Missy-(Game).  Most of the events depicted happened only to Karen and have little to no effect on her disposition.  Despite the seeming lesson of Christmas Future being that she got there by tormenting [Missy](Missy-(Character)), she immediately returns to doing this.
+The game has very little impact on the story of [Missy](Missy-(Game)).  Most of the events depicted happened only to Karen and have little to no effect on her disposition.  Despite the seeming lesson of Christmas Future being that she got there by tormenting [Missy](Missy-(Character)), she immediately returns to doing this.
 
 The game serves as character development for [Karen](Karen) as we see elements of her past and gain an insight into how she became the woman she is, indicating that in the cases of some [Sapphorian](Homo-sapphorians) women, the harsh and humiliating treatment they receive as schoolgirls can unlock sadistic characteristics in them.
