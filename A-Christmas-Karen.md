@@ -1,5 +1,3 @@
-_This article is a stub.  It will be expanded in the future._
-
 A Christmas Karen is an short video game developed by Trinian Games for Christmas 2022.  It is the third game in the [Missy universe](Missy-Cinematic-Universe) and was released to supporters on 16th December 2022 and the public on 21st December 2022.  The player takes the role of [Karen](Karen).  Like it's predecessors, the game features adult themes and is 18+ and NSFW.
 
 ### Story<br>
