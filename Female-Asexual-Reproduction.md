@@ -34,7 +34,7 @@ Most Sapphorian girls are birthed naturally, with about 20-25% being born throug
 
 Though it has been the exception throughout history, the [Sapphorian Government](Sapphorian-Government) has the power to limit or deny applications for reproductive licences for the purposes of population control.  The government's ideal mandated size for Sapphory's population is 25,000,000 and should it approach or exceed this number, reproduction will be curtailed while it is brought back to normal levels.
 
-The Sapphorian Government is well aware that its policy of intertia can lead to stagnation, and has thought long and hard throughout the centuries as to how this can be avoided.  Population control is strict, and is held between 21 ad 25 million and any given time, with strict methods of control.
+The Sapphorian Government is well aware that its policy of intertia can lead to stagnation, and has thought long and hard throughout the centuries as to how this can be avoided.  Population control is strict, and is held between 21 and 25 million at any given time, with strict methods of control.
 
 At 25,000,000+ the country is considered to be full, and will institute a one-in-one-out policy.  Reproductive licences will be denied until the population can be brought back to acceptable levels, and a sufficient number of the older generation have died out.  Even the nobility will be subject to this rule.  This has not happened, however for over 200 years.
 
