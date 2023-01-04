@@ -33,3 +33,19 @@ Most Sapphorian girls are birthed naturally, with about 20-25% being born throug
 ### Population Control
 
 Though it has been the exception throughout history, the [Sapphorian Government](Sapphorian-Government) has the power to limit or deny applications for reproductive licences for the purposes of population control.  The government's ideal mandated size for Sapphory's population is 25,000,000 and should it approach or exceed this number, reproduction will be curtailed while it is brought back to normal levels.
+
+The Sapphorian Government is well aware that its policy of intertia can lead to stagnation, and has thought long and hard throughout the centuries as to how this can be avoided.  Population control is strict, and is held between 21 ad 25 million and any given time, with strict methods of control.
+
+At 25,000,000+ the country is considered to be full, and will institute a one-in-one-out policy.  Reproductive licences will be denied until the population can be brought back to acceptable levels, and a sufficient number of the older generation have died out.  Even the nobility will be subject to this rule.  This has not happened, however for over 200 years.
+
+At 24,900,000-25,000,000 couples will be permitted a maximum of two daughters in order to sustain the population at this ideal level, and unmarried women will be denied reproductive licencing.  Couples may sell their reproductive rights to one or both daughters, and a market has been known to develop for the rights to reproduce more than twice.  The nobility are exempt from these rules.  This policy was last instituted around 100 years ago.
+
+At 23,000,000-24,900,000 no special rules are put in place, and couples may reproduce as they desire.  This has been the case for most of Sapphory's history, and is true right now.  Because most Sapphorian couples will have an average of 2.2 daughters, the population has a tendency to sustain itself at around this level.
+
+At 22-23,000,000 Sapphory will be considered underpopulated.  The last time this happened was nearly 400 years ago and a number of non-mandatory pro-natal policies were sufficient to correct it.  A campaign of public propaganda to "breed for the future of Sapphory" together with tribute breaks for couples having more than two daughters was easily enough to increase the population to acceptable levels.
+
+At 21-22,000,000 Sapphory will be considered severely underpopulated.  This has never happened, but contingency plans drawn up by the government include strong propaganda campaigns, free childcare, relaxed immigration laws and a temporary ban on abortion.  The plan stops short of mandating reproduction.
+
+Below 21,000,000 would be considered a population emergency and extreme measures would be taken.  Under this scenario, all of the above measures would be activated, and all legal slaves of childbearing age would be requisitioned and impregnated.  This plan would, of course, be extremely problematic were it ever to be attempted, as there is a considerable question mark over the status of girls born to slaves.  Slave girls have no reproductive rights, so compelling them to breed is not a problem, but under normal circumstances, they are not allowed to breed, except in the (exceptionally rare) circumstance that for some reason an owner wishes to have a baby with her slave.
+
+It has therefore never been established firstly who would be progenitor mothers to all these slaves' chilren, and then what the status of the children themselves would be.  Sapphorians cannot be born into slavery, and the country's strong focus on family values means that few children are given up for adoption, meaning the infrastructure to deal with large numbers of orphans does not exist.  Fortunately for the Sapphorian government, these questions have never yet had to be answered.
