@@ -1,5 +1,7 @@
 Female Asexual Reproduction is the process by which [Sapphorian](Homo-sapphorians) women procreate.  Broadly, its purpose is to allow a child to be conceived by two women with no need for a male to be involved.  It has been widely available for most of [Sapphory's](Island-of-Sapphory) history, though can be constrained by the [government](Sapphorian-Government) for population control purposes.  The process involves extracting genetic material from both mothers, then implanting the viable embryo into the natal mother.  Children born from this process are always girls and invariably grow up to become lesbians.
 
+The second mother is known as the Progenitor Mother.  However, these are purely semantic terms, as the genetic material of both women is used equally, and either is capable of carrying the child, so to compare the Progenitor Mother to a "father" would be inaccurate and meaningless.
+
 Due to the genetic differences between girls born through Female Asexual Reproduction and humans born naturally, it was eventually agreed that such women are no longer true Homo sapiens, and they became known as [Homo sapphorians](Homo-sapphorians).
 
 ### History
