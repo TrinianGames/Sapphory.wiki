@@ -134,7 +134,7 @@ Taiwhanga |
 ## Misc. Game Concepts
 [High School Wrestling](Wrestling-(High-School)) |
 [Nyinyo Weed](Nyinyo-Weed) | 
-[Tinkleflower](Tinkleflower)) | 
+[Tinkleflower](Tinkleflower) | 
 [Okonrin Separatist Movement, The](Okonrin-Separatists) | 
 [Town Guards](Town-Guards) | 
 [Treaty of Fivaviana, The](Treaty-of-Fivaviana) | 
