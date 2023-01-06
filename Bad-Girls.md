@@ -26,6 +26,10 @@ _Third Year_<br>
 _Fourth Year_<br>
 [Poppy](Poppy)<br>
 
+_Former Bad Girls_<br>
+[Kaitlyn](Kaitlyn)<br>
+
+
 ### Trivia
 
 The Bad Girls' distinctive red ribbons were added to differentiate their sprites in the game, so the player would have a clue that they were about to talk to a bad girl, and were the best thing available in the VX Ace sprite maker.  Later, when the game was migrated to RPG Maker MZ and the sprites were remade, there were no ribbons available, so they had to be re-made from scratch, using the VX Ace ribbons as a starting point.
