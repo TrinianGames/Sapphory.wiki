@@ -106,7 +106,7 @@ Fourth Year<br>
 [Sapphory City](Sapphory-City)<br>
 [Saint Alancia's School for Girls](Saint-Alancia's)  - [The Punishment Plinth](Punishment-Plinth) | 
 [Lady Flower Estate](Lady-Flower-Estate) | 
-[Honeypot Fields](Honeypot-Fields) | 
+[Honeypot Fields](Honeypot-Fields) - [The Furry Beaver](Furry-Beaver) | 
 [Lady Gardens](Lady-Gardens) | 
 [Mount Puki](Mount-Puki) | 
 [The Red Light District](The-Red-Light-District) - [Cervexa](Cervexa) - [The Pussy Pit](The-Pussy-Pit) | 
