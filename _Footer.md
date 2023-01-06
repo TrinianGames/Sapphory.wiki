@@ -95,6 +95,7 @@ Fourth Year<br>
 [Captain Elysee](Captain-Elysee) | 
 [Emily](Emily) | 
 [Gladys Boceta](Gladys-Boceta) |
+[Kaitlyn](Kaitlyn) | 
 [Karen](Karen) |
 [Lara](Lara) |
 [Rosaleigh](Rosaleigh-Khymer) |
