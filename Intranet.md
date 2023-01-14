@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+The Intra-Sapphorian High Speed Network, or intranet for short, is all that remains of the ancient world's internet.  The network covers the whole of Sapphory.  Its underlying architecture, much like ancient China's is designed in such a way as to give the state complete access and control.  Its lack of a deep or dark web, and use of a user token system completely eliminates privacy or anonymity, which makes it quite unlike the internet of old.  For example, the posting of revenge porn or any other form of obscene material without the subject's consent is impossible to do without being caught, and so does not happen.
