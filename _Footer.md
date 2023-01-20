@@ -79,7 +79,8 @@ Fourth Year<br>
 [Miss Musumi](Francesca-Musumi) |
 [Miss Paris](Eva-Paris) | 
 [Miss Pupusa](Stephanie-Pupusa) | 
-[Miss Whorle](Gloria-Whorle)
+[Miss Whorle](Gloria-Whorle) | 
+[Miss Fafine](Helena-Fafine)
 
 ### Parents
 [Carmella](Carmella) |
