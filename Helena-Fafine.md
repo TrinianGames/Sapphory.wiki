@@ -1,0 +1,1 @@
+Miss Helena Fafine is the school counsellor at [Saint Alancia's School for Girls](Saint-Alancia's).  She cannot currently be met in the game and will be appearing in 0.6 in the quest _Avenging Angel_.
