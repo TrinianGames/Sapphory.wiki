@@ -66,6 +66,10 @@ At the centre of the school, on the intersection between the two main corridors 
 
 Being put on the plinth guarantees that the girl's humiliation will be seen by the entire school.  Every pupil and teacher needs to pass by it multiple times during the day and it is set up and lit in such a way as to turn the girl into a spectacle.  Other pupils are not allowed to touch or photograph girls on the punishment plinth, and can be placed on it themselves for breaking this rule.  However, they are encouraged to shame and humiliate others to aid in their correction.  A camera feed is linked to the staff room, ostensibly for security purposes.
 
+**Isolation**
+
+Isolation is a new form of punishment which will be introduced in release 0.6.
+
 ### Prefects
 
 The teachers are able to appoint fifth year [Prefects](The-Prefects) to assist them in maintaining order.  These are usually the most trusted and well-behaved girls.  The prefects are granted several powers, including the ability to strip girls as far as their underwear and put them on the punishment plinth.
