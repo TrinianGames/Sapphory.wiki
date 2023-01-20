@@ -100,7 +100,8 @@ Fourth Year<br>
 [Karen](Karen) |
 [Lara](Lara) |
 [Rosaleigh](Rosaleigh-Khymer) |
-[Queen Maxine](Queen-Maxine)
+[Queen Maxine](Queen-Maxine) |
+[Dr Kuntz](Wheta-Kuntz)
 
 
 ## Game Locations
