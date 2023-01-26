@@ -23,3 +23,5 @@ You can request information be added to this wiki by [emailing me](mailto:sainta
 I **LOVE** seeing your fan-made content!  It brings me great joy to see my world come alive to the extent that it inspires others to create works in it, and I have created this resource to help you to do so.  Please remember to send me links to your work so that I can see it for myself!
 
 Trinian.
+
+[Click here to see the most recent changes](https://github.com/TrinianGames/Sapphory/wiki/_history)
