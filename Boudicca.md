@@ -6,4 +6,4 @@ Measuring just under 800m from prow to stern, the ship is of a comparable size t
 
 ### Etymology
 
-In British history, [Boudicca](https://en.wikipedia.org/wiki/Boudica) was a warrior woman who led an uprising against the conquering Roman forces in AD60-61.
+In British history, [Queen Boudicca](https://en.wikipedia.org/wiki/Boudica) of the Iceni was a warrior woman who led an uprising against the conquering Roman forces in AD60-61.
