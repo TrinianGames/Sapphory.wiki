@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+In Sapphory, slavery is tightly regulated by the state. However, there are believed to be anything up to a hundred illegal slaver groups operating on the island, their sizes ranging from small bands who opportunistically snatch a few women to large organised crime syndicates employing more sophisticated methods like blackmail and usury.  
