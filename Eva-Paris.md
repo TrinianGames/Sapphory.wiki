@@ -16,6 +16,13 @@ She found the first year class to be an undisciplined and disobedient group on t
 
 Nonetheless, she is determined to punish any and all misbehaviour without fear or favour, being completely convinced that she is doing her girls a favour in preparing them for life in the harsh and unforgiving nation into which they were born.
 
+### The Reign of Jess
+_This section contains gameplay spoilers for the main storyline_
+
+Miss Paris subjects Missy to an intense day of punishment in Chapter 4, offering no explanation as to why. This goes against everything that has been established about her as a teacher, as she is always very clear about what misbehaviour she is punishing, since the goal is to correct it.
+
+It is later established that Miss Paris's actions are not her own, but are being controlled by Jessica. By the time the chapter ends, the player is no closer to finding out what Jessica has over Miss Paris that could cause her to act in such an extreme way.  Chapters 5 and 6 will answer these questions.
+
 ### Life outside School
 
 Miss Paris lives in the Apartment building close to the school.  Her flat is currently not accessible in game.  Nothing else is yet known about her life outside of teaching.
