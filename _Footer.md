@@ -149,3 +149,6 @@ Taiwhanga |
 
 ## Games
 [Missy](Missy-(Game)) | [Christmas Eva](Christmas-Eva) | [A Christmas Karen](A-Christmas-Karen)
+
+## April Fools gags
+[2022: Magical Missy](Magical-Missy) | [2023: Missy: World of Men](Missy-World-of-Men)
