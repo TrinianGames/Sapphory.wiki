@@ -22,11 +22,11 @@ The game has a large and growing cast of characters, including Missy's school fr
 
 Main characters:
 
-[Missy](Missy-(Character)) - The protagonist of the game. She is free-spirited and upbeat, but the rest is up to you.
-[Abbie](Abbie) - Missy's best friend and first love interest. She will also be playable in an upcoming update.
-[Jessica](Jessica) - The school bully, primary antagonist and... love interest.
-[Miss Paris](Eva-Paris) - Missy's teacher, a beautiful but very strict disciplinarian with a penchant for slinky dresses.
-[Karen](Karen) - Missy's psychotic carer, a cruel monster who delights in humiliating her.
+[Missy](Missy-(Character)) - The protagonist of the game. She is free-spirited and upbeat, but the rest is up to you.<br>
+[Abbie](Abbie) - Missy's best friend and first love interest. She will also be playable in an upcoming update.<br>
+[Jessica](Jessica) - The school bully, primary antagonist and... love interest.<br>
+[Miss Paris](Eva-Paris) - Missy's teacher, a beautiful but very strict disciplinarian with a penchant for slinky dresses.<br>
+[Karen](Karen) - Missy's psychotic carer, a cruel monster who delights in humiliating her.<br>
 
 ### Main Storyline
 
