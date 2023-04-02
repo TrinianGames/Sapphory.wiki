@@ -20,6 +20,14 @@ The player controls the progression of time and can start a new school day by go
 
 The game has a large and growing cast of characters, including Missy's school friends and teachers, family and many other inhabitants of Sapphory.  Each of the 20 other girls in Missy's class at school has her own name, unique personality and character model, as do many of the girls in other year groups at the school.
 
+Main characters:
+
+[Missy](Missy-(Character)) - The protagonist of the game. She is free-spirited and upbeat, but the rest is up to you.
+[Abbie](Abbie) - Missy's best friend and first love interest. She will also be playable in an upcoming update.
+[Jessica](Jessica) - The school bully, primary antagonist and... love interest.
+[Miss Paris](Eva-Paris) - Missy's teacher, a beautiful but very strict disciplinarian with a penchant for slinky dresses.
+[Karen](Karen) - Missy's psychotic carer, a cruel monster who delights in humiliating her.
+
 ### Main Storyline
 
 There are currently 4 chapters in the main story.  They cover Missy's first day of the new school term, a package delivery quest and a quest in which we learn more about Missy's mothers.  The fourth chapter _The Reign of Jess (Part 1)_ starts a new arc in which Missy will be the target of Jessica's malevolence.
