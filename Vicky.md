@@ -1,6 +1,6 @@
 _This article is a stub.  It will be expanded in the future._
 
-Vicky Valea is an 18-year-old schoolgirl in her first year at [Saint Alancia's School for Girls](Saint-Alancia's) in [Miss Paris](Eva-Paris)'s first year class.  She has Red hair (which according to [Melissa](Melissa) is not her natural colour,) and blue eyes. She is a member of the [Bad Girls](Bad-Girls) and is usually seen with [Jessica](Jessica) and [Emma](Emma).
+Vicky Valea is an 18-year-old schoolgirl in her first year at [Saint Alancia's School for Girls](Saint-Alancia's) in [Miss Paris](Eva-Paris)'s first year class.  She has red hair (which according to [Melissa](Melissa) is not her natural colour,) and blue eyes. She is a member of the [Bad Girls](Bad-Girls) and is usually seen with [Jessica](Jessica) and [Emma](Emma).
 
 ## Character
 
