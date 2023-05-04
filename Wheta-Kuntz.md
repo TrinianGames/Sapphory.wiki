@@ -5,7 +5,13 @@ Dr Wheta Kuntz MD is a 41-year-old Sapphorian woman.  She has white hair and gre
 ### In-game appearances
 _This section contains main storyline spoilers._
 
+## In Loco Parentis
+
 Dr Kuntz performs the humiliating medical exam on [Missy](Missy-(Character)) at the end of Chapter Three.  Four young medical students observe, and later participate in [Missy's](Missy-(Character)) torment, which culminates in her being tied up to prevent her resisting as they take turns inspecting her vagina.
+
+## A Christmas Karen
+
+Dr Kuntz is one of [The Ghost of Christmas Present's](Emily) house guests in the 2022 [Christmas special.](A-Christmas-Karen) She is similarly cold and unsympathetic of [Karen's](Karen) humiliation by the ghost, seeming to enjoy taunting and humiliating her. Because it is unclear whether any of the events of the game really happened, none of the scene is considered canon.
 
 ### Personality
 
