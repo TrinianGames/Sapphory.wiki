@@ -118,6 +118,7 @@ Fourth Year<br>
 [Mount Pleasant](Mount-Pleasant) | 
 [Kusankhana Hospital](Kusankhana-Hospital) | 
 [Fallulah Park](Fallulah-Park)
+[Sapphory City Docks](Sapphory-City-Docks)
 
 ## Non-game locations
 [Fivaviana](Fivaviana) | 
