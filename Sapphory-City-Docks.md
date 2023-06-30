@@ -1,0 +1,3 @@
+_This article is a stub. It will be expanded in the future._
+
+Sapphory City Docks is the waterfront area on the Western side of the City, facing out into the Isabella Bay. Dozens of ships come through it each day, most carrying cargo to or from other parts of the island. It is adjacent to [Lady Flower Estate](Lady-Flower-Estate) and is the only part of the city not protected by high walls (owing to being protected by high cliffs instead.) It is an in-game location, which [Missy](Missy-(Character)) must visit in order to progress the main storyline.
