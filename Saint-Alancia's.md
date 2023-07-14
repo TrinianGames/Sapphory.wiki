@@ -68,9 +68,9 @@ At the centre of the school, on the intersection between the two main corridors 
 
 Being put on the plinth guarantees that the girl's humiliation will be seen by the entire school.  Every pupil and teacher needs to pass by it multiple times during the day and it is set up and lit in such a way as to turn the girl into a spectacle.  Other pupils are not allowed to touch or photograph girls on the punishment plinth, and can be placed on it themselves for breaking this rule.  However, they are encouraged to shame and humiliate others to aid in their correction.  A camera feed is linked to the staff room, ostensibly for security purposes.
 
-**Isolation**
+**Isolation** ([Main article](Isolation))
 
-Isolation is a new form of punishment which will be introduced in release 0.6.
+Isolation is the punishment used on girls whom it would be unproductive to publicly humiliate, usually because they have incurred punishment deliberately, perhaps to show off. Victims are taken to a small, windowless room inside the school, where they are chained up naked and hoisted off the floor by machinery. They are then gagged, blindfolded and left there, usually for several hours. The experience is highly unpleasant, humiliating and boring at the same time, but the girl gains none of the notoriety that she sought as there are no witnesses.
 
 ### Prefects
 
