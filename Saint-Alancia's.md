@@ -1,5 +1,7 @@
 Saint Alancia's School for Girls is a High School in central [Sapphory City](Sapphory-City).  It was founded in SY 282 and formally opened by the Minister for Education that same year.  Its cohort are 18-23.  It is considered the best high school in Sapphory City.
 
+Saint Alancia's is the setting of much of the game, as the primary gameplay loop is the procedurally generated repeating school day.
+
 ### Etymology
 
 Saint Alancia's is named after [Founding Mother](The-Founding-Mothers) Alancia, who is credited with bringing universal education to [Sapphory](Island-of-Sapphory).  A large statue of Alancia herself stands at the visitor's entrance to the school.
