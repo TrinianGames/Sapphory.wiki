@@ -105,8 +105,11 @@ Fourth Year<br>
 
 
 ## Game Locations
+
+### [Saint Alancia's School for Girls](Saint-Alancia's)
+[The Punishment Plinth](Punishment-Plinth) | [Uniform Inspection](Uniform-Inspection) | [Isolation](Isolation) | [High School Wrestling](Wrestling-(High-School))
+
 [Sapphory City](Sapphory-City)<br>
-[Saint Alancia's School for Girls](Saint-Alancia's)  - [The Punishment Plinth](Punishment-Plinth) | 
 [Lady Flower Estate](Lady-Flower-Estate) | 
 [Honeypot Fields](Honeypot-Fields) - [The Furry Beaver](Furry-Beaver) | 
 [Lady Gardens](Lady-Gardens) | 
@@ -137,14 +140,13 @@ Taiwhanga |
 [Ubufazi College](Ubufazi-College)
 
 ## Misc. Game Concepts
-[High School Wrestling](Wrestling-(High-School)) |
 [Intranet](Intranet) | 
 [Nyinyo Weed](Nyinyo-Weed) | 
 [Tinkleflower](Tinkleflower) | 
 [Okonrin Separatist Movement, The](Okonrin-Separatists) | 
 [Town Guards](Town-Guards) | 
 [Treaty of Fivaviana, The](Treaty-of-Fivaviana) | 
-[Uniform Inspection](Uniform-Inspection) | 
+
 [Young Founders](Young-Founders) | 
 [SNS Boudicca](Boudicca) | 
 [Founder's Day](Founders-Day)
