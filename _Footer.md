@@ -109,7 +109,7 @@ Fourth Year<br>
 ### [Saint Alancia's School for Girls](Saint-Alancia's)
 [The Punishment Plinth](Punishment-Plinth) | [Uniform Inspection](Uniform-Inspection) | [Isolation](Isolation) | [High School Wrestling](Wrestling-(High-School))
 
-[Sapphory City](Sapphory-City)<br>
+### [Sapphory City](Sapphory-City)<br>
 [Lady Flower Estate](Lady-Flower-Estate) | 
 [Honeypot Fields](Honeypot-Fields) - [The Furry Beaver](Furry-Beaver) | 
 [Lady Gardens](Lady-Gardens) | 
