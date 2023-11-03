@@ -24,3 +24,17 @@ In the fourth chapter, [Miss Paris](Eva-Paris) subjects [Missy](Missy-(Character
 After school, [Missy](Missy-(Character)), [Abbie](Abbie) and [Miss Paris](Eva-Paris) are all stripped, spanked and humiliated as Jessica demonstrates and asserts her power over them.  Jessica informs [Missy](Missy-(Character)) that with [Miss Paris](Eva-Paris) under her control, she can and will do whatever she wants to her, and [Missy](Missy-(Character)) must also behave and play along or else she will do the same to [Abbie](Abbie).  Realising that becoming Jess's slave is the only way to save [Abbie](Abbie), Missy agrees to this.  The player is not given a choice in the matter, as [Missy](Missy-(Character))'s love for and desire to protect [Abbie](Abbie) overrides the player's ability to control her.
 
 In the final scene, [Missy](Missy-(Character)) is made to report naked to Jessica's house in [Lady Gardens](Lady-Gardens) where she is further humiliated, chained up, photographed and forced to perform oral sex on Jessica.  The chapter ends on this cliffhanger, with [Missy](Missy-(Character)) vowing to find a way to stop Jessica and free herself.
+
+### Trivia
+
+Jessica may have lost her virginity to [Emma](Emma), as the two have previously experimented sexually, including performing cunnilingus on one another.
+
+Jessica is a squirter, as revealed in the ending to chapter 4.
+
+Despite being a bad girl, Jessica always wears regulation white underwear.
+
+Jessica is far more confident about her body than most other girls. She enjoys wearing very short skirts, even outside school and seems less bothered than others when she is stripped. She is particularly proud of her legs.
+
+Jessica spends a lot of time on her hair, as mentioned in her Patreon/Subscribestar interview.
+
+Jessica is unquestionably a dominant, and enjoys facesitting and putting her victims in chains and bondage.
