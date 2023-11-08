@@ -19,7 +19,6 @@
 ## Character information
 
 ### Unaligned Schoolgirls<br>
-
 First Year<br>
 [Missy](Missy-(Character)) | 
 [Abbie](Abbie) |
