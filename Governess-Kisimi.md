@@ -1,0 +1,12 @@
+_This article is a stub.  It will be expanded in the future._
+
+Governess Clementine Kisimi is a 55 year old [Sapphorian](Island-of-Sapphory) noblewoman and the Matriarch of House Kisimi, one of the Sapphorian noble families. She has not yet appeared in the game, but is mentioned repeatedly by the people of [Fivaviana](Fivaviana). As a close personal friend and implacable ally of [Princess Selina](Princess-Selina), she is entrusted with the most important role outside of the capital: the rule of [Fivaviana](Fivaviana).
+
+Governess Kisimi has six daughters. Some of the can be met in [Fivaviana](Fivaviana).
+
+Mercedes Kisimi (29)
+Francesca Kisimi (28)
+Meredith Kisimi (26)
+Tabitha Kisimi (23)
+Constance Kisimi (21)
+[Cordelia Kisimi](Cordelia-Kisimi) (19)
