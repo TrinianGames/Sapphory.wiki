@@ -1,6 +1,6 @@
 Scarlett Raine is a 31-year-old Sapphorian Woman. She is tall, slim and extremely attractive. She has olive green eyes and dark hair. Scarlett is a corporate attaché for the [Mulligan Corporation](Mulligan-Corporation), and her extremely well-remunerated job sees her rubbing shoulders with the nobility, whom she is comfortable dealing with. She dresses provocatively, including wearing very revealing underwear, as her job may even require her to go as far as sleeping with members of the nobility in order to influence them.
 
-# Appearances in-game
+## Appearances in-game
 
 ### Chapter 5: The Reign of Jess (Part 2)
 
