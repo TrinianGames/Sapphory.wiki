@@ -122,8 +122,9 @@ Fourth Year<br>
 [Fallulah Park](Fallulah-Park) | 
 [Sapphory City Docks](Sapphory-City-Docks)
 
+### [Fivaviana](Fivaviana)
+
 ## Non-game locations
-[Fivaviana](Fivaviana) | 
 [Isle of Chains](Isle-of-Chains) | 
 Madivin | 
 [Okonrin](Okonrin) | 
