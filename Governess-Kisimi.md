@@ -4,9 +4,9 @@ Governess Clementine Kisimi is a 55 year old [Sapphorian](Island-of-Sapphory) no
 
 Governess Kisimi has six daughters. Some of the can be met in [Fivaviana](Fivaviana).
 
-Mercedes Kisimi (29)
-Francesca Kisimi (28)
-Meredith Kisimi (26)
-Tabitha Kisimi (23)
-Constance Kisimi (21)
+Mercedes Kisimi (29)`<br>`
+Francesca Kisimi (28)`<br>`
+Meredith Kisimi (26)`<br>`
+Tabitha Kisimi (23)`<br>`
+Constance Kisimi (21)`<br>`
 [Cordelia Kisimi](Cordelia-Kisimi) (19)
