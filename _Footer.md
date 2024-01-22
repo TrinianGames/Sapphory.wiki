@@ -101,7 +101,9 @@ Fourth Year<br>
 [Rosaleigh](Rosaleigh-Khymer) |
 [Queen Maxine](Queen-Maxine) |
 [Dr Kuntz](Wheta-Kuntz) | 
-[Scarlett Raine](Scarlett-Raine)
+[Scarlett Raine](Scarlett-Raine) | 
+[Governess Kisimi](Governess-Kisimi) | 
+[Cordelia Kisimi](Cordelia-Kisimi)
 
 ## Game Locations
 
