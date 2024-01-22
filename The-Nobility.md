@@ -12,4 +12,4 @@ Schiede-Rinta<br>
 The union of the two largest families in the first era created the Sapphorian Royal Family. [Princess Selina](Princess-Selina) herself is descended from [Isabella Schiede](Queen-Isabella_-I) and Cicily Rinta, who's marriage unified Eastern and Western Sapphory.
 
 Kisimi<br>
-One of the largest and most influential of the Noble houses, the Kisimi family are close allies of the Royals, and as such are entrusted with one of the most important territories:- [Fivaviana] province. The current matriarch of this house is [Governess Clementine Kisimi](Governess-Kisimi).
+One of the largest and most influential of the Noble houses, the Kisimi family are close allies of the Royals, and as such are entrusted with one of the most important territories:- [Fivaviana](Fivaviana) province. The current matriarch of this house is [Governess Clementine Kisimi](Governess-Kisimi).
