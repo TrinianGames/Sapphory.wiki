@@ -2,7 +2,6 @@
 [Missy Cinematic Universe](Missy-Cinematic-Universe) | 
 [The island of Sapphory](Island-of-Sapphory) | 
 [The Complete History of Sapphory](The-Complete-History-of-Sapphory) | 
-[The Founding Mothers](The-Founding-Mothers) | 
 [The Sapphorian Government](Sapphorian-Government) |
 [Sapphorian laws and customs](Laws-of-Sapphory) | 
 [The Outside World](The-Outside-World) | 
@@ -140,6 +139,12 @@ Taiwhanga |
 [Sapphory City Central Middle School](Sapphory-City-Central-Middle-School) | 
 [Superior Court of Sapphory](Superior-Court-of-Sapphory) |
 [Ubufazi College](Ubufazi-College)
+
+## Historical Figures
+Queen Isabella I | 
+[The Founding Mothers](The-Founding-Mothers) | 
+Queen Justine the Mad | 
+Queen Narcissa | 
 
 ## Misc. Game Concepts
 [Intranet](Intranet) | 
