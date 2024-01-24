@@ -4,4 +4,4 @@ Kusankhana Memorial Hospital is a location in [Sapphory City](Sapphory-City).  I
 
 ### Trivia
 
-The signboard at the entrance to the hospital reads "Nurses for a Healthy Sapphory (NHS) welcomes you to Kusankhana Memorial Hospital." this is a reference to Britain's National Health Service for comedy effect.
+The signboard at the entrance to the hospital reads "Nurses for a Healthy Sapphory (NHS) welcomes you to Kusankhana Memorial Hospital." this is a comedic reference to the acronym of Britain's National Health Service.
