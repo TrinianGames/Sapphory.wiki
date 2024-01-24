@@ -26,7 +26,7 @@ A bustling trade hub filled with shops, bars, restaurants and entertainment. Whi
 
 ### Old Town
 
-The more rustic area of the city is where the majority of its low-paid workers live. Not intended for tourist consumption is is nonetheless well maintained and quite pleasant, as the canal runs along the South and East sides.
+The more rustic area of the city is where the majority of its lower-paid workers live. Not intended for tourism, it is nonetheless well maintained and quite pleasant, as the canal runs along the South and East sides.
 
 ### The Temple of the Mothers
 
