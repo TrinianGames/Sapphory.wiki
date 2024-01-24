@@ -7,8 +7,6 @@
 [The Outside World](The-Outside-World) | 
 [Female Asexual Reprodution](Female-Asexual-Reproduction) | 
 [The Sapphorian economy](Sapphorian-Economy) | 
-[Princess Selina III](Princess-Selina) | 
-[The Nobility](The-Nobility) | 
 [Homo Sapphorians](Homo-sapphorians) | 
 [Legal Slavery](Legal-Slavery) |
 [Illegal Slavery](Illegal-Slavery) | 
@@ -90,6 +88,12 @@ Fourth Year<br>
 [Monica](Monica) |
 [Renée](Renee)
 
+### [The Nobility](The-Nobility)
+[Princess Selina III](Princess-Selina) | 
+Queen Maxine | 
+[Governess Kisimi](Governess-Kisimi) | 
+[Cordelia Kisimi](Cordelia-Kisimi)
+
 ### Other characters
 [Captain Elysee](Captain-Elysee) | 
 [Emily](Emily) | 
@@ -100,9 +104,7 @@ Fourth Year<br>
 [Rosaleigh](Rosaleigh-Khymer) |
 [Queen Maxine](Queen-Maxine) |
 [Dr Kuntz](Wheta-Kuntz) | 
-[Scarlett Raine](Scarlett-Raine) | 
-[Governess Kisimi](Governess-Kisimi) | 
-[Cordelia Kisimi](Cordelia-Kisimi)
+[Scarlett Raine](Scarlett-Raine)
 
 ## Game Locations
 
