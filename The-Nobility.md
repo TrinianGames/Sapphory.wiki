@@ -8,7 +8,7 @@ Between them, the noble families own the vast majority of [Sapphory](Island-of-S
 
 _This list is non-exhaustive and will grow as the world continues to be built_
 
-Schiede-Rinta<br>
+Schiede-Rinta (p. Shy-aé-da rin-ter<br>
 The union of the two largest families in the first era created the Sapphorian Royal Family. [Princess Selina](Princess-Selina) herself is descended from [Isabella Schiede](Queen-Isabella_-I) and Cicily Rinta, who's marriage unified Eastern and Western Sapphory.
 
 Kisimi<br>
