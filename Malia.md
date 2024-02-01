@@ -1,10 +1,32 @@
 _This article is a stub.  It will be expanded in the future._
 
-Malia is a 22-year-old schoolgirl who attends [Saint Alancia's](Saint-Alancia's) where she is in [Miss Cuchucha's](Valerie-Cuchucha) fourth year class.  She is [Abbie's](Abbie) sister, and a member of the [Popular Girls](Popular-Girls).  She is short and stocky, but not overweight, a trait she gets from her progenitor mother Janette, and has red hair and green eyes, which she has inherited from her natal mother Carmella.  She is exceptionally intelligent and quick-witted, which, along with her good looks all but assured her a place in the popular girls, but she has a soft spot for [Missy](Missy-(Character)) and is constantly saying how cute she is.
+Malia Mesami is a 22-year-old schoolgirl who attends [Saint Alancia's](Saint-Alancia's) where she is in [Miss Cuchucha's](Valerie-Cuchucha) fourth year class.  She is [Abbie's](Abbie) sister, and a member of the [Popular Girls](Popular-Girls).  She is short and stocky, but not overweight, a trait she gets from her progenitor mother [Janette](Janette), and has red hair and green eyes, which she has inherited from her natal mother [Carmella](Carmella).  She is exceptionally intelligent and quick-witted, which, along with her good looks all but assured her a place in the popular girls, but she has a soft spot for [Missy](Missy-(Character)) and is constantly saying how cute she is.
+
+### Personality
+
+Unlike other [Popular Girls](Popular-Girls), Malia is friendly and helpful. While in the case of [Missy](Missy-(Character)), this may be down to her affection for her, it is not known how much of her outgoing demeanour is feigned to further advance her popularity. However, her more human and empathetic nature offers hope for [Becky](Becky) who is a similarly pleasant girl, that she may not be doomed to become as unfeeling as [Melanie](Melanie) as she ages.
 
 ### Popular Girl
 
-Malia became a popular girl during her second year at [Saint Alancia's](Saint-Alancia's).  Being from [Honeypot Fields](Honeypot-Fields) instead of [Lady Gardens](Lady-Gardens) made accession harder for her, as did the fact that she deliberately made herself less attractive during her first year as soon as she figured out that [Miss Boceta](Gladys-Boceta) abused her power to strip and molest the most attractive girls.
+Malia became a [Popular Girl](Popular-Girls) during her second year at [Saint Alancia's](Saint-Alancia's).  Being from [Honeypot Fields](Honeypot-Fields) instead of [Lady Gardens](Lady-Gardens) made accession harder for her, as did the fact that she deliberately made herself less attractive during her first year as soon as she figured out that [Miss Boceta](Gladys-Boceta) abused her power to strip and molest the most attractive girls.
+
+[Missy](Missy-(Character)) informs the player of Malia's penchant for partying. It's not explained what form this takes, though almost certainly involves acts such as drinking, debauchery and even potentially drugs that even her relatively liberal mothers would disapprove of.
+
+### Poppy's Story
+
+_This section contains spoilers for The Bad Girl's Bitch, Down with the Bad Girls and Avenging Angel_
+
+If the player choses to become [Poppy's](Poppy) slave and play _The Bad Girl's Bitch!_ they will need to steal Malia's journal for [Poppy](Poppy). This ultimately comes to nothing but establishes that the player must betray Malia to serve the [Bad Girl](Bad-Girls) leader. Later on in the quest, the player must choose whether to betray Malia or [Poppy's](Poppy). If the player betrays Malia, she and her friends are framed and put on [The Punishment Plinth](Punishment-Plinth) in their bras and panties, severely diminishing their reputations at school.
+
+If the player chooses to resist [Poppy's](Poppy) and play _Down with the Bad Girls!_, Malia offers her aid when [Poppy's](Poppy) refuses to give up hounding [Missy](Missy-(Character)). After a series of skirmishes, [Missy](Missy-(Character)) acquires the information she needs to allow [The Popular Girls](Popular-Girls) to blackmail [Poppy](Poppy), and Malia puts the information to good use, forcing [Poppy](Poppy) to accept the "punishment" of being paraded naked around the lake on a leash.
+
+_Avenging Angel_ begins slightly differently depending on the choices made in the previous quest. If the player betrayed Malia, she is furious when she finds out and enslaves [Missy](Missy-(Character)) by threatening to reveal her actions to [Abbie](Abbie). If however [Missy](Missy-(Character)) did not betray Malia, then she is on good terms with [The Popular Girls](Popular-Girls) and they instead ask for her help.
+
+During the quest, [Angel](Angel) greenlights [Missy](Missy-(Character)) to go through with a task set by [Poppy](Poppy) to "accidentally" send a text from Malia's phone to [Carmella](Carmella). This results in Malia being punished by being forced to wear a humiliating and revealing maid outfit while doing her chores. [Missy](Missy-(Character)) can later confess what she did and be spanked by Malia for her part in it.
+
+If Missy betrayed [The Popular Girls](Popular-Girls) in _The Bad Girl's Bitch!_, then before the end of _Avenging Angel_, she must find a way to make things right with Malia, who still feels hurt and betrayed. Missy can either talk her way out of it or accept a spanking from Malia while [Abbie](Abbie) watches as penance. Depending on the player's choices, Malia may or may not panty-hood [Missy](Missy-(Character)) for the spanking.
+
+If [Poppy](Poppy) wins _Avenging Angel_ Malia and her friends find that their power is fading and their options diminishing. If [Angel](Angel) wins, then the victorious [Popular Girls](Popular-Girls) cement their position and solidify their grip on the school and its cohort. Either way, it is revealed that [Jessica](Jessica) is a double-agent, and has been working with [Angel](Angel) the whole time.
 
 ### Family
 [Abbie](Abbie) (Sister)<br>
