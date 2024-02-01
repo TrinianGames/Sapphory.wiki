@@ -4,6 +4,8 @@ Malia Mesami is a 22-year-old schoolgirl who attends [Saint Alancia's](Saint-Ala
 
 Unlike other [Popular Girls](Popular-Girls), Malia is friendly and helpful. While in the case of [Missy](Missy-(Character)), this may be down to her affection for her, it is not known how much of her outgoing demeanour is feigned to further advance her popularity. However, her more human and empathetic nature offers hope for [Becky](Becky) who is a similarly pleasant girl, that she may not be doomed to become as unfeeling as [Melanie](Melanie) as she ages.
 
+However, on occasion, Malia has been shown to be bratty, and [Carmella](Carmella) alludes to the fact that she is punished at home more than she would care to admit.
+
 ### Popular Girl
 
 Malia became a [Popular Girl](Popular-Girls) during her second year at [Saint Alancia's](Saint-Alancia's).  Being from [Honeypot Fields](Honeypot-Fields) instead of [Lady Gardens](Lady-Gardens) made accession harder for her, as did the fact that she deliberately made herself less attractive during her first year as soon as she figured out that [Miss Boceta](Gladys-Boceta) abused her power to strip and molest the most attractive girls.
