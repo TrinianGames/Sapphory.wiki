@@ -30,12 +30,24 @@ Back at [Isabelle](Isabelle)'s house, the virus has now breached the computer an
 
 The next day after school, the [Bad Girls](Bad-Girls) ambush [Missy](Missy-(Character)) again, this time intending to do even more extreme things to her involving "whips and chains."  However, [Malia](Malia) and [Melanie](Melanie) appear at this point and blackmail Poppy with the incriminating evidence.  Poppy is made to come alone to the clearing in [Fallulah Park](Fallulah-Park) where the terms of her surrender are imposed - she will leave [Missy](Missy-(Character)) alone, and the player also has the opportunity to parade her naked and leashed around the park.
 
-### Aftermath
+### Consequences
 
 No matter which options the player chooses, and regardless of whether she wins or loses, Poppy vows that this is only the beginning and that there will be no bystanders when her war on the [Popular Girls](Popular-Girls) begins.  Later, Poppy can be seen in and around school recruiting girls to join her cause, which the player can help or hinder.
 
-If the player chose to remain in Poppy's service, they will continue to be bound by the terms of Poppy's "protection."  [Missy](Missy-(Character)) must continue to obey all of the bad girls and if she should annoy [Jessica](Jessica), she can be brought to the orchard for "correction" in which Poppy will spank her naked in front of all of the [Bad Girls](Bad-Girls), then force her to kneel and kiss [Jessica](Jessica)'s butt.
+If the player choses to remain in Poppy's service, they will continue to be bound by the terms of Poppy's "protection."  [Missy](Missy-(Character)) must continue to obey all of the bad girls and if she should annoy [Jessica](Jessica), she can be brought to the orchard for "correction" in which Poppy will spank her naked in front of all of the [Bad Girls](Bad-Girls), then force her to kneel and kiss [Jessica](Jessica)'s butt.
 
 ### Avenging Angel
 
-The next stage of Poppy's story will be called Avenging Angel and is under construction now.
+Irrespective of which path the player took, [Missy](Missy-(Character)) is later summoned to the [Popular Girls](Popular-Girls)' common Room in [Saint Alancia's](Saint-Alancia's). If she betrayed them, she is forced to work for them under threat that otherwise they will reveal what she did to them to [Abbie](Abbie), otherwise if she is on good terms with them, she will be asked to help them and will accept with the player being given no choice.
+
+[Missy](Missy-(Character)) is introduced to [Angel](Angel), the [Popular Girls](Popular-Girls)' fixer and ordered to infiltrate Poppy's group. The player can choose whether to help Poppy or [Angel](Angel) at each stage, with consequences for various characters, including [Missy](Missy-(Character)), depending on those choices. During this time, [Missy](Missy-(Character)) must get herself put into [isolation](Isolation) by pulling down [Miss Paris](Eva-Paris)'s top, revealing her breasts. She is later forced to kneel completely naked before [Miss Paris](Eva-Paris) and apologise to her in front of the entire class.
+
+In the end, the player once again has to choose between betraying Poppy or betraying the [Popular Girls](Popular-Girls). If the player betrays Poppy, she is blackmailed, and put into [isolation](Isolation) by her victorious opponents who now have a spy in her inner circle, as [Angel](Angel) has succeeded in blackmailing [Elouise](Elouise). If the player betrays the [Popular Girls](Popular-Girls), [Angel](Angel) is blackmailed and made into Poppy's slave. Either way, [Jessica](Jessica) is revealed to be a double agent at the end.
+
+### Aftermath
+
+By the end of this second act, Poppy's fate is largely in the hands of the player. She could be riding high, having (in her words) "defeated the [Popular Girls](Popular-Girls)' greatest champion" and be poised to overthrow [Malia](Malia) and her friends and take over the school or she could be hopelessly compromised, at their mercy and unable to trust even her closest confidantes.
+
+### Popularpocalypse
+
+The Third and concluding part of Poppy's story is being planned for a future update. It is working-titled "Popularpocalypse," but no other details have been revealed.
