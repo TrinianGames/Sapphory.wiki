@@ -104,7 +104,8 @@ Queen Maxine |
 [Rosaleigh](Rosaleigh-Khymer) |
 [Queen Maxine](Queen-Maxine) |
 [Dr Kuntz](Wheta-Kuntz) | 
-[Scarlett Raine](Scarlett-Raine)
+[Scarlett Raine](Scarlett-Raine) | 
+[Elizabeth Paris](Elizabeth Paris)
 
 ## Game Locations
 
