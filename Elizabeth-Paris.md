@@ -4,4 +4,4 @@ Elizabeth Paris is a 31-year-old Sapphorian woman and the sister of [Miss Eva Pa
 
 _This section contains spoilers for the main storyline._
 
-In Chapter Five, [Abbie](Abbie) must journey to [Fivaviana](Fivaviana) in search of Elizabeth after deducing that [Jessica](Jessica) is probably using her in some way to blackmail [MissParis](Eva-Paris). While [Abbie](Abbie) locates her house and makes some progress, it is revealed at the end of the day by [Scarlett Raine](Scarlett-Raine), that Elizabeth has left the country and is in [The Outside World](The-Outside-World). [Abbie](Abbie) must now figure out a way to find the secret without Elizabeth's help.
+In Chapter Five, [Abbie](Abbie) must journey to [Fivaviana](Fivaviana) in search of Elizabeth after deducing that [Jessica](Jessica) is probably using her in some way to blackmail [Miss Paris](Eva-Paris). While [Abbie](Abbie) locates her house and makes some progress, it is revealed at the end of the day by [Scarlett Raine](Scarlett-Raine), that Elizabeth has left the country and is in [The Outside World](The-Outside-World). [Abbie](Abbie) must now figure out a way to find the secret without Elizabeth's help.
