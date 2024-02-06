@@ -1,5 +1,3 @@
-_This article is a stub.  It will be expanded in the future._
-
 Poppy is a 22-year-old schoolgirl attending [Saint Alancia's](Saint-Alancia's) school where she is in fourth year.  She is a member of the [Bad Girls](Bad-Girls) and, as one of the oldest and easily the toughest, their de-facto leader.  She has mousey brown hair, grey-green eyes and is tall and powerfully built.  She is exceptionally cruel and capricious, and scares even the [popular girls](Popular-Girls).
 
 Poppy lives in [Lady Gardens](Lady-Gardens), the well-to-do area of [Sapphory City](Sapphory-City).  She inhabits an external annexe, known as the Summer House, which is located behind her parents home.  [Isabelle](Isabelle) explains to [Missy](Missy-(Character)) that the reason for this is because her mothers found her difficult to live with, though Poppy herself puts it more charitably.
