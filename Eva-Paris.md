@@ -21,7 +21,11 @@ _This section contains gameplay spoilers for the main storyline_
 
 Miss Paris subjects Missy to an intense day of punishment in Chapter 4, offering no explanation as to why. This goes against everything that has been established about her as a teacher, as she is always very clear about what misbehaviour she is punishing, since the goal is to correct it.
 
-It is later established that Miss Paris's actions are not her own, but are being controlled by Jessica. By the time the chapter ends, the player is no closer to finding out what Jessica has over Miss Paris that could cause her to act in such an extreme way.  Chapters 5 and 6 will answer these questions.
+It is later established that Miss Paris's actions are not her own, but are being controlled by Jessica. By the time the chapter ends, the player is no closer to finding out what Jessica has over Miss Paris that could cause her to act in such an extreme way.  
+
+Miss Paris appears briefly in Chapter Five, warning [Abbie](Abbie) that Jessica is too dangerous to go after. [Abbie](Abbie) refuses to listen.
+
+Chapters 6 will answer these questions.
 
 ### Life outside School
 
