@@ -19,9 +19,9 @@ Nonetheless, she is determined to punish any and all misbehaviour without fear o
 ### The Reign of Jess
 _This section contains gameplay spoilers for the main storyline_
 
-Miss Paris subjects Missy to an intense day of punishment in Chapter 4, offering no explanation as to why. This goes against everything that has been established about her as a teacher, as she is always very clear about what misbehaviour she is punishing, since the goal is to correct it.
+Miss Paris subjects [Missy](Missy-(Character)) to an intense day of punishment in Chapter 4, offering no explanation as to why. This goes against everything that has been established about her as a teacher, as she is always very clear about what misbehaviour she is punishing, since the goal is to correct it.
 
-It is later established that Miss Paris's actions are not her own, but are being controlled by Jessica. By the time the chapter ends, the player is no closer to finding out what Jessica has over Miss Paris that could cause her to act in such an extreme way.  
+It is later established that Miss Paris's actions are not her own, but are being controlled by [Jessica](Jessica). By the time the chapter ends, the player is no closer to finding out what [Jessica](Jessica) has over Miss Paris that could cause her to act in such an extreme way.  
 
 Miss Paris appears briefly in Chapter Five, warning [Abbie](Abbie) that Jessica is too dangerous to go after. [Abbie](Abbie) refuses to listen.
 
@@ -29,11 +29,11 @@ Chapters 6 will answer these questions.
 
 ### Life outside School
 
-Miss Paris lives in the Apartment building close to the school.  Her flat is currently not accessible in game.  Nothing else is yet known about her life outside of teaching.
+Miss Paris lives in the Apartment building close to the school.  Her flat is now accessible, but only for a brief time in Chapter 5 at the moment.  Nothing else is yet known about her life outside of teaching.
 
 ### Family
 
-Nothing is known so far about Miss Paris's Family.  In [Christmas Eva](Christmas-Eva) she says that her mothers serve in the military, but as the entire game is a fantasy that [Missy](Missy-(Character)) is having, nothing any of the other characters say can be taken as being the truth.
+Miss Paris has a sister, [Elizabeth](Elizabeth-Paris), who is two years older. Little is currently known about her other than that [Missy](Missy-(Character)) and [Abbie](Abbie) suspect that Miss Paris's secret may have something to do with her. Nothing else is known so far about Miss Paris's Family.  In [Christmas Eva](Christmas-Eva) she says that her mothers serve in the military, but as the entire game is a fantasy that [Missy](Missy-(Character)) is having, nothing any of the other characters say can be taken as being the truth.
 
 ### Trivia
 
