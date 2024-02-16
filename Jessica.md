@@ -25,6 +25,12 @@ After school, [Missy](Missy-(Character)), [Abbie](Abbie) and [Miss Paris](Eva-Pa
 
 In the final scene, [Missy](Missy-(Character)) is made to report naked to Jessica's house in [Lady Gardens](Lady-Gardens) where she is further humiliated, chained up, photographed and forced to perform oral sex on Jessica.  The chapter ends on this cliffhanger, with [Missy](Missy-(Character)) vowing to find a way to stop Jessica and free herself.
 
+In the Fifth Chapter, [Missy](Missy-(Character))  is forced to report to Jess's house for an entire weekend of domination and humiliation. She complies to buy time for [Abbie](Abbie) to search for Jessica's secret and distract her so that she is so preoccupied with playing with her slave that she doesn't realise that the girls are trying to stop her again.
+
+During the first day, [Missy](Missy-(Character)) is stripped naked, spanked, made to serve Jessica's lunch, put into a pillory and whipped with a riding crop, forced to learn the "proper" way to crawl on a leash, tied up, toyed, panty-hooded (if the player has expressed a preference for this,) and finally made to have full trib-sex with her mistress. At the end of the sex session, Missy's mind is seen to break and she accepts slavery. Jessica is pleased with this and believes her victory is now complete.
+
+Missy sleeps over at Jessica's house, and will still be there in Chapter Six, which is currently in production.
+
 ### Trivia
 
 Jessica may have lost her virginity to [Emma](Emma), as the two have previously experimented sexually, including performing cunnilingus on one another.
