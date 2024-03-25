@@ -105,7 +105,12 @@ Queen Maxine |
 [Queen Maxine](Queen-Maxine) |
 [Dr Kuntz](Wheta-Kuntz) | 
 [Scarlett Raine](Scarlett-Raine) | 
-[Elizabeth Paris](Elizabeth-Paris)
+[Elizabeth Paris](Elizabeth-Paris) | 
+[Mirabelle](Mirabelle) | 
+[Rose](Rose) | 
+[Tina](Tina) | 
+[Sara](Sara) | 
+[Claree](Claree)
 
 ## Game Locations
 
