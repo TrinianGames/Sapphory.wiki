@@ -39,9 +39,7 @@ Fourth Year<br>
 [Isabelle](Isabelle) | 
 [Natasha](Natasha) | 
 [Naomi](Naomi) | 
-[Samira](Samira) | 
-[Sophia](Sophia-Cuchucha)
-
+[Samira](Samira) 
 
 ### [The Bad Girls](Bad-Girls)
 [Jessica](Jessica) | 
