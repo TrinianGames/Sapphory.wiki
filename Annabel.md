@@ -1,0 +1,3 @@
+_This article is a holding stub for a planned future character._
+
+Annabel Lane is a 26-year-old Sapphorian Woman. She has green hair and blue eyes and is tall and slim. She has appeared in the game, as one of the girls that [Missy](Missy-(Character)) can give a private lapdance to at [Cervexa](Cervexa) but her main role will be as the prosecution lawyer in the planned Crime and Punishment system. She is a formidable opponent with a keen legal mind. She can be found at [Cervexa](Cervexa) and also in the Financial District.
