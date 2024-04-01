@@ -1,0 +1,3 @@
+Missy: School of Sass! was a spoof Netflix adaptation of [the Missy Cinematic Universe](Missy-Cinematic-Universe) announced as an April Fools gag [on April 1st 2024](https://www.patreon.com/posts/announcing-missy-101411751). The show would have seen sweeping changes to the world and its characters made in an apparent sell-out to please risk-averse television executives.
+
+To sell the gag, a number of promotional shots from the "show" were made using stable diffusion.
