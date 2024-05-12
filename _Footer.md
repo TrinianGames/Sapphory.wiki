@@ -11,7 +11,8 @@
 [Legal Slavery](Legal-Slavery) |
 [Illegal Slavery](Illegal-Slavery) | 
 [Marriage](Marriage) |
-[The Ancient World](Ancient-World)
+[The Ancient World](Ancient-World) | 
+[Children in Sapphory](Children-in-Sapphory)
 
 ## Character information
 
