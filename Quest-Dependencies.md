@@ -42,7 +42,7 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 
 ### Down with the Bad Girls!
 - Will start if you refuse to bow to Poppy at the beginning of _The Bad Girl's Bitch_
-- Will also start if _The Bad Girl's Bitch_ is in progress and you anger Poppy or defy the bad girls.
+- Will also start if _The Bad Girl's Bitch_ is in progress (but you have not completed the hazing ritual yet) and you anger Poppy or defy the bad girls.
 
 ### Queen of the Ring
 - Complete Chapter Three
