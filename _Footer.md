@@ -1,3 +1,6 @@
+## Technical Information
+[Quest Dependencies](Quest-Dependencies)
+
 ## World information
 [Missy Cinematic Universe](Missy-Cinematic-Universe) | 
 [The island of Sapphory](Island-of-Sapphory) | 
