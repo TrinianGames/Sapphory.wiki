@@ -19,6 +19,7 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 - Complete _Best Friends with Benefits_
 - _Queen of the Ring_ cannot be in progress (you must complete it if it has started)
 - At least five in-game days must have passed since the start of the game
+- Will not start the day after you get drunk with Lola
 
 ### Chapter Five - The Reign of Jess (Part Two)
 - Will start automatically when you sleep after Chapter Four
@@ -38,3 +39,20 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 
 ### The Bad Girl's Bitch
 - Will start automatically after a few days at school. Guaranteed to start on the next school day if Chapter Two is complete.
+
+### Down with the Bad Girls!
+- Will start if you refuse to bow to Poppy at the beginning of _The Bad Girl's Bitch_
+- Will also start if _The Bad Girl's Bitch_ is in progress and you anger Poppy or defy the bad girls.
+
+### Queen of the Ring
+- Complete Chapter Three
+- Will not start if _Avenging Angel_ is in progress (you must complete it if it has started)
+- Will not start the day after you get drunk with Lola
+
+### Avenging Angel
+- Complete Chapter Six (Or the latest chapter until Chapter Six is released)
+- Complete either _The Bad Girl's Bitch_ or _Down with the Bad Girls!_
+- _Queen of the Ring_ cannot be in progress (you must complete it if it has started)
+- Will not start the day after you get drunk with Lola
+
+If you have checked carefully that the dependencies for a quest have all been met but the quest has not started, please submit a bug report.
