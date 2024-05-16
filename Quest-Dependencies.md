@@ -1,0 +1,40 @@
+# Master list of Quest Dependencies
+
+This is here as much to help me keep track as anything else. If you are unsure of what to do next or how to start a particular quest, please refer to this list to see its requirements.
+
+## Main storyline
+
+### Chapter One - First Day at School
+No requirements, will start as soon as you enter Saint Alancia's for the first time.
+
+### Chapter Two - The Delivery Girl
+- Complete Chapter One.
+
+### Chapter Three - In Loco Parentis
+- Complete Chapter Two
+
+### Chapter Four - The Reign of Jess (Part One)
+- Complete Chapter Three
+- Complete either _The Bad Girl's Bitch_ or _Down with the Bad Girls!_
+- Complete _Best Friends with Benefits_
+- _Queen of the Ring_ cannot be in progress (you must complete it if it has started)
+- At least five in-game days must have passed since the start of the game
+
+### Chapter Five - The Reign of Jess (Part Two)
+- Will start automatically when you sleep after Chapter Four
+
+### Chapter Six - The Reign of Jess (Part Three) (Releasing May (Supporters) and June (Public))
+- Will start automatically when you sleep after Chapter Five. If you are in Sapphory City, you must return to Fivaviana.
+
+## Relationship Quests
+
+### Best Friends with Benefits (Abbie)
+- Talk to NPCs in the yard during Chapter One to start this quest
+
+### It's always the Quiet ones (Lola)
+- Talk to Lola at school to start this quest.
+
+## Side Quests
+
+### The Bad Girl's Bitch
+- Will start automatically after a few days at school. Guaranteed to start on the next school day if Chapter Two is complete.
