@@ -3,6 +3,7 @@ _This article is a stub.  It will be expanded in the future._
 The Sapphorian Government is the supreme authority over all of the country of [Sapphory](Island-of-Sapphory).  It was first established in SY 0 by the [Founding Mothers](The-Founding-Mothers) and changed form a number of times in those early years.  Like all governments, it is comprised of three branches, an executive, a legislature and a judiciary.  In practice, however, the executive - Sapphory's [Monarch](Princess-Selina) and her inner circle - has almost all of the real power, and the rest of the apparatus of state exists to exert her will.
 
 # Structure of the Sapphorian Government
+![image](https://github.com/TrinianGames/Sapphory/assets/113733026/833cfed8-e32d-44d2-a883-7170879b7762)
 
 ### The Crown
 
