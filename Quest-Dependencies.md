@@ -1,6 +1,6 @@
 # Master list of Quest Dependencies
 
-This is here as much to help me keep track as anything else. If you are unsure of what to do next or how to start a particular quest, please refer to this list to see its requirements.
+This is here as much to help me keep track as anything else. If you are unsure of what to do next or how to start a particular quest, please refer to this list to see its requirements. Please note that **all** requirements must be fulfilled before a quest will start.
 
 ## Main storyline
 
