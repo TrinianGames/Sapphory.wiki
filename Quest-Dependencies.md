@@ -39,10 +39,12 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 
 ### The Bad Girl's Bitch
 - Will start automatically after a few days at school. Guaranteed to start on the next school day if Chapter Two is complete.
+- Will not start (and will fail if in progress) if you have fought Poppy in the park in _Down with the Bad Girls!_
 
 ### Down with the Bad Girls!
 - Will start if you refuse to bow to Poppy at the beginning of _The Bad Girl's Bitch_
 - Will also start if _The Bad Girl's Bitch_ is in progress (but you have not completed the hazing ritual yet) and you anger Poppy or defy the bad girls.
+- Will not start (and will fail if in progress) if you have completed the Hazing Ritual in _The Bad Girl's Bitch_
 
 ### Queen of the Ring
 - Complete Chapter Three
