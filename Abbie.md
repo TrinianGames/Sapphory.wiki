@@ -1,6 +1,6 @@
 _This article is a stub.  It will be expanded in the future._
 
-Abigail Mesami (she prefers Abbie) is [Missy](Missy-(Character))'s best friend.  She is a red-haired, green-eyed 18-year-old schoolgirl, attending Saint Alancia's in first year.  She is slightly built and highly intelligent.  She is sensible and grounded, complementing Missy's ditziness.
+Abigail Mesami (she prefers Abbie) is [Missy](Missy-(Character))'s best friend.  She is a red-haired, green-eyed 18-year-old schoolgirl, attending Saint Alancia's in first year.  She is slightly built and highly intelligent.  She is sensible and grounded, complementing Missy's ditziness. She lives in [Honeypot Fields](Honeypot-Fields) with her parents and [sister](Malia).
 
 Abbie is a main character and primary love interest. She features heavily in both the main story and the roguelike school day. Her relationship quest is intended to be the first one the player experiences, functioning as a form of tutorial.
 
