@@ -10,7 +10,11 @@ The Royal Palace allocated masses of funding to the intelligence service to set 
 
 ### Mandate
 
-The mandate and purpose of SISTER is to monitor and control the entire [outside world](The-Outside-World), limiting its development and removing anything that could become a threat to [Sapphory](Island-of-Sapphory). Its operatives are embedded within every part of human society outside [Sapphory](Island-of-Sapphory) and have, over the centuries, become extremely efficient at what they do. This is how the [outside world](The-Outside-World) remains a primitive post-apocalyptic wasteland with very few governments even centuries after the nuclear war.
+The mandate and purpose of SISTER is to infiltrate, monitor and disrupt all technological advancement by the nations of the [outside world](The-Outside-World), limiting their development and removing anything that could become a threat to [Sapphory](Island-of-Sapphory). Its operatives are embedded within every part of human society outside [Sapphory](Island-of-Sapphory) and have, over the centuries, become extremely efficient at what they do. This is how the [outside world](The-Outside-World) remains a primitive post-apocalyptic wasteland with very few governments even centuries after the nuclear war.
+
+Agents achieve their goals by whatever means necessary, be they blackmail, assassination, disinformation and even seduction, (though it is unlikely that agents actually engage in sexual activities with males, as Sapphorians are all lesbians and are raised from a young age to be disgusted by them.)
+
+SISTER agents steal or destroy research, murder scientists, assassinate powerful political figures or agitate for them to be overthrown, and in some cases, topple entire governments. They have proven extremely effective at this task, and the result has been a complete lack of noteworthy advancement in the Outside World since the Third World War.
 
 SISTER has also been known to turn its attention inward and has targeted the [Okonrin Separatists](Okonrin-Separatists) in the past, though internal security is more normally handled by the official intelligence service.
 
