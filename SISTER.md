@@ -22,5 +22,5 @@ In this stifling environment, the intelligence service has successfully conceale
 
 ### Known Operatives
 
-[Elizabeth Paris](Elizabeth-Paris) (Former, Dishonourably discharged)
+[Elizabeth Paris](Elizabeth-Paris) (Former, Dishonourably discharged)<br>
 [Scarlett Raine](Scarlett-Raine) (Former, Honourably discharged and made amnesiac.)
