@@ -10,9 +10,9 @@ With hundreds of girls excluded from school, this tactic was a temporary repriev
 
 ### Boarding
 
-All obedience schools board the girls, with a girl sent to one committed to a minimum of one 13-week term. Most stay longer. The girls are not allowed off school property without permission, which will only be granted to girls showing exceptional good behaviour. Even on weekends, the girls must remain in the school grounds and can be placed in restraints if they attempt to leave.
+All obedience schools board the girls, with a girl sent to one committed to a minimum of one 13-week term. Most stay longer. The girls are not allowed off school property without permission, which will only be granted to girls showing exceptional good behaviour. Even on weekends, the girls must remain in the school grounds, and in uniform, and can be placed in restraints if they attempt to leave.
 
-Girls sleep in communal dormitories, typically berthing 10-20 girls each. There is little in the way of privacy. Showers are communal and there is no private changing area. Girls are inspected each morning and evening. They are made to rise at 6 and must stand by their beds in only their panties as teachers and prefects search them. After this, they must shower together, and once dried, stand naked by their beds until a teacher or prefect says so. Only then will they be permitted to dress and head to breakfast.
+Girls sleep in communal dormitories, typically berthing 16-20 girls each. There is little in the way of privacy. Showers are communal and there is no private changing area. Girls are inspected each morning and evening. They are made to rise at 6 and must stand by their beds in only their panties as teachers and prefects search them. After this, they must shower together, and once dried, stand naked by their beds until a teacher or prefect says otherwise. Only then will they be permitted to dress and head to breakfast.
 
 This ritual is repeated on an evening, when again they must stand in their panties by their beds for inspection. The girls are permitted to don a nightie after inspection, which must be removed before the following morning's inspection. All nightwear must be sheer to ensure the girls are not concealing anything.
 
@@ -26,15 +26,15 @@ Hairstyles must be neat and no other hair is permitted on the girl's body. She i
 
 ### Other school rules
 
-Girls are not allowed mobile phones and anyone caught with one will spend at least a week naked. If a girl wishes to bring any other personal effects into the school with her, she must submit them for inspection when she arrives. Confiscated items are returned when she goes home at the end of term.
+Girls are not allowed mobile phones. They are confiscated on arrival and anyone caught with one will spend at least a week naked. If a girl wishes to bring any other personal effects into the school with her, she must submit them for inspection when she arrives. Confiscated items are returned when she goes home at the end of term.
 
-Girls at these schools do not have any rights, and staff may strip, spank and otherwise punish them as they see fit, within the usual restrictions of being unable to cause injury. Clothing will often be confiscated for days or even weeks at a time and girls may be required to report several times a day for spankings. Staff at these institutions are vetted even more rigorously than regular high school teachers following a scandal in the third era in which teachers were found to be using pupils as de-facto sex-slaves, however it remains common for girls to trade sexual favours to the staff for preferential treatment or to avoid the worst punishments, though this behaviour is not tolerated when detected.
+Girls at these schools do not have any rights, and staff may strip, spank and otherwise punish them as they see fit, within the usual restrictions of being unable to cause injury. Clothing will often be confiscated for days or even weeks at a time and girls may be required to report several times a day for spankings. Staff at these institutions are vetted even more rigorously than regular high school teachers following a scandal in the third era in which teachers were found to be using pupils as de facto sex-slaves, however it remains common for girls to trade sexual favours to the staff for preferential treatment or to avoid the worst punishments. Staff doing this are technically breaking the rules, but with no advocates, and few willing to take them at their word, girls know it would be pointless to report them, and would likely only incur punishment.
 
 ### Educational programme
 
 The lessons themselves follow the standard Sapphorian Educational Control System curriculum to ensure that girls can reintegrate into their old schools upon release. Classes obey the same hyper-strictness as the rest of the system, and all chairs are equipped with restraints so that disobedient girls can be subdued with minimum disruption. Talking out of turn, failing to work and failing to maintain a presentable appearance are all punishable, as are many other undesirable behaviours.
 
-Most obedience schools do not have a sports kit and require girls to do sport in their underwear.
+Most obedience schools do not have a sports kit and require girls to do sport nude or in their underwear.
 
 ### Extra-curricular Activities
 
@@ -44,7 +44,7 @@ All girls attending obedience school are required to participate in an after-sch
 
 As mentioned above, all of the punishments available to regular high schools, including stripping, spanking, bondage and humiliation are also used in obedience schools, with fewer controls on their limitations.
 
-Punishment plinths are used in obedience schools, and most are also equipped with restraints. Unruly girls will first spend time restrained on the plinth, then later be required to stand unrestrained to demonstrate their submission. Repeated infractions will result in longer corrections, fewer clothes and greater restraint. In line with criminal justice regulations, the maximum time a girl can spend restrained in a single day is 10 hours and she must be allowed recovery time afterwards if she is restrained for longer than 4.
+Punishment plinths are used in obedience schools, and most are also equipped with restraints. Unruly girls will first spend time restrained on the plinth, then later be required to stand or kneel unrestrained to demonstrate their submission. Repeated infractions will result in longer corrections, fewer clothes and greater restraint. In line with criminal justice regulations, the maximum time a girl can spend restrained in a single day is 10 hours total, and she must be allowed rest periods and recovery time afterwards if she is restrained for longer than 4 hours.
 
 The schools place a great emphasis on submission to authority and the girls are required to show great deference to the staff. Rudeness to a teacher or other staff member will often result in the girl being collared and led around naked by that staff member on a leash (in restraints if necessary) until she has shown sufficient submission and penance.
 
@@ -60,7 +60,10 @@ Educational scores are assessed relative to the girl's grades at the time she wa
 
 Obedience scores are more subjective, with teachers preparing a report on each girl each term, detailing levels of compliance, punishments received, overall scores in how polite, helpful, well turned-out and submissive the girl is. Only a very high score will be enough to secure the girl's release and return to normal school.
 
-The average time that it takes for a girl to meet the criteria to leave an obedience school is one year. (Three terms.) Many girls fall just short in their second term, usually on obedience score, and it is in these circumstances that more unscrupulous staff have accepted sexual favours from girls in return for nudging their obedience score over the line a term early.
+The average time that it takes for a girl to meet the criteria to leave an obedience school is one year. (Three terms.) Many girls fall just short in their second term, usually on obedience score, and it is in these circumstances that more unscrupulous staff have accepted sexual favours from girls in return for nudging their obedience score over the line a term early, or even marked them down if they wanted to keep them around.
 
 Each girl who attains adequate educational and obedience scores must undertake one final test before she is allowed to leave. In front of the girl's peers, parents, the entire school staff and any visitors who wish to attend, the girl performs a series of menial actions, (stand up, kneel down, put your hands on your head, now put them to your side, etc) which she must perform completely naked, answering "Yes, Miss" after each command. The final test takes about ten minutes, and the girls are generally done one after another in a single afternoon on the last day of term.
 
+The purpose of this final humiliation is to demonstrate that the girl is now broken and submissive, and also to ram home to her that she is powerless. She is ritualistically humiliated in front of everyone she knows by women she hates, that have spent the past several months dominating and punishing her. It is a humbling experience and one which stays with her. After this, she is required to pose naked with her teachers for a "graduation photo" which will be displayed for several years to come in the school's hallways.
+
+Obedience schools have over a 99% success record in reforming unruly girls and turning them into submissive young ladies.
