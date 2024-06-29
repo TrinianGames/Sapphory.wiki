@@ -22,5 +22,9 @@ In this stifling environment, the intelligence service has successfully conceale
 
 ### Known Operatives
 
-[Elizabeth Paris](Elizabeth-Paris) (Former, Dishonourably discharged)<br>
-[Scarlett Raine](Scarlett-Raine) (Former, Honourably discharged and made amnesiac.)
+There are no characters currently known to be operatives of SISTER.
+
+### Former Operatives
+
+[Elizabeth Paris](Elizabeth-Paris) (Dishonourably discharged)<br>
+[Scarlett Raine](Scarlett-Raine) (Honourably discharged and made amnesiac.)
