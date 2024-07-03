@@ -137,6 +137,7 @@ Queen Maxine |
 
 ## Non-game locations
 [Isle of Chains](Isle-of-Chains) | 
+Kadin | 
 Madivin | 
 [Okonrin](Okonrin) | 
 Saparos | 
