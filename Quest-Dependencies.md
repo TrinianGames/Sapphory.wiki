@@ -24,7 +24,7 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 ### Chapter Five - The Reign of Jess (Part Two)
 - Will start automatically when you sleep after Chapter Four
 
-### Chapter Six - The Reign of Jess (Part Three) (Releasing May (Supporters) and June (Public))
+### Chapter Six - The Reign of Jess (Part Three)
 - Will start automatically when you sleep after Chapter Five. If you are in Sapphory City, you must return to Fivaviana.
 
 ## Relationship Quests
