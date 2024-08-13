@@ -10,4 +10,8 @@ Scarlett can be found in [Fivaviana](Fivaviana), where she will be meeting with 
 
 ### Chapter 6: The Reign of Jess (Part 3)
 
-Scarlett will return in the sixth chapter, but no information has been released yet.
+_This section contains major spoilers for the main storyline_
+
+In Chapter Six, Scarlett continues to aid [Abbie](Abbie) in trying to uncover the truth about [Elizabeth](Elizabeth-Paris). After sending her to Kisimi mansion to obtain information, she deduces that [Elizabeth](Elizabeth-Paris) is connected either at a very high level or a very low one, and that [Abbie](Abbie) is in extreme danger and should abandon her quest. [Abbie](Abbie) ignores Scarlett's warning and with the aid of some criminals, gains entry to [Elizabeth's](Elizabeth-Paris) house, and eventually her underground safe house. After learning the truth, that [Elizabeth](Elizabeth-Paris) fell in love with a man in [the Outside World](The-Outside-World), betraying [Sapphory](Island-of-Sapphory), Scarlett enters, reveals herself to be a [government](Sapphorian-Government) agent and abducts [Abbie](Abbie).
+
+[Abbie](Abbie) is taken to Scarlett's secret facility, a disused [SISTER](SISTER) base where she strips her naked and prepares to torture her for information. [Abbie](Abbie) is able to escape first, and after learning the truth, that Scarlett was mind-wiped and discharged from [SISTER](SISTER), [Abbie](Abbie) succeeds in wiping Scarlett's memories once again and escapes with the Oblidar drug. Scarlett's fate after this is unknown, though a conversation that [Abbie](Abbie) can listen in on between two NPCs reveals that she was not in the base when the guards arrived.
