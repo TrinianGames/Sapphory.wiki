@@ -14,6 +14,8 @@ Emma can be found in various places around [Saint Alancia's](Saint-Alancia's) du
 
 Emma appears in Chapter 4, participating in [Jess's](Jessica) humiliation of [Missy](Missy-(Character)).
 
+Emma appears again in Chapter 6 when the other first year [Bad Girls](Bad-Girls) arrive at [Jessica](Jessica)'s house to participate in humiliating [Missy](Missy-(Character)). She makes [Missy](Missy-(Character)) kiss her feet and/or ass as the player desires. Later she and the other [Bad Girls](Bad-Girls) are returned home and given oblidar by [Miss Paris](Eva-Paris).
+
 Emma and [Vicky](Vicky) are stripped to their underwear in the repeatable Fourth period event _Paired work_.
 
 Emma is in most break scenes that involve [Jessica](Jessica) at school, including the _Seat Conflict_ period zero event, the _Messing with Jess_ and _Kneeling before Jess_ first break events, the _lost bet_ third break event and _punished in the orchard_ third break event if Missy is [Poppy's](Poppy) slave.
@@ -22,4 +24,4 @@ Emma is one of the possible culprits in the _Ugly Rumour_ lunch time event.
 
 ### Outside School
 
-Emma lives in [Lady Gardens](Lady-Gardens) and her house will be added in 0.8, along with the beginning of her progression _Old Debts_.
+Emma lives in [Lady Gardens](Lady-Gardens) and her house was added in the Act 2 Mini Update along with the first scene of her _Old Debts_ story.
