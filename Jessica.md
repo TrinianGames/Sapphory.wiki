@@ -23,13 +23,21 @@ In the fourth chapter, [Miss Paris](Eva-Paris) subjects [Missy](Missy-(Character
 
 After school, [Missy](Missy-(Character)), [Abbie](Abbie) and [Miss Paris](Eva-Paris) are all stripped, spanked and humiliated as Jessica demonstrates and asserts her power over them.  Jessica informs [Missy](Missy-(Character)) that with [Miss Paris](Eva-Paris) under her control, she can and will do whatever she wants to her, and [Missy](Missy-(Character)) must also behave and play along or else she will do the same to [Abbie](Abbie).  Realising that becoming Jess's slave is the only way to save [Abbie](Abbie), Missy agrees to this.  The player is not given a choice in the matter, as [Missy](Missy-(Character))'s love for and desire to protect [Abbie](Abbie) overrides the player's ability to control her.
 
-In the final scene, [Missy](Missy-(Character)) is made to report naked to Jessica's house in [Lady Gardens](Lady-Gardens) where she is further humiliated, chained up, photographed and forced to perform oral sex on Jessica.  The chapter ends on this cliffhanger, with [Missy](Missy-(Character)) vowing to find a way to stop Jessica and free herself.
+In the final scene, [Missy](Missy-(Character)) is made to report naked to Jessica's house in [Lady Gardens](Lady-Gardens) where she is further humiliated, chained up, photographed and forced to perform oral sex on Jessica. The chapter ends on this cliffhanger, with [Missy](Missy-(Character)) vowing to find a way to stop Jessica and free herself.
 
-In the Fifth Chapter, [Missy](Missy-(Character))  is forced to report to Jess's house for an entire weekend of domination and humiliation. She complies to buy time for [Abbie](Abbie) to search for Jessica's secret and distract her so that she is so preoccupied with playing with her slave that she doesn't realise that the girls are trying to stop her again.
+In the Fifth Chapter, [Missy](Missy-(Character)) is forced to report to Jess's house for an entire weekend of domination and humiliation. She complies to buy time for [Abbie](Abbie) to search for Jessica's secret and distract her so that she is so preoccupied with playing with her slave that she doesn't realise that the girls are trying to stop her again. Jessica has the house to herself as her mothers are away on a "dirty weekend."
 
-During the first day, [Missy](Missy-(Character)) is stripped naked, spanked, made to serve Jessica's lunch, put into a pillory and whipped with a riding crop, forced to learn the "proper" way to crawl on a leash, tied up, toyed, panty-hooded (if the player has expressed a preference for this,) and finally made to have full trib-sex with her mistress. At the end of the sex session, Missy's mind is seen to break and she accepts slavery. Jessica is pleased with this and believes her victory is now complete.
+During the first day, [Missy](Missy-(Character)) is stripped naked, spanked, made to serve Jessica's lunch, put into a pillory and whipped with a riding crop, forced to learn the "proper" way to crawl on a leash, tied up, toyed, panty-hooded (if the player has expressed a preference for this,) and finally made to have full trib-sex with her mistress. At the end of the sex session, [Missy's](Missy-(Character)) mind is seen to break and she accepts slavery. Jessica is pleased with this and believes her victory is now complete.
 
-Missy sleeps over at Jessica's house, and will still be there in Chapter Six, which is currently in production.
+[Missy](Missy-(Character)) is made to stay over at Jessica's house, where she awakens the next morning, still enslaved. Jessica puts her back on her leash, after forcing [Missy](Missy-(Character)) to put Jessica's panties on with her mouth. The other [Bad Girls](Bad-Girls) soon arrive and Jessica "shares" [Missy](Missy-(Character)) with them, forcing her slave to perform oral sex on each of them as well as kiss [Emma's](Emma) butt and/or feet (as the player chooses.)
+
+When [Abbie](Abbie) returns from [Fivaviana](Fivaviana) with the Oblidar, Jessica is still abusing [Missy](Missy-(Character)) right up until the very end. [Abbie](Abbie) confronts Jessica, and though the confrontation can go in any of several ways, including Jessica stripping and whipping [Abbie](Abbie), [Abbie](Abbie) defeating Jessica or even [Abbie](Abbie) pretending to consider joining Jessica, in every case, it is a ploy to allow [Abbie](Abbie) to touch [Missy](Missy-(Character)) in order to transfer the player back. Once this is done, [Abbie](Abbie) and [Missy](Missy-(Character)) overpower Jessica, strip and bind her, then, after [Missy](Missy-(Character)) has taken her revenge, force the Oblidar into her.
+
+Jessica is left with no memories of these events, and the following day at school, she is simply back to being her usual bratty self.
+
+### Romanceable
+
+Jessica will receive a romance quest in a future update.
 
 ### Trivia
 
