@@ -154,7 +154,7 @@ Taiwhanga |
 [Ubufazi College](Ubufazi-College)
 
 ## Historical Figures
-Queen Isabella I | 
+[Isabella I](Queen Isabella I) | 
 [The Founding Mothers](The-Founding-Mothers) | 
 Queen Justine the Mad | 
 Queen Narcissa | 
