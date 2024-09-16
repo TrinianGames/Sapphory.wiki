@@ -98,11 +98,13 @@ Queen Maxine |
 
 ### Other characters
 [Captain Elysee](Captain-Elysee) | 
+[Chloe](Chloe)  | 
 [Emily](Emily) | 
 [Gladys Boceta](Gladys-Boceta) |
 [Kaitlyn](Kaitlyn) | 
 [Karen](Karen) |
 [Lara](Lara) |
+[Madeline](Madeline)  | 
 [Rosaleigh](Rosaleigh-Khymer) |
 [Queen Maxine](Queen-Maxine) |
 [Dr Kuntz](Wheta-Kuntz) | 
