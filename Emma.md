@@ -1,4 +1,4 @@
-Emma is an 18-year-old schoolgirl, attending [Saint Alancia's](Saint-Alancia's) in [Miss Paris](Eva-Paris)'s first year class.  She is a member of the [Bad Girls](Bad-Girls) and is most often seen with [Jessica](Jessica) and [Vicky](Vicky).  She has brown wavy hair in two ponytails and grey-blue eyes, and is of average height and build.  She is not in a relationship with Jess, but the two have experimented sexually. She lives in [Lady Gardens](Lady-Gardens) with her mothers Jenna and Callie and her sister Dayna.
+Emma is an 18-year-old schoolgirl, attending [Saint Alancia's](Saint-Alancia's) in [Miss Paris](Eva-Paris)'s first year class.  She is a member of the [Bad Girls](Bad-Girls) and is most often seen with [Jessica](Jessica) and [Vicky](Vicky).  She has brown wavy hair in two ponytails and grey-blue eyes, and is of average height and build.  She is not in a relationship with Jess, but the two have experimented sexually. She lives in [Lady Gardens](Lady-Gardens) with her mothers [Jenna](Jenna) and [Callie](Callie) and her sister [Dayna](Dayna).
 
 ### Middle School
 
