@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Jenna is a 48-year-old Sapphorian woman and the [Progenitor](Female-Asexual-Reproduction) Mother of [Bad Girl](Bad-Girls) [Emma](Emma). She lives in Lady Gardens with her wife [Callie](Callie) and their two daughters, [Emma](Emma) and [Dayna](Dayna). She is a lawyer, and considered one of the best, counting a number of [Noblewomen](The-Nobility) among her clients.
