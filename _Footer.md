@@ -94,13 +94,14 @@ Fourth Year<br>
 
 ### [The Nobility](The-Nobility)
 [Princess Selina III](Princess-Selina) | 
-Queen Maxine | 
+[Queen Maxine](Queen-Maxine) |
 [Governess Kisimi](Governess-Kisimi) | 
 [Cordelia Kisimi](Cordelia-Kisimi)
 
 ### Other characters
 [Captain Elysee](Captain-Elysee) | 
 [Chloe](Chloe)  | 
+[Dayna](Dayna)  | 
 [Emily](Emily) | 
 [Gladys Boceta](Gladys-Boceta) |
 [Kaitlyn](Kaitlyn) | 
@@ -108,7 +109,6 @@ Queen Maxine |
 [Lara](Lara) |
 [Madeline](Madeline)  | 
 [Rosaleigh](Rosaleigh-Khymer) |
-[Queen Maxine](Queen-Maxine) |
 [Dr Kuntz](Wheta-Kuntz) | 
 [Scarlett Raine](Scarlett-Raine) | 
 [Elizabeth Paris](Elizabeth-Paris) | 
