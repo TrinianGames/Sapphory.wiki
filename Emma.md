@@ -22,6 +22,8 @@ Emma is in most break scenes that involve [Jessica](Jessica) at school, includin
 
 Emma is one of the possible culprits in the _Ugly Rumour_ lunch time event.
 
+Emma's progression _Old Debts_ begins in Act 2 with the first chores scene, in which the player can choose to respond to being humiliated with either obedience or by playing a practical joke back on her.
+
 ### Outside School
 
 Emma lives in [Lady Gardens](Lady-Gardens) and her house was added in the Act 2 Mini Update along with the first scene of her _Old Debts_ story.
