@@ -6,4 +6,4 @@ Measuring just under 800m from prow to stern, the ship is of a comparable size t
 
 ### Etymology
 
-In British history, [Queen Boudicca](https://en.wikipedia.org/wiki/Boudica) of the Iceni was a warrior woman who led an uprising against the conquering Roman forces in AD60-61. She is considered a heroine and a symbol of liberty.
+In British history, [Queen Boudicca](https://en.wikipedia.org/wiki/Boudica) of the Iceni was a warrior woman who led an uprising against the conquering Roman forces in AD60-61. She is considered a heroine and a symbol of liberty, making her the perfect namesake for the Sapphorian's flagship, as it too is a symbol of their independence and strength.
