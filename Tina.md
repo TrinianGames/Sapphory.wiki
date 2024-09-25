@@ -7,4 +7,4 @@ Tina can be found in the kitchen at Sacapuntas in Chapter Five. She is terrified
 
 [Abbie](Abbie) must help Tina, as she has information on the whereabouts of [Elizabeth Paris](Elizabeth-Paris). Abbie gets the word out that Cordelia is in Sacapuntas, resulting in the girl losing interest in Tina as she is swamped by potential suitors.
 
-Tina will also return in Chapter Six, and now has a character model.
+Tina returns in Chapter Six, in which she can help [Abbie](Abbie) after the latter is forced to walk around the town naked pretending to be a [slave](Legal-Slavery). Tina lends [Abbie](Abbie) her "forfeit dress" a highly revealing outfit, which gets her past [Claree](Claree) and back to the boat. The player can alternatively ignore Tina and have [Emily](Emily) help [Abbie](Abbie) instead, which is far more embarrassing.
