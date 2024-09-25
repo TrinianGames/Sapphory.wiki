@@ -1,5 +1,6 @@
 ## Technical Information
-[Quest Dependencies](Quest-Dependencies)
+[Quest Dependencies](Quest-Dependencies) | 
+[Version History](Version-History)
 
 ## World information
 [Missy Cinematic Universe](Missy-Cinematic-Universe) | 
