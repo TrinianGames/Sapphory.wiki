@@ -58,14 +58,28 @@ As the island switched from sperm importation to Female Asexual Reproduction, a 
 
 The first lines in what would become the Sapphorian Government's war on human rights and liberty had been drawn.  The Government was patient, and allowed these challenges to stand, beginning a low-key media narrative that the international treaties that the previous administration had signed were the work of men and served male interests.  (This was a difficult circle to square, given that many of them were, in fact, created to protect women and children _from_ men.)  However, a stalemate had settled in.  The Government could not go against Kusankhana, given that they had put considerable effort into making her a heroine, and she in turn could not go against them, as they were all-powerful and she largely owed her high standing to them.
 
+_This section is under construction_
+
 ### The Third World War
+
+_This section is under construction_
 
 ### The Okinrin Uprising
 
+_This section is under construction_
+
 ### The Treaty of Fivaviana
+
+#_This section is under construction_
 
 # The Second Era
 
+_This section is under construction_
+
 # The Third Era
 
+_This section is under construction_
+
 # The Modern Era
+
+_This section is under construction_
