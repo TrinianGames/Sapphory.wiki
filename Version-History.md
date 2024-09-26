@@ -56,9 +56,9 @@ Release Dates: December 23rd 2023 (Supporters) January 10th 2024 (Public)
 
 Introduced Characters: [Scarlett Raine](Scarlett-Raine), [Mirabelle](Mirabelle), [Rose](Rose), [Tina](Tina), [Sara](Sara), [Claree](Claree)
 
-Added Locations, Miss Paris's Apartment, Sapphory City Ferry Dock, Majority of Fivaviana, Western Sapphory Overworld Map
-
 Added Quest: _Chapter Five: The Reign of Jess (Part 2)_
+
+Added Locations, Miss Paris's Apartment, Sapphory City Ferry Dock, Majority of [Fivaviana](Fivaviana), Western Sapphory Overworld Map
 
 ## 0.8 - Chapter Six
 Release Dates: May 24th 2024 (Supporters) June 12th 2024 (Public)
