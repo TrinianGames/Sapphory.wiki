@@ -5,7 +5,7 @@ Introduced Characters: [Missy](Missy-(Character)), [Abbie](Abbie), [Lola](Lola),
 
 Added Quests: _Chapter One: First Day at School, Chapter Two: The Delivery Girl, Best Friends with Benefits, It's Always the Quiet Ones_.
 
-Added Locations: Missy's House, Majority of Saint Alancia's, Lady Flower Estate, Sapphory Docks, The Red Light District, Cervexa, Emily's House, Town Square, Jan Winters, Farji's, The General Store, The Apartment Complex, Fallulah Park, Lady Gardens, Honeypot Fields, Abbie's House, Lola's House, The Furry Beaver
+Added Locations: Missy's House, Majority of Saint Alancia's, [Lady Flower Estate](Lady-Flower-Estate), [Sapphory City Docks](Sapphory-City-Docks), [The Red Light District](The-Red-Light-District), Cervexa, Emily's House, [Town Square](Town-Square-(Sapphory-City)), [Jan Winters](Jan-Winters), [Farji's](Farjis), The General Store, The Apartment Complex, [Fallulah Park](Fallulah-Park), [Lady Gardens](Lady-Gardens), [Honeypot Fields](Honeypot-Fields), Abbie's House, Lola's House, The Furry Beaver
 
 ## 0.2 - Dominance and Submission expansion
 Release Dates: August 9th 2021 (Supporters) August 20th 2021 (Public)
@@ -23,7 +23,7 @@ Introduced Characters: [Renée](Renee), [Captain Elysee](Captain-Elysee), [Nissa
 
 Added Quest: _Chapter Three: In Loco Parentis_
 
-Added Locations, The Pussy Pit, The Slaver Base, Kusankhana Hospital, The Financial District, The Guard Barracks
+Added Locations, The Pussy Pit, The Slaver Base, [Kusankhana Hospital](Kusankhana-Hospital), The Financial District, The Guard Barracks
 
 ## 0.4 - Queen on the Ring
 Release Dates: January 28th 2022 (Supporters) February 9th 2022 (Public)
