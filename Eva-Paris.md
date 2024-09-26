@@ -25,7 +25,9 @@ It is later established that Miss Paris's actions are not her own, but are being
 
 Miss Paris appears briefly in Chapter Five, warning [Abbie](Abbie) that Jessica is too dangerous to go after. [Abbie](Abbie) refuses to listen.
 
-Chapters 6 will answer these questions.
+Miss Paris aids [Abbie](Abbie) in the assault on [Jessica's](Jessica) home in Chapter Six. She subdues [Emma](Emma), [Vicky](Vicky) and [Chantelle](Chantelle), forcing each of them to take a dose of Oblidar, then encourages [Missy](Missy-(Character)) to punish [Jessica](Jessica) while she still remembers what she did.
+
+After this is all over, the three of them return to Miss Paris's apartment where she reveals that she plans to punish [Jessica](Jessica), even though she will not know why. [Abbie](Abbie) reveals that she spiked Miss Paris's drink with oblidar to prevent this, and Miss Paris falls unconscious, forgetting any of it ever happened.
 
 ### Life outside School
 
