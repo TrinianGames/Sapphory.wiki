@@ -14,8 +14,6 @@ The Governess has broad and sweeping powers. She can set policy, collect tribute
 
 ## Areas of the city
 
-Several areas of Fivaviana are already explorable in-game, with more planned. Currently you can visit:
-
 ### The Waterfront
 
 Close to the ferry docks, Fivaviana waterfront serves as the tourist's point of ingress to the town. It has the Port Authority building close by where newcomers can find information and a set of stockades to ensure no one is left doubting the Governess's willingness to punish wrongdoers.
@@ -35,3 +33,11 @@ The vast structure in which the [Treaty of Fivaviana](Treaty-of-Fivaviana) was s
 ### The Slave Auction
 
 Held once a month, Fivaviana slave auction always draws huge crowds. There is currently a shortage of enslaved girls, driving up prices.
+
+### The Port
+
+The beating heart of Fivaviana's economy is the massive shipping and freight terminal, which trades with every part of [Sapphory](Island-of-Sapphory) and several parts of the [outside world](The-Outside-World). 
+
+### Kisimi Mansion
+
+The centre of Fivaviana's government and the home of the Kisimi Noble family.
