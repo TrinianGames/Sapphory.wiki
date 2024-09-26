@@ -7,7 +7,7 @@ Rose is a 28-year-old [Sapphorian](Homo-sapphorians) woman. She has pink-red ros
 Rose is engaged to [Sara](Sara). She is the bottom in the relationship.
 
 ### Appearances in-game
-_This section contains spoilers for the main storyline.
+_This section contains spoilers for the main storyline._
 
 Rose can be found at the slave auction in [Fivaviana](Fivaviana) during Chapter Five. She has information that [Abbie](Abbie) needs to find [Elizabeth Paris](Elizabeth-Paris) but is preoccupied as her fiancée [Sara](Sara) is about to be sold into slavery. Abbie must help avert this in order to gain the information that Rose has.
 
