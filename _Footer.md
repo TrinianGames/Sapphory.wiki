@@ -146,6 +146,7 @@ Kadin |
 Madivin | 
 [Okonrin](Okonrin) | 
 Saparos | 
+[Sentinel Island](Sentinel-Island) | 
 Silka | 
 Taiwhanga |
 [Discovery Point](Discovery-Point) | 
