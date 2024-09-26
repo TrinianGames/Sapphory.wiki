@@ -31,7 +31,7 @@ After this is all over, the three of them return to Miss Paris's apartment where
 
 ### Life outside School
 
-Miss Paris lives in the Apartment building close to the school.  Her flat is now accessible, but only for a brief time in Chapter 5 at the moment.  Nothing else is yet known about her life outside of teaching.
+Miss Paris lives in the Apartment building close to the school.  Her flat is now accessible, but only for a brief time in Chapter 5 at the moment.  She also teaches a group of primary school aged [Young Founders](Young-Founders) in her spare time.
 
 ### Family
 
