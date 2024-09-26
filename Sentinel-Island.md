@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Sentinel Island is a small landmass located approximately a mile from the coast of [Fivaviana](Fivaviana). It is a fortress, used as a checkpoint to tightly control who is able to approach [Sapphory](Island-of-Sapphory). All ships are checked over thoroughly with advanced computer modelling and X-ray scanning used to detect hidden compartments or concealed people. The crew of the ship are also detained and subjected to intensive questioning and strip-searches. This ensures that no man can infiltrate the island and the [Sapphorian Government](Sapphorian-Government) has a complete record of exactly who is coming and going.
