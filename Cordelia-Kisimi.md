@@ -4,6 +4,6 @@ Cordelia Kisimi is a 19-year-old [Sapphorian](Island-of-Sapphory) [Noblewoman](T
 
 _This section contains spoilers for the main storyline._
 
-Cordelia can be met in Chapter Five. Her unwanted attentions are stressing out Tina, a girl working at the Sacapuntas Hotel Bar. Cordelia has a meeting scheduled with [Scarlett Raine](Scarlett-Raine), a representative of the [Mulligan Corporation](Mulligan-Corporation), but Abbie's intervention results in her being mobbed by admirers instead, a situation that is greatly to her liking.
+Cordelia can be met in Chapter Five. Her unwanted attentions are stressing out [Tina](Tina), a girl working at the Sacapuntas Hotel Bar. Cordelia has a meeting scheduled with [Scarlett Raine](Scarlett-Raine), a representative of the [Mulligan Corporation](Mulligan-Corporation), but [Abbie's](Abbie) intervention results in her being mobbed by admirers instead, a situation that is greatly to her liking.
 
 Cordelia returns in Chapter Six, with [Abbie](Abbie) having to solicit her help to acquire the information [Scarlett Raine](Scarlett-Raine) needs to help her to locate [Elizabeth Paris](Elizabeth-Paris). Cordelia terrorises the hapless functionary responsible, then blows off the meeting with [Scarlett](Scarlett-Raine) when she discovers that there is an orientation for new [slaves](Legal-Slavery) later that day.
