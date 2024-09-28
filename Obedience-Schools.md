@@ -38,7 +38,7 @@ Most obedience schools do not have a sports kit and require girls to do sport nu
 
 ### Extra-curricular Activities
 
-All girls attending obedience school are required to participate in an after-school activity at least three times a week, and will be placed in one of the less desirable after-school clubs if they fail to do so. The more desirable clubs include fitness, dance, art and craft activities, while the less desirable ones include most sport clubs, "pony girl" clubs, in which girls will be forced to pull carts, lapdancing clubs, which are exactly what they sound like, and slavery clubs, in which girls are "trained" as slaves as a warning of the path they may be on if they do not improve their behaviour and engage with their education.
+All girls attending obedience school are required to participate in an after-school activity at least three times a week, and will be placed in one of the less desirable after-school clubs if they fail to do so. The more desirable clubs include fitness, dance, art and craft activities, while the less desirable ones include most sport clubs, "pony girl" clubs, in which girls will be forced to pull carts, lapdancing clubs, which are exactly what they sound like, and slavery clubs, in which girls are "trained" as slaves as a warning of the path they may be on if they do not improve their behaviour and engage with their education. Badly behaved girls will have these activities chosen for them.
 
 ### Punishments
 
