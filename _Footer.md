@@ -105,6 +105,7 @@ Fourth Year<br>
 [Dayna](Dayna)  | 
 [Emily](Emily) | 
 [Gladys Boceta](Gladys-Boceta) |
+[Harmony](Terminator) | 
 [Kaitlyn](Kaitlyn) | 
 [Karen](Karen) |
 [Lara](Lara) |
