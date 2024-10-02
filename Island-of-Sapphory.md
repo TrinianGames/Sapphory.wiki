@@ -1,13 +1,13 @@
 Location: Central Pacific Ocean<br>
 Discovered: SY 0<br>
-Discoverers: The Founding Mothers.<br>
+Discoverers: [The Founding Mothers](The-Founding-Mothers).<br>
 Surface area: 97,000 sqm (approx)<br>
-Territories: The mainland, The Isle of Chains, various smaller islands within 10 miles of the coastline.<br>
-Highest point: Mount Puki<br>
+Territories: The mainland, The [Isle of Chains](Isle-of-Chains), various smaller islands within 10 miles of the coastline.<br>
+Highest point: [Mount Puki](Mount-Puki)<br>
 Population: 24,300,000 (approx)<br>
 System of Government: Feudal Monarchy<br>
-Head of State: HRH Selina III<br>
-Capital: Sapphory City<br>
+Head of State: [HRH Crown Princess Selina III](Princess-Selina)<br>
+Capital: [Sapphory City](Sapphory-City)<br>
 Currency: Sapphorian Credit<br>
 Technology level: Mixed (limited by availability of materials.)
 
