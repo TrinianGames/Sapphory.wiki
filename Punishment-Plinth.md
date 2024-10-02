@@ -8,4 +8,6 @@ Girls are strictly forbidden from touching or photographing girls on the punishm
 
 ### Uses in other schools
 
-Punishment plinths are common sights in Sapphorian High Schools, though [Nissa](Nissa) informs [Missy](Missy-(Character)) that her previous school [Ubufazi College](Ubufazi-College) called it by a different name.  Some of [Sapphory City](Sapphory-City)'s more strict middle schools will have their own version, though girls made to stand on it must remain fully clothed as they are under 18.  This practice is mildly frowned upon, but middle schools which do so defend it as being useful in preparing their girls for the much worse version to come when they graduate to high school and lessen the shock.
+Punishment plinths are common sights in [Sapphorian](Island-of-Sapphory) High Schools, though [Nissa](Nissa) informs [Missy](Missy-(Character)) that her previous school [Ubufazi College](Ubufazi-College) called it by a different name.  Some of [Sapphory City](Sapphory-City)'s more strict middle schools will have their own version, though girls made to stand on it must remain fully clothed as they are under 18.  This practice is mildly frowned upon, but middle schools which do so defend it as being useful in preparing their girls for the much worse version to come when they graduate to high school and lessen the shock.
+
+At Wanita High School in [Fivaviana](Fivaviana), the punishment plinth is called the Shame Stand (Chapter 5, conversation with [Claree](Claree) and Captain Makstis.)
