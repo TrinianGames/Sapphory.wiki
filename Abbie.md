@@ -2,7 +2,7 @@ _This article is a stub.  It will be expanded in the future._
 
 Abigail Mesami (she prefers Abbie) is [Missy](Missy-(Character))'s best friend.  She is a red-haired, green-eyed 18-year-old schoolgirl, attending Saint Alancia's in first year.  She is slightly built and highly intelligent.  She is sensible and grounded, complementing Missy's ditziness. She lives in [Honeypot Fields](Honeypot-Fields) with her parents and [sister](Malia).
 
-Abbie is a main character and primary love interest. She features heavily in both the main story and the roguelike school day. Her relationship quest is intended to be the first one the player experiences, functioning as a form of tutorial.
+Abbie is a main character and primary love interest. She features heavily in both the main story and the roguelike school day. Her relationship quest is intended to be the first one the player experiences, functioning as a form of tutorial. She becomes a playable character in Chapters 5 and 6.
 
 ### Personality
 
@@ -12,8 +12,18 @@ Abbie is very affectionate and caring, and has taken pity on her best friend [Mi
 
 Abbie lives in [Honeypot Fields] with her mothers and sister [Malia](Malia). She feels outshone by her attractive, popular sister and this has made her somewhat doubt her own attractiveness. At several points in the game, she self-deprecatingly plays down her own looks. 
 
-### Chapter Five - The Reign of Jess (Part 2)
+### Relationships with other characters
+
+Abbie is [Missy's](Missy-(Character)) best friend and is also romanceable. As of 0.5, her relationship quest is mandatory to progress the main storyline.
+
+Abbie hates and fears [Jessica](Jessica). Whereas [Missy's](Missy-(Character)) is often conflicted in her opinion of [Jess](Jessica) due to being attracted to her, Abbie has no such qualms. She is dismissive towards her during group sessions and becomes visibly angry at her during Chapter Four.
+
+Abbie's circle of close friends other than Missy includes [Annie](Annie), [Lisa](Lisa), [Mary](Mary) and [Amy](Amy). She was formerly close with [Emma](Emma) during [Middle School](Sapphory-City-Central-Middle-School) before the latter joined the [Bad Girls](Bad-Girls).
+
+### Appearances in-game
 
 _This section contains spoilers for the main storyline.
 
 During Chapter five, the player can assume control of Abbie, and accompany her on her journey to [Fivaviana](Fivaviana). During this time, we learn more about her and see just how far she is willing to go to protect [Missy](Missy-(Character)) from [Jessica](Jessica).
+
+Abbie continues her quest in Chapter Six, working with the mysterious [Scarlett Raine](Scarlett-Raine) to uncover the mysteries of [Fivaviana](Fivaviana) and find [Elizabeth Paris](Elizabeth-Paris)
