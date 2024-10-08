@@ -16,7 +16,7 @@ Abbie lives in [Honeypot Fields] with her mothers and sister [Malia](Malia). She
 
 Abbie is [Missy's](Missy-(Character)) best friend and is also romanceable. As of 0.5, her relationship quest is mandatory to progress the main storyline.
 
-Abbie hates and fears [Jessica](Jessica). Whereas [Missy's](Missy-(Character)) is often conflicted in her opinion of [Jess](Jessica) due to being attracted to her, Abbie has no such qualms. She is dismissive towards her during group sessions and becomes visibly angry at her during Chapter Four.
+Abbie hates and fears [Jessica](Jessica). Whereas [Missy](Missy-(Character)) is often conflicted in her opinion of [Jess](Jessica) due to being attracted to her, Abbie has no such qualms. She is dismissive towards her during group sessions and becomes visibly angry at her during Chapter Four.
 
 Abbie's circle of close friends other than Missy includes [Annie](Annie), [Lisa](Lisa), [Mary](Mary) and [Amy](Amy). She was formerly close with [Emma](Emma) during [Middle School](Sapphory-City-Central-Middle-School) before the latter joined the [Bad Girls](Bad-Girls).
 
