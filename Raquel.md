@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Raquel is a 25-year-old [Sapphorian](Homo-sapphorians) woman. She has dark brown hair and grey eyes and is of average height and build. She is [Missy's](Missy-(Character)) second opponent at [The Pussy Pit](The-Pussy-Pit) where she is hoping to break her losing streak. She enjoys placing defeated opponents on a bondage cross, but usually ends up on it herself instead. 
