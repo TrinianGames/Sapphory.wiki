@@ -115,6 +115,7 @@ Fourth Year<br>
 [Scarlett Raine](Scarlett-Raine) | 
 [Elizabeth Paris](Elizabeth-Paris) | 
 [Mirabelle](Mirabelle) | 
+[Raquel](Raquel) | 
 [Rose](Rose) | 
 [Tina](Tina) | 
 [Sara](Sara) | 
