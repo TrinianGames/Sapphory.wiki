@@ -162,7 +162,7 @@ Taiwhanga |
 ## Historical Figures
 [Queen Isabella I](Isabella-I) | 
 [The Founding Mothers](The-Founding-Mothers) | 
-Queen Justine the Mad | 
+[Queen Justine the Mad](Justine-III) | 
 Queen Narcissa | 
 
 ## Misc. Game Concepts
