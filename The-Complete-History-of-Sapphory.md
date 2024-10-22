@@ -19,6 +19,7 @@ _This section is under construction_
 **SY 26:** Female Asexual Reproduction enters use.<br>
 **SY 29:** World War Three breaks out and the Outside world is obliterated.<br>
 **SY 30:** The Okonrin Uprising is crushed. The treatment of its ringleaders is the earliest recorded use of humiliation-based punishment.<br>
+**SY 31:** The uninhabited Isle of Dreams off the coast of Western Sapphory is repurposed as a penal colony. It later acquires the name "The Isle of Chains."<br>
 **SY 33:** The Treaty of Fivaviana is signed, solidifying and confirming the Nobility's hold on power.<br>
 **SY 34:** State wedding of Isabella I and Princess Cecily of Okonrin creates the Schiede-Rinta Royal Family.<br>
 **SY 45:** The Sapphorian Government begins using humiliation-based punishments on 18-23-year-olds in high schools.<br>
