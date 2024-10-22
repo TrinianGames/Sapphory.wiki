@@ -6,27 +6,27 @@ _This section is under construction_
 
 ### Timeline of Sapphorian History
 
-**10 BSE:** (Before Sapphorian Era) Approximate date of Sapphory's formation by underwater volcanic activity. Disruption of geological monitoring at the time makes knowing the exact timeline impossible.
-**SY 0:** (Sapphorian Year) Discovery of Sapphory by the Founding Mothers. Foundation of Sapphory City, Fivaviana. Formation of the Citizen's Council.
-**SY 1:** Foundation of Okonrin, Saparos, Silka.
-**SY 2:** Sapphory files for recognition at the United Nations. Foundation of Taiwhanga, Madivin, Kadin.
-**SY 6:** Massive stores of precious metals and rare earths discovered under Sapphory. The Schiede and Kisimi families are among the first to exploit them.
-**SY 8:** Seven wealthy families form "the sovereign coalition," banding together to promote Sapphorian unity while secretly undermining the rule of the Council.
-**SY 11:** Formation of the Okonrin separatists, who at this point have no more than a few dozen members.
-**SY 15:** Sapphorians reject a UN proposal for Okonrin province to secede.
-**SY 23:** Collapse of the Citizen's Council. 
-**SY 24:** Isabella I becomes the first Queen of Sapphory. The other families in the coalition become the Nobility. The First Era begins.
-**SY 26:** Female Asexual Reproduction enters use.
-**SY 29:** World War Three breaks out and the Outside world is obliterated.
-**SY 30:** The Okonrin Uprising is crushed. The treatment of its ringleaders is the earliest recorded use of humiliation-based punishment.
-**SY 33:** The Treaty of Fivaviana is signed, solidifying and confirming the Nobility's hold on power.
-**SY 34:** State wedding of Isabella I and Princess Cecily of Okonrin creates the Schiede-Rinta Royal Family.
-**SY 45:** The Sapphorian Government begins using humiliation-based punishments on 18-23-year-olds in high schools.
-**SY 49:** The earliest recorded use of Punishment Plinths in schools.
-**SY 165:** The Second Era begins.
-**SY 295:** The Third Era begins.
-**SY 501:** The modern, or Fourth Era begins.
-**SY 594:** Missy is born.
+**10 BSE:** (Before Sapphorian Era) Approximate date of Sapphory's formation by underwater volcanic activity. Disruption of geological monitoring at the time makes knowing the exact timeline impossible.<br>
+**SY 0:** (Sapphorian Year) Discovery of Sapphory by the Founding Mothers. Foundation of Sapphory City, Fivaviana. Formation of the Citizen's Council.<br>
+**SY 1:** Foundation of Okonrin, Saparos, Silka.<br>
+**SY 2:** Sapphory files for recognition at the United Nations. Foundation of Taiwhanga, Madivin, Kadin.<br>
+**SY 6:** Massive stores of precious metals and rare earths discovered under Sapphory. The Schiede and Kisimi families are among the first to exploit them.<br>
+**SY 8:** Seven wealthy families form "the sovereign coalition," banding together to promote Sapphorian unity while secretly undermining the rule of the Council.<br>
+**SY 11:** Formation of the Okonrin separatists, who at this point have no more than a few dozen members.<br>
+**SY 15:** Sapphorians reject a UN proposal for Okonrin province to secede.<br>
+**SY 23:** Collapse of the Citizen's Council. <br>
+**SY 24:** Isabella I becomes the first Queen of Sapphory. The other families in the coalition become the Nobility. The First Era begins.<br>
+**SY 26:** Female Asexual Reproduction enters use.<br>
+**SY 29:** World War Three breaks out and the Outside world is obliterated.<br>
+**SY 30:** The Okonrin Uprising is crushed. The treatment of its ringleaders is the earliest recorded use of humiliation-based punishment.<br>
+**SY 33:** The Treaty of Fivaviana is signed, solidifying and confirming the Nobility's hold on power.<br>
+**SY 34:** State wedding of Isabella I and Princess Cecily of Okonrin creates the Schiede-Rinta Royal Family.<br>
+**SY 45:** The Sapphorian Government begins using humiliation-based punishments on 18-23-year-olds in high schools.<br>
+**SY 49:** The earliest recorded use of Punishment Plinths in schools.<br>
+**SY 165:** The Second Era begins.<br>
+**SY 295:** The Third Era begins.<br>
+**SY 501:** The modern, or Fourth Era begins.<br>
+**SY 594:** Missy is born.<br>
 
 # Discovery
 
