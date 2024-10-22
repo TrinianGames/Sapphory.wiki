@@ -14,6 +14,7 @@ _This section is under construction_
 **SY 8:** Seven wealthy families form "the sovereign coalition," banding together to promote Sapphorian unity while secretly undermining the rule of the Council.<br>
 **SY 11:** Formation of the Okonrin separatists, who at this point have no more than a few dozen members.<br>
 **SY 15:** Sapphorians reject a UN proposal for Okonrin province to secede.<br>
+**SY 17:** The [Boudicca](Boudicca) flagship is completed at the Fivaviana Shipbreaking yard and enters service.<br>
 **SY 23:** Collapse of the Citizen's Council. <br>
 **SY 24:** Isabella I becomes the first Queen of Sapphory. The other families in the coalition become the Nobility. The First Era begins.<br>
 **SY 26:** Female Asexual Reproduction enters use.<br>
