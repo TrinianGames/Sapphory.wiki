@@ -6,9 +6,9 @@ _This section is under construction_
 
 ### Timeline of Sapphorian History and other events relevant to the game
 
-**10 BSE:** _(Before Sapphorian Era)_ Approximate date of Sapphory's formation by underwater volcanic activity. Disruption of geological monitoring at the time makes knowing the exact timeline impossible.<br>
-**SY 0:** _(Sapphorian Year)_ Discovery of Sapphory by the Founding Mothers. Foundation of Sapphory City, Fivaviana. Formation of the Citizen's Council.<br>
-**SY 1:** Foundation of Okonrin, Saparos, Silka.<br>
+**10 BSE:** _(Before Sapphorian Era)_ Approximate date of [Sapphory's](Island-of-Sapphory) formation by underwater volcanic activity. Disruption of geological monitoring at the time makes knowing the exact timeline impossible.<br>
+**SY 0:** _(Sapphorian Year)_ Discovery of [Sapphory](Island-of-Sapphory) by [The Founding Mothers](The-Founding-Mothers). Foundation of [Sapphory City](Sapphory-City), [Fivaviana](Fivaviana). Formation of the Citizen's Council.<br>
+**SY 1:** Foundation of [Okonrin](Okonrin), Saparos, Silka.<br>
 **SY 2:** Sapphory files for recognition at the United Nations. Foundation of Taiwhanga, Madivin, Kadin.<br>
 **SY 6:** Massive stores of precious metals and rare earths discovered under Sapphory. The Schiede and Kisimi families are among the first to exploit them.<br>
 **SY 8:** Seven wealthy families form "the sovereign coalition," banding together to promote Sapphorian unity while secretly undermining the rule of the Council.<br>
@@ -24,6 +24,8 @@ _This section is under construction_
 **SY 34:** State wedding of Isabella I and Princess Cecily of Okonrin creates the Schiede-Rinta Royal Family.<br>
 **SY 45:** The Sapphorian Government begins using humiliation-based punishments on 18-23-year-olds in high schools.<br>
 **SY 49:** The earliest recorded use of Punishment Plinths in schools.<br>
+**SY 51:** Queen Isabella I dies from coronary artery disease. She is succeeded by her daughter Queen Illiyana.<br>
+**SY 54:** Queen Illiyana creates the [Erinyes](Erinyes) to act as personal guards of the monarch.<br>
 **SY 165:** The Second Era begins.<br>
 **SY 282:** [Saint Alancia's School for Girls](Saint-Alancia's) is formally opened by the Minister for Education.<br>
 **SY 295:** The Third Era begins.<br>
