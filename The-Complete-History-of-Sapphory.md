@@ -4,7 +4,7 @@ _This article is incomplete.  It will be expanded in the future._
 
 _This section is under construction_
 
-### Timeline of Sapphorian History
+### Timeline of Sapphorian History and other events relevant to the game
 
 **10 BSE:** _(Before Sapphorian Era)_ Approximate date of Sapphory's formation by underwater volcanic activity. Disruption of geological monitoring at the time makes knowing the exact timeline impossible.<br>
 **SY 0:** _(Sapphorian Year)_ Discovery of Sapphory by the Founding Mothers. Foundation of Sapphory City, Fivaviana. Formation of the Citizen's Council.<br>
@@ -25,6 +25,7 @@ _This section is under construction_
 **SY 45:** The Sapphorian Government begins using humiliation-based punishments on 18-23-year-olds in high schools.<br>
 **SY 49:** The earliest recorded use of Punishment Plinths in schools.<br>
 **SY 165:** The Second Era begins.<br>
+**SY 282:** [Saint Alancia's School for Girls](Saint-Alancia's) is formally opened by the Minister for Education.<br>
 **SY 295:** The Third Era begins.<br>
 **SY 315:** Queen Justine II abdicates, succeeded by Justine III.<br>
 **SY 323:** Marriage of Queen Justine to an unknown palace slave girl shortly following the death of Princess Persephone. Theories abound of the Queen murdering her sister and then marrying the only witness to cover it up.<br>
