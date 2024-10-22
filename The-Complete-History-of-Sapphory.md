@@ -28,7 +28,7 @@ _This section is under construction_
 **SY 295:** The Third Era begins.<br>
 **SY 315:** Queen Justine II abdicates, succeeded by Justine III.<br>
 **SY 323:** Marriage of Queen Justine to an unknown palace slave girl shortly following the death of Princess Persephone. Theories abound of the Queen murdering her sister and then marrying the only witness to cover it up.<br>
-**SY 344:** Justine III Abdicates, succeeded by Amelia I.<br>
+**SY 344:** Justine III Abdicates, succeeded by Marianne.<br>
 **SY 501:** The modern, or Fourth Era begins.<br>
 **SY 594:** Missy is born.<br>
 
