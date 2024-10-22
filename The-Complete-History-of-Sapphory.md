@@ -6,8 +6,8 @@ _This section is under construction_
 
 ### Timeline of Sapphorian History
 
-**10 BSE:** (Before Sapphorian Era) Approximate date of Sapphory's formation by underwater volcanic activity. Disruption of geological monitoring at the time makes knowing the exact timeline impossible.<br>
-**SY 0:** (Sapphorian Year) Discovery of Sapphory by the Founding Mothers. Foundation of Sapphory City, Fivaviana. Formation of the Citizen's Council.<br>
+**10 BSE:** _(Before Sapphorian Era)_ Approximate date of Sapphory's formation by underwater volcanic activity. Disruption of geological monitoring at the time makes knowing the exact timeline impossible.<br>
+**SY 0:** _(Sapphorian Year)_ Discovery of Sapphory by the Founding Mothers. Foundation of Sapphory City, Fivaviana. Formation of the Citizen's Council.<br>
 **SY 1:** Foundation of Okonrin, Saparos, Silka.<br>
 **SY 2:** Sapphory files for recognition at the United Nations. Foundation of Taiwhanga, Madivin, Kadin.<br>
 **SY 6:** Massive stores of precious metals and rare earths discovered under Sapphory. The Schiede and Kisimi families are among the first to exploit them.<br>
