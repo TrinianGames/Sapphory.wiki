@@ -51,4 +51,4 @@ Jessica is far more confident about her body than most other girls. She enjoys w
 
 Jessica spends a lot of time on her hair, as mentioned in her Patreon/Subscribestar interview.
 
-Jessica is unquestionably a dominant, and enjoys facesitting and putting her victims in chains and bondage.
+Jessica is unquestionably a dominant, and enjoys facesitting and putting her lovers/victims in chains and bondage.
