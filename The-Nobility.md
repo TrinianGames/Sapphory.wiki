@@ -13,3 +13,7 @@ The union of the two largest families in the first era created the Sapphorian Ro
 
 **Kisimi**<br>
 One of the largest and most influential of the Noble houses, the Kisimi family are close allies of the Royals, and as such are entrusted with one of the most important territories:- [Fivaviana](Fivaviana) province. The current matriarch of this house is [Governess Clementine Kisimi](Governess-Kisimi).
+
+In-game appearances
+
+So far the only noblewomen who can be met in the game are [Rosaleigh Khymer](Rosaleigh-Khymer) and [Cordelia Kisimi](Cordelia-Kisimi).
