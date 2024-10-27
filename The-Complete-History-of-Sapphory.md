@@ -16,22 +16,33 @@ _This section is under construction_
 **SY 15:** Sapphorians reject a UN proposal for Okonrin province to secede.<br>
 **SY 17:** The [Boudicca](Boudicca) flagship is completed at the Fivaviana Shipbreaking yard and enters service.<br>
 **SY 23:** Collapse of the Citizen's Council. <br>
-**SY 24:** Isabella I becomes the first Queen of Sapphory. The other families in the coalition become the Nobility. The First Era begins.<br>
+**SY 24:** [Isabella I](Isabella-I) becomes the first Queen of Sapphory. The other families in the coalition become the Nobility. The First Era begins.<br>
 **SY 26:** Female Asexual Reproduction enters use.<br>
-**SY 29:** World War Three breaks out and the Outside world is obliterated.<br>
+**SY 29:** World War Three breaks out and the Outside world is obliterated. Sapphory declares Martial Law and uses this pretext to permanently remove a raft of freedoms from the populace before the declaration is lifted several weeks later.<br>
 **SY 30:** The Okonrin Uprising is crushed. The treatment of its ringleaders is the earliest recorded use of humiliation-based punishment.<br>
 **SY 31:** The uninhabited Isle of Dreams off the coast of Western Sapphory is repurposed as a penal colony. It later acquires the name "The Isle of Chains."<br>
 **SY 33:** The Treaty of Fivaviana is signed, solidifying and confirming the Nobility's hold on power.<br>
-**SY 34:** State wedding of Isabella I and Princess Cecily of Okonrin creates the Schiede-Rinta Royal Family.<br>
+**SY 34:** State wedding of [Isabella I](Isabella-I) and Princess Cecily of Okonrin creates the Schiede-Rinta Royal Family. The Palace passes laws formalising humiliation-based punishment for a range of crimes, including theft, disorder and fraud.<br>
+**SY 35:** The first permanent "corrective measures," a set of stockades, are installed in central [Sapphory City](Sapphory-City). Other cities soon follow suit. [Queen Isabella](Isabella-I) formalises the new Feudal system, appointing a "Governess" for each province to rule under her.<br>
+**SY 38:** A major crash on the [Sapphory City](Sapphory-City) stock market triggers the country's first financial crisis. The [Palace](The-Royal-Palace)enacts reforms, but thousands of [Sapphorian](Homo-sapphorians) women end up in severe financial hardship and require state assistance and tax rises, prompting calls for action against these "feckless burdens on society."<br>
+**SY 39:** In response to growing public unrest over high levels of welfare and taxation, state assistance is severely curtailed and slavery is legalised. Several thousand women voluntarily enter slavery.<br>
+**SY 41:** Slavery laws are expanded to cover all bankruptcies and the rights and responsibilities of owners are codified in law. After considerable pushback from several Noble families, concerned about the potential for these rights to be used against them, the Nobility are exempted from certain parts of the new law, the first recorded example of this happening.<br>
+**SY 42:** [Queen Isabella](Isabella-I) abolishes the entire tax and benefits system, replacing it with a flat-rate system of "tribute" paid directly to the palace or the local Governess.<br>
+**SY 44:** The Cult of Mara is founded.<br>
 **SY 45:** The Sapphorian Government begins using humiliation-based punishments on 18-23-year-olds in high schools.<br>
 **SY 49:** The earliest recorded use of Punishment Plinths in schools.<br>
-**SY 51:** Queen Isabella I dies from coronary artery disease. She is succeeded by her daughter Queen Illiyana.<br>
+**SY 51:** [Queen Isabella I](Isabella-I) dies from coronary artery disease. She is succeeded by her daughter Queen Illiyana.<br>
 **SY 54:** Queen Illiyana creates the [Erinyes](Erinyes) to act as personal guards of the monarch.<br>
+**SY 71: ** The Cult of Mara becomes the Church of Mara and is adopted as Sapphory's official state religion.<br>
+**SY 73: ** Work begins on the Temple of the Mothers in [Fivaviana](Fivaviana).<br>
+**SY 76: ** The Temple of the Mothers is completed. The [Treaty of Fivaviana](Treaty-of-Fivaviana) is put on permanent display there.
+**SY 82: ** Queen Illiyana is taken ill. The Royal Court passes a resolution suggesting a retirement age for Sapphorian Monarchs due to the stress of the job. Illiyana resists their demands, but agrees that she should abdicate when her health and vitality decline too much, citing her mother's early demise.<br>
+**SY 84:** Queen Illiyana becomes the first monarch to abdicate. Her daughter Eleanor I becomes the third Queen of Sapphory.<br>
 **SY 165:** The Second Era begins.<br>
 **SY 282:** [Saint Alancia's School for Girls](Saint-Alancia's) is formally opened by the Minister for Education.<br>
 **SY 295:** The Third Era begins.<br>
 **SY 315:** Queen Justine II abdicates, succeeded by Justine III.<br>
-**SY 323:** Marriage of Queen Justine to an unknown palace slave girl shortly following the death of Princess Persephone. Theories abound of the Queen murdering her sister and then marrying the only witness to cover it up.<br>
+**SY 323:** Marriage of Queen Justine III to an unknown palace slave girl shortly following the death of Princess Persephone. Theories abound of the Queen murdering her sister and then marrying the only witness to cover it up.<br>
 **SY 344:** Justine III Abdicates, succeeded by Marianne.<br>
 **SY 501:** The modern, or Fourth Era begins.<br>
 **SY 594:** Missy is born.<br>
