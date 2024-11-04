@@ -78,7 +78,7 @@ Fourth Year<br>
 [Miss Musumi](Francesca-Musumi) |
 [Miss Paris](Eva-Paris) | 
 [Miss Pupusa](Stephanie-Pupusa) | 
-[Miss Puxa](Carina-Puxa) | 
+[Miss Kerva](Carina-Kurva) | 
 [Miss Whorle](Gloria-Whorle) | 
 [Miss Fafine](Helena-Fafine)
 
