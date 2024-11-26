@@ -25,7 +25,7 @@ The highest ranking position that a commoner can achieve without marrying into t
 
 ### The Erinyes
 (Erin-eese) 
-Independent from [Town Guards](Town-Guards) and answerable only to the Monarch herself, the Erinyes strike fear into the hearts of most women. Their uniforms are jet black and they are responsible for the personal safety of [Princess Selina](Princess-Selina) and her family. They have even more broad powers than [Town Guards](Town-Guards) and are privy to high-level intelligence. They can detain without any sort of warrant or probable cause and many women who have disappeared into the cells below the [The Royal Palace](The-Royal-Palace) emerge considerably chastened and humbled by the experience. Some have not emerged at all, and have been sighted later working as [palace slaves][Legal Slavery](Legal-Slavery).
+Independent from [Town Guards](Town-Guards) and answerable only to the Monarch herself, the Erinyes strike fear into the hearts of most women. Their uniforms are jet black and they are responsible for the personal safety of [Princess Selina](Princess-Selina) and her family. They have even more broad powers than [Town Guards](Town-Guards) and are privy to high-level intelligence. They can detain without any sort of warrant or probable cause and many women who have disappeared into the cells below the [The Royal Palace](The-Royal-Palace) emerge considerably chastened and humbled by the experience. Some have not emerged at all, and have been sighted later working as [palace slaves](Legal-Slavery).
 
 ### Judiciary
 
