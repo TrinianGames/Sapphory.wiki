@@ -8,7 +8,9 @@ Most historians and criminologists doubt that Justine and the [slave](Legal-Slav
 
 Had Justine been caught and tried, the event would have had the potential to plunge [Sapphory](Island-of-Sapphory)  into a constitutional crisis. Without formal separation of powers, the influence the Monarch has over the courts is significant and it is unclear what mechanism could have been used to nullify this short of removing her from power entirely. The chances are that a Monarch who murdered a commoner would never see the inside of a courtroom, but as the victim was herself a member of the [Nobility](The-Nobility), Persephone's family would likely have demanded justice.
 
-The possibility of this happening in the future was later lessened by the passing of the Disabling Act, which allowed the [Royal Court](Sapphorian-Government) to temporarily remove certain rights and privileges from a Monarch accused of a [capital crime.](Laws-of-Sapphory)
+### Legacy
+
+The possibility of this happening in the future was later lessened by the passing of the Disabling Act, which allowed the [Royal Court](Sapphorian-Government) to temporarily remove certain rights and privileges from a Monarch accused of a [capital crime.](Laws-of-Sapphory) The impetus behind the passing of the act was a documentary on the life of Justine seventy years later exploring the alleged crime and its potential consequences. The makers of the documentary were prosecuted and exiled for sedition, but the Nobility nonetheless took action, both by passing the act and also extending their veto power over the entertainment industry.
 
 ### In the game
 
