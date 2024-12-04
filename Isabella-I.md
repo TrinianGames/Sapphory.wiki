@@ -1,6 +1,6 @@
 _This article is a stub.  It will be expanded in the future._
 
-Her Royal Highness Isabella Celine Schiede-Rinta I (the first) was the Queen of [Sapphory](Island-of-Sapphory) from SY24 to SY51. She was the first woman to hold the title of monarch and was succeeded by her daughter Isabella II.
+Her Royal Highness Isabella Celine Schiede-Rinta I (the first) was the Queen of [Sapphory](Island-of-Sapphory) from SY24 to SY51. She was the first woman to hold the title of monarch and was succeeded by her daughter Illiyana.
 
 ### Early Life
 
