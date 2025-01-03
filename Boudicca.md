@@ -10,7 +10,7 @@ The Boudicca is a Dominatrix-Class Capital ship, one of several in service to th
 
 The ship has a crew of 1200 and can remain at sea for several months without resupply, though in practice, remains close to the mainland and never needs to stay away for this long. She has a 45,000 ton displacement and is powered by twin biofuel engines, as these remain the only large-scale viable power source available to the [Sapphorians](Homo-sapphorians).
 
-Her armaments include long-range cannons for ship-to-ship exchanges with minigun turrets to defend her from closer enemies and boarding actions. She is also equipped with long-range missiles, though the outside world does not have anything close to the sort of threat that would justify their use. Her armour is thick enough to withstand multiple direct hits from the most powerful cannonades outsider and [Sapphorian](Island-of-Sapphory) | [illegal slaver](Illegal-Slavery) ships possess, making her, for all intents and purposes, invincible. In addition, she leads the Sapphorian First Fleet, a battlegroup of 8 other small and mid-sized support ships.
+Her armaments include long-range cannons for ship-to-ship exchanges with minigun turrets to defend her from closer enemies and boarding actions. She is also equipped with long-range missiles, though the outside world does not have anything close to the sort of threat that would justify their use. Her armour is thick enough to withstand multiple direct hits from the most powerful cannonades outsider and [Sapphorian](Island-of-Sapphory) [illegal slaver](Illegal-Slavery) ships possess, making her, for all intents and purposes, invincible. In addition, she leads the Sapphorian First Fleet, a battlegroup of 8 other small and mid-sized support ships.
 
 ### History
 
