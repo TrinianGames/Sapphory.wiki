@@ -57,4 +57,8 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 - _Queen of the Ring_ cannot be in progress (you must complete it if it has started)
 - Will not start the day after you get drunk with Lola
 
+### Slave to Love
+
+- Complete Chapter Six and have seen the opening of Act 2.
+
 If you have checked carefully that the dependencies for a quest have all been met but the quest has not started, please submit a bug report.
