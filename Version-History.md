@@ -75,7 +75,7 @@ Introduced Characters: [Miss Whorle](Gloria-Whorle), [Amy](Amy), [Jenna](Jenna)
 Added Locations: Emma's House, The Great Hall
 
 ## 0.9 - Slave to Love
-Release Dates: December 23rd 2024 (Supporters) January 15th (Public)
+Release Dates: December 23rd 2024 (Supporters) January 15th 2025 (Public)
 
 Introduced Characters: [Madeline](Madeline), [Chloe](Chloe)
 
