@@ -81,4 +81,4 @@ Introduced Characters: [Madeline](Madeline), [Chloe](Chloe)
 
 Added Quest: _Slave to Love_
 
-Added Locations: [The Great Arena (Exterior)](The-Great-Arena), The Slave Pens, Shadyview Apartments, [Chloe](Chloe's) Apartment.
+Added Locations: [The Great Arena (Exterior)](The-Great-Arena), The Slave Pens, Shadyview Apartments, [Chloe's](Chloe) Apartment.
