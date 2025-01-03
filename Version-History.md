@@ -79,4 +79,6 @@ Release Dates: December 23rd 2024 (Supporters) January 15th 2025 (Public)
 
 Introduced Characters: [Madeline](Madeline), [Chloe](Chloe)
 
+Added Quest: _Slave to Love_
+
 Added Locations: [The Great Arena (Exterior)](The-Great-Arena), The Slave Pens, Shadyview Apartments, [Chloe](Chloe's) Apartment.
