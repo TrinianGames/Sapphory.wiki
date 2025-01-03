@@ -2,7 +2,7 @@ Natalie is an 18-year-old schoolgirl in her first year at [Saint Alancia's](Sain
 
 ### Personality
 
-Natalie is a comedy relief character. She frequently expresses strong views rooted in Marxism, Social Justice and egalitarianism, but while her character isn't intended to either mock or support these views themselves (in line with the creator's policy of being apolitical,) she is played for laughs as the archetype of a very young person starting out her journey in understanding politics and Sociology and thus at the very peak of the [Dunning-Kruger chart](https://jardenberg.se/godis/dunning-kruger-illustrated/).
+Natalie is a comedy relief character. She frequently expresses strong views rooted in Marxism, Social Justice and Egalitarianism, but while her character isn't intended to either mock or support these views themselves (in line with the creator's policy of being apolitical,) she is played for laughs as the archetype of a very young person starting out her journey in understanding politics and Sociology and thus at the very peak of the [Dunning-Kruger chart](https://jardenberg.se/godis/dunning-kruger-illustrated/).
 
 ### Appearances in-game
 
