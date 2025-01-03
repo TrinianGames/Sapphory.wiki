@@ -35,7 +35,7 @@ _This section is under construction_
 **SY 54:** Queen Illiyana creates the [Erinyes](Erinyes) to act as personal guards of the monarch.<br>
 **SY 71:** The Cult of Mara becomes the Church of Mara and is adopted as Sapphory's official state religion.<br>
 **SY 73:** Work begins on the Temple of the Mothers in [Fivaviana](Fivaviana).<br>
-**SY 76:** The Temple of the Mothers is completed. The [Treaty of Fivaviana](Treaty-of-Fivaviana) is put on permanent display there.
+**SY 76:** The Temple of the Mothers is completed. The [Treaty of Fivaviana](Treaty-of-Fivaviana) is put on permanent display there.<br>
 **SY 82:** Queen Illiyana is taken ill. The Royal Court passes a resolution suggesting a retirement age for Sapphorian Monarchs due to the stress of the job. Illiyana resists their demands, but agrees that she should abdicate when her health and vitality decline too much, citing her mother's early demise.<br>
 **SY 84:** Queen Illiyana becomes the first monarch to abdicate. Her daughter Eleanor I becomes the third Queen of Sapphory.<br>
 **SY 165:** The Second Era begins.<br>
