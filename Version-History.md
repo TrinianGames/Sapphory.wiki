@@ -19,7 +19,7 @@ Added Locations: Poppy's Summer House, Isabelle's House, Naomi's House,
 ## 0.3 - Chapter Three
 Release Dates: October 22nd 2021 (Supporters) November 3rd 2021 (Public)
 
-Introduced Characters: [Renée](Renee), [Captain Elysee](Captain-Elysee), [Nissa](Nissa), [Dr Kuntz](Wheta-Kuntz), Crystal, Candy, Erin, Leona, Maria, "Terminator", Miss Tupp, Miss Boceta
+Introduced Characters: [Renée](Renee), [Captain Elysee](Captain-Elysee), [Nissa](Nissa), [Dr Kuntz](Wheta-Kuntz), Crystal, Candy, Erin, Leona, Maria, Harmony/"Terminator", Miss Tupp, Miss Boceta
 
 Added Quest: _Chapter Three: In Loco Parentis_
 
