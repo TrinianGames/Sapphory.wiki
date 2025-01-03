@@ -144,7 +144,7 @@ Fourth Year<br>
 ### [Fivaviana](Fivaviana)
 
 ## Non-game locations 
-_Some non-game locations will become in-game locations later in development_ 
+_Some non-game locations will become in-game locations later in development_<br>
 [Isle of Chains](Isle-of-Chains) | 
 Kadin | 
 Madivin | 
