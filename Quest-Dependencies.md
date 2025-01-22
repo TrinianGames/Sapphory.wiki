@@ -60,6 +60,6 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 ### Slave to Love
 
 - Complete Chapter Six and have seen the opening of Act 2.
-- Go to the [The Pussy Pit](The-Pussy-Pit) and view the scene with Harmony after being contacted by [Nissa](Nissa).
+- Go to the [The Pussy Pit](The-Pussy-Pit) and view the scene with [Harmony](Terminator) after being contacted by [Nissa](Nissa).
 
 If you have checked carefully that the dependencies for a quest have all been met but the quest has not started, please submit a bug report.
