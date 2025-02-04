@@ -1,4 +1,4 @@
-Homo sapphorians are an evolution of human beings.  They are genetically distinct from Homo sapiens due to their complete lack of male hormones and the presence of an as-yet poorly understood androgen which appears to compensate.  Homo sapphorians were created artificially by the process of [Female Asexual Reprodution](Female-Asexual-Reproduction). All Sapphorian women are Homo sapphorians.
+Homo sapphorians are an evolution of human beings.  They are genetically distinct from Homo sapiens due to their complete lack of male hormones and the presence of an as-yet poorly understood androgen which appears to compensate.  Homo sapphorians were created artificially by the process of [Female Asexual Reprodution](Female-Asexual-Reproduction). All Sapphorian women are Homo sapphorians, and virtually every member of this species is a lesbian.
 
 ### Genetics
 
