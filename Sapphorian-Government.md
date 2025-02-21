@@ -23,9 +23,9 @@ Consisting of high-ranking members of the other [noble families](The-Nobility) a
 
 The highest ranking position that a commoner can achieve without marrying into the [Nobility](The-Nobility), (though many are also lesser nobles,) the overmistresses are responsible for the day-to-day running of the [Palace](The-Royal-Palace). Whereas the Court and Ministers tend to concentrate on higher affairs of state, Overmistresses deal with the mechanical workings of the palace machine. Some (such as [Janette](Janette)) are responsible for slave procurement and deployment, others for supply requisitions, contracting, maintainance or HR. They can be thought of as the senior managers of the [The Royal Palace](The-Royal-Palace) (or its local equivalent.)
 
-### The Erinyes
+### [The Erinyes](Erinyes)
 (Erin-eese) 
-Independent from [Town Guards](Town-Guards) and answerable only to the Monarch herself, the Erinyes strike fear into the hearts of most women. Their uniforms are jet black and they are responsible for the personal safety of [Princess Selina](Princess-Selina) and her family. They have even more broad powers than [Town Guards](Town-Guards) and are privy to high-level intelligence. They can detain without any sort of warrant or probable cause and many women who have disappeared into the cells below the [The Royal Palace](The-Royal-Palace) emerge considerably chastened and humbled by the experience. Some have not emerged at all, and have been sighted later working as [palace slaves](Legal-Slavery).
+Independent from [Town Guards](Town-Guards) and answerable only to the Monarch herself, the [Erinyes](Erinyes) strike fear into the hearts of most women. Their uniforms are jet black and they are responsible for the personal safety of [Princess Selina](Princess-Selina) and her family. They have even more broad powers than [Town Guards](Town-Guards) and are privy to high-level intelligence. They can detain without any sort of warrant or probable cause and many women who have disappeared into the cells below the [The Royal Palace](The-Royal-Palace) emerge considerably chastened and humbled by the experience. Some have not emerged at all, and have been sighted later working as [palace slaves](Legal-Slavery).
 
 ### Judiciary
 
