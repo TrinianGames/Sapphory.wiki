@@ -35,6 +35,10 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 ### It's always the Quiet ones (Lola)
 - Talk to Lola at school to start this quest.
 
+### Best Frenemies (Jessica)
+- Must be in Act 2
+- Avenging Angel must be complete.
+
 ## Side Quests
 
 ### The Bad Girl's Bitch
