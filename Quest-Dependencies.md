@@ -35,7 +35,7 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 ### It's always the Quiet ones (Lola)
 - Talk to Lola at school to start this quest.
 
-### Best Frenemies (Jessica)
+### Best Frenemies (Jessica) THIS QUEST IS UNDER DEVELOPMENT AND HAS NOT BEEN RELEASED YET.
 - Must be in Act 2
 - Avenging Angel must be complete.
 
@@ -62,7 +62,6 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 - Will not start the day after you get drunk with Lola
 
 ### Slave to Love
-
 - Complete Chapter Six and have seen the opening of Act 2.
 - Go to the [The Pussy Pit](The-Pussy-Pit) and view the scene with [Harmony](Terminator) after being contacted by [Nissa](Nissa).
 
