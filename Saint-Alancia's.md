@@ -30,7 +30,11 @@ The most extreme punishments teachers have inflicted on pupils include: putting 
 
 Girls learn quickly that they are at their teacher's mercy and that they have almost no comeback on any punishment she gives out.  For this reason, teachers are screened carefully at the training stage of their careers and undergo periodic psychological testing to ensure that the power they wield is not being misused for personal gratification.  This system has been shown to be imperfect, as [Miss Boceta](Gladys-Boceta) continued to abuse her pupils for many years without repercussions, eventually retiring due to ill health rather than anything she'd done in her career.
 
+### Romantic relationships
+
 Teachers are at liberty to enter romantic and sexual relationships with their pupils, as all pupils are 18 or older.  There remains, however, an element of conflict of interest to this, and so it is subject to certain rules.  All relationships must be brought to the attention of the Headmistress who must then monitor them.  The teacher may not show her girlfriend any favouritism, and will usually delegate any punishments that the girl is due to one of her colleagues.  The girl will be interviewed by the Headmistress periodically to ensure she is not under coercion or pressure.  Girls in relationships with teachers tend to conceal it from their fellow schoolgirls, as it would result in them being seen very differently.
+
+Should a teacher be found to have shown favouritism, or if she should report that she is unable to avoid it, the girl will be permanently moved to another class. This will also be the case if the two have a bad breakup and the teacher feels she is no longer able to behave professionally towards her former girlfriend. If a teacher is shown to have coerced her pupil into entering a relationship, she can be suspended pending investigation, and if found to have broken the rules, dismissed from her post and even subjected to criminal sanction, the maximum penalty being imprisonment.
 
 ### Discipline
 
