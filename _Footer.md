@@ -167,7 +167,7 @@ Taiwhanga |
 [The Founding Mothers](The-Founding-Mothers) | 
 [Queen Justine the Mad](Justine-III) | 
 Queen Narcissa | 
-Seraphina Kisimi | 
+[Seraphina Kisimi](Seraphina-Kisimi) | 
 
 ## Misc. Game Concepts
 [The Church of Mara](Church-of-Mara) | 
