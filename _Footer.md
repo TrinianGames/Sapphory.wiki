@@ -162,9 +162,9 @@ Taiwhanga |
 [Ubufazi College](Ubufazi-College)
 
 ## Historical Figures
+[The Founding Mothers](The-Founding-Mothers) | 
 [Mariella Kisimi](Mariella-Kisimi) | 
 [Queen Isabella I](Isabella-I) | 
-[The Founding Mothers](The-Founding-Mothers) | 
 [Queen Justine the Mad](Justine-III) | 
 Queen Narcissa | 
 [Seraphina Kisimi](Seraphina-Kisimi) | 
