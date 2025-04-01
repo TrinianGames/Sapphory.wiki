@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Mariella Kisimi (5 BSE - SY 67) was one of the first [Sapphorian](Homo-sapphorians) [Noblewomen](The-Nobility). She served under both the Citizen's Council and later [Queen Isabella I](Isabella-I) as a top diplomat and later Foreign Minister. She was responsible for dealing with the United Nations and assessing the ongoing threat to [Sapphory](Island-of-Sapphory) from the [outside world](The-Outside-World).
