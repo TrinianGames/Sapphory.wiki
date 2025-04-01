@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Lady Seraphina Kisimi (BSE 35 - SY 41) was a [Sapphorian](Homo-sapphorians) [Noblewoman](The-Nobility) and served as the first Governess of [Fivaviana](Fivaviana) after the rise of the [Nobility](The-Nobility). She was a member of the original Sovereign Coalition, the group of wealthy families who usurped and overthrew the Citizen's Council. For this, she was rewarded by her close friend [Queen Isabella I](Isabella-I) with the rule most plum province outside of the capital.
