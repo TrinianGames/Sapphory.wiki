@@ -29,8 +29,8 @@ _This section is under construction_
 **SY 41:** Slavery laws are expanded to cover all bankruptcies and the rights and responsibilities of owners are codified in law. After considerable pushback from several Noble families, concerned about the potential for these rights to be used against them, the Nobility are exempted from certain parts of the new law, the first recorded example of this happening.<br>
 **SY 42:** [Queen Isabella](Isabella-I) abolishes the entire tax and benefits system, replacing it with a flat-rate system of "tribute" paid directly to the palace or the local Governess.<br>
 **SY 44:** The Cult of Mara is founded.<br>
-**SY 45:** The Sapphorian Government begins using humiliation-based punishments on 18-23-year-olds in high schools.<br>
-**SY 49:** The earliest recorded use of Punishment Plinths in schools.<br>
+**SY 45:** The [Sapphorian Government](Sapphorian-Government) begins using humiliation-based punishments on 18-23-year-olds in high schools.<br>
+**SY 49:** The earliest recorded use of [Punishment Plinths](Punishment-Plinth) in schools.<br>
 **SY 51:** [Queen Isabella I](Isabella-I) dies from coronary artery disease. She is succeeded by her daughter Queen Illiyana.<br>
 **SY 54:** Queen Illiyana creates the [Erinyes](Erinyes) to act as personal guards of the monarch.<br>
 **SY 71:** The Cult of Mara becomes the Church of Mara and is adopted as Sapphory's official state religion.<br>
@@ -42,11 +42,13 @@ _This section is under construction_
 **SY 194:** The "Two Queens era" begins as the abdication of Crown Princess Anyssa while her mother is still alive poses a problem of protocol for the Royal Court. In the end, it is decided that Anyssa will take the title of Queen, and Queen Marielle will be known as Queen Mother. Crown Princess Scarlett takes the throne.<br>
 **SY 282:** [Saint Alancia's School for Girls](Saint-Alancia's) is formally opened by the Minister for Education.<br>
 **SY 295:** The Third Era begins.<br>
-**SY 315:** Queen Justine II abdicates, succeeded by Justine III.<br>
-**SY 323:** Marriage of Queen Justine III to an unknown palace slave girl shortly following the death of Princess Persephone. Theories abound of the Queen murdering her sister and then marrying the only witness to cover it up.<br>
-**SY 344:** Justine III Abdicates, succeeded by Marianne.<br>
+**SY 315:** Queen Justine II abdicates, succeeded by [Justine III](Justine-III).<br>
+**SY 323:** Marriage of [Queen Justine III](Justine-III) to an unknown palace slave girl shortly following the death of Princess Persephone. Theories abound of the Queen murdering her sister and then marrying the only witness to cover it up.<br>
+**SY 344:** [Justine III](Justine-III) Abdicates, succeeded by Marianne.<br>
 **SY 501:** The modern, or Fourth Era begins.<br>
-**SY 594:** Missy is born.<br>
+**SY 563:** [Princess Selina](Princess-Selina) is born. The oldest child of [Queen Maxine](Queen-Maxine), she becomes first in line to the throne.
+**SY 594:** [Missy](Missy-(Character)) is born.<br>
+**SY 598:** [Queen Maxine](Queen-Maxine) abdicates, [Crown Princess Selina](Princess-Selina) takes the throne.<br>
 
 # Discovery
 
