@@ -162,10 +162,12 @@ Taiwhanga |
 [Ubufazi College](Ubufazi-College)
 
 ## Historical Figures
+[Mariella Kisimi](Mariella-Kisimi) | 
 [Queen Isabella I](Isabella-I) | 
 [The Founding Mothers](The-Founding-Mothers) | 
 [Queen Justine the Mad](Justine-III) | 
 Queen Narcissa | 
+Seraphina Kisimi | 
 
 ## Misc. Game Concepts
 [The Church of Mara](Church-of-Mara) | 
