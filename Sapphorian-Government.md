@@ -37,5 +37,5 @@ As [Sapphory](Island-of-Sapphory) has no separation of powers, the Judiciary is 
 
 The position of Guard Captain is partly a political role, and given that it is beneath even minor Nobles and must fall to a commoner, a very important position. The Monarch, (or local Governess) takes personal responsibility for selecting the Guard Captain, though she will first have been vetted carefully by the Ministry of Justice and her colleagues within the Guard structure.
 
-The current Guard Captain of [Sapphory City](Sapphory-City) is [Audrey Elysee](Captain-Elysee) and the current guard captain of [Fivaviana](Fivaviana) is Alyssa Makstis.
+The current Guard Captain of [Sapphory City](Sapphory-City) is [Audrey Elysee](Captain-Elysee) and the current guard captain of [Fivaviana](Fivaviana) is [Alyssa Makstis](Alyssa-Makstis).
 
