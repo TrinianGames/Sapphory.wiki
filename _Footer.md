@@ -102,6 +102,7 @@ Fourth Year<br>
 
 ### Other characters
 [Captain Elysee](Captain-Elysee) | 
+[Captain Makstis](Alyssa-Makstis) | 
 [Chloe](Chloe)  | 
 [Dayna](Dayna)  | 
 [Emily](Emily) | 
