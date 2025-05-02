@@ -20,8 +20,8 @@ _This section is under construction_
 **SY 26:** Female Asexual Reproduction enters use.<br>
 **SY 29:** World War Three breaks out and the Outside world is obliterated. Sapphory declares Martial Law and uses this pretext to permanently remove a raft of freedoms from the populace before the declaration is lifted several weeks later.<br>
 **SY 30:** The Okonrin Uprising is crushed. The treatment of its ringleaders is the earliest recorded use of humiliation-based punishment.<br>
-**SY 31:** The uninhabited Isle of Dreams off the coast of Western Sapphory is repurposed as a penal colony. It later acquires the name "The Isle of Chains."<br>
-**SY 33:** The Treaty of Fivaviana is signed, solidifying and confirming the Nobility's hold on power.<br>
+**SY 31:** The Treaty of Fivaviana is signed, solidifying and confirming the Nobility's hold on power.<br>
+**SY 33:** The uninhabited Isle of Dreams off the coast of Western Sapphory is repurposed as a penal colony. It later acquires the name "The Isle of Chains."<br>
 **SY 34:** State wedding of [Isabella I](Isabella-I) and Princess Cecily of Okonrin creates the Schiede-Rinta Royal Family. The Palace passes laws formalising humiliation-based punishment for a range of crimes, including theft, disorder and fraud.<br>
 **SY 35:** The first permanent "corrective measures," a set of stockades, are installed in central [Sapphory City](Sapphory-City). Other cities soon follow suit. [Queen Isabella](Isabella-I) formalises the new Feudal system, appointing a "Governess" for each province to rule under her.<br>
 **SY 38:** A major crash on the [Sapphory City](Sapphory-City) stock market triggers the country's first financial crisis. The [Palace](The-Royal-Palace) enacts reforms, but thousands of [Sapphorian](Homo-sapphorians) women end up in severe financial hardship and require state assistance and tax rises, prompting calls for action against these "feckless burdens on society."<br>
