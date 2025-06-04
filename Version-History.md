@@ -82,3 +82,8 @@ Introduced Characters: [Madeline](Madeline), [Chloe](Chloe), [Miss Kurva](Carina
 Added Quest: _Slave to Love_
 
 Added Locations: [The Great Arena (Exterior)](The-Great-Arena), The Slave Pens, Shadyview Apartments, [Chloe's](Chloe) Apartment.
+
+0.9A - Defeated Heroine Mini Update
+Release Dates: 3rd May 2025 (Supporters) 21st May 2025 (Public)
+
+Added Defeat Mode.
