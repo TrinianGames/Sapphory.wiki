@@ -54,7 +54,7 @@ Release Dates: August 18th 2023 (Supporters) August 30th 2023 (Public)
 ## 0.7 - Chapter Five
 Release Dates: December 23rd 2023 (Supporters) January 10th 2024 (Public)
 
-Introduced Characters: [Scarlett Raine](Scarlett-Raine), [Mirabelle](Mirabelle), [Rose](Rose), [Tina](Tina), [Sara](Sara), [Claree](Claree)
+Introduced Characters: [Scarlett Raine](Scarlett-Raine), [Mirabelle](Mirabelle), [Rose](Rose), [Tina](Tina), [Sara](Sara), [Claree](Claree), [Cordelia](Cordelia-Kisimi), [Captain Makstis](Alyssa-Makstis), 
 
 Added Quest: _Chapter Five: The Reign of Jess (Part 2)_
 
