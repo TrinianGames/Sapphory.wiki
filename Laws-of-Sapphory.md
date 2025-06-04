@@ -2,3 +2,17 @@ The Sapphorian legal system was largely hashed out during the first era and has 
 
 Sapphory's first and highest law is that no male may set foot anywhere on the island or its satellites. The only area of the country which males have ever visited is Sentinel Island off the coast of Fivaviana, which is the gateway to Sapphory through which all incoming ships must pass. The island is a fortress, and every vessel is turned inside out and the crews thoroughly interrogated and examined before being allowed to approach Sapphory. Should any man ever successfully infiltrate Sapphory, the law states that he must be immediately deported without appeal, and any woman found guilty of having helped him, be she Sapphorian or outsider, faces exile.
 
+## Categories of offence
+
+### Capital Crimes
+Murder and treason remain punishable by death. There has not been an execution in Sapphory for centuries, however, as the culture of its women is to humiliate their enemies rather than kill them. Exile is more commonly used, usually after an extended period of public humiliation is completed.
+
+This section is under construction.
+
+### Serious Crimes
+### Moderate Crimes
+### Low-level Crimes
+### Financial Crimes
+### Crimes committed by slaves
+### Aggravating factors
+### Crimes by the Nobility
