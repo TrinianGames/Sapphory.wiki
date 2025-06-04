@@ -1,0 +1,5 @@
+Missy: Victorious Coward was a spoof game mode announced on April 1st 2025. The mode would have seen a new playable mode in which it became impossible for [Missy](Missy-(Character)) to lose or be humiliated, as something would always turn the situation to her advantage. It was announced shortly before the release of the Defeated Heroine Mini-update, which introduced Defeat Mode, and would thus have been a mirror image of the new game mode.
+
+The putative new "Victory Mode" would work exactly the same as the real Defeat Mode in reverse. Whereas Defeat Mode ensures that [Missy](Missy-(Character)) always loses, even when she fights back, in Victory Mode, every situation would end in a questionable deus-ex-machina in which [Missy](Missy-(Character)) emerges triumphant. Examples included being discovered by a famous photographer while at the naughty window, [Poppy](Poppy) becoming terrified by [Missy](Missy-(Character))'s "aggressive submission" and surrendering, and the Sapphorian army gunning down [Jessica](Jessica) in the orchard fight.
+
+For the avoidance of doubt, there are no plans to add Victory Mode to the game.
