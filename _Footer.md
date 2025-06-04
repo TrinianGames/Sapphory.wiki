@@ -193,4 +193,4 @@ Queen Narcissa |
 [The End of Time](The-End-of-Time)
 
 ## April Fools gags
-[2022: Magical Missy](Magical-Missy) | [2023: Missy: World of Men](Missy-World-of-Men) | [2024: Missy: School of Sass](Missy-School-of-Sass)
+[2022: Magical Missy](Magical-Missy) | [2023: Missy: World of Men](Missy-World-of-Men) | [2024: Missy: School of Sass](Missy-School-of-Sass) | [2025: Missy: Victorious Coward](Missy-Victorious-Coward)
