@@ -10,3 +10,8 @@ Meredith Kisimi (26)<br>
 Tabitha Kisimi (23)<br>
 Constance Kisimi (21)<br>
 [Cordelia Kisimi](Cordelia-Kisimi) (19)
+<br><br>
+She also has two grandchildren.
+<br><br>
+Seraphina-Leigh Kisimi (1) Daughter of Mercedes.<br>
+Anneliese Kisimi (0) Daughter of Francesca.
