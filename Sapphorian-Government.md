@@ -13,11 +13,11 @@ Sapphory's line of succession is fairly straightforward, with power passing from
 
 ### The Royal Court
 
-The Monarch's inner circle consists of the highest ranking [Noblewomen](The-Nobility) in [Sapphory](Island-of-Sapphory) - each of the Noble Families Matriarchs is a member as are the Monarch's immediate family, and the purpose of the court is to keep the monarch updated on life in each part of the country. Each Governess is expected to attend court at any time the monarch cares to call it, though in practice, barring emergencies, full court sessions are usually held monthly and are conducted with great pomp and pageantry. Some courtiers also hold the top ministerial positions, which are considered too important for anyone outside the Monarch's inner circle. These include the four great offices of state: Minister for the Interior, Minister of Defence, Foreign Minister and Minister of Justice.
+The Monarch's inner circle consists of the highest ranking [Noblewomen](The-Nobility) in [Sapphory](Island-of-Sapphory) - each of the Noble Families Matriarchs is a member as are the Monarch's immediate family, and the purpose of the court is to keep the monarch updated on life in each part of the country. Each Governess is expected to attend court at any time the monarch cares to call it, though in practice, barring emergencies, full court sessions are usually held every three months and are conducted with great pomp and pageantry. Some courtiers also hold the top ministerial positions, which are considered too important for anyone outside the Monarch's inner circle. These include the four great offices of state: Minister for the Interior, Minister of Defence, Foreign Minister and Minister of Justice.
 
 ### Lesser Nobles
 
-Consisting of high-ranking members of the other [noble families](The-Nobility) and the monarch's extended family, the outer tier of Government is populated by dozens of [Noblewomen](The-Nobility). Many of these hold ministerial positions within the sprawling governing structure, while others represent particular interests to the court. This group could be roughly compared to a legislature, though almost nothing happens without the direct involvement of the monarch or one of her courtiers.
+Consisting of high-ranking members of the other [noble families](The-Nobility) and the monarch's extended family, the outer tier of Government is populated by hundreds of [Noblewomen](The-Nobility). Many of these hold ministerial positions within the sprawling governing structure, while others represent particular interests to the court. This group could be roughly compared to a legislature, though almost nothing happens without the direct involvement of the monarch or one of her courtiers.
 
 ### Overmistresses
 
@@ -25,7 +25,11 @@ The highest ranking position that a commoner can achieve without marrying into t
 
 ### [The Erinyes](Erinyes)
 (Erin-eese) 
-Independent from [Town Guards](Town-Guards) and answerable only to the Monarch herself, the [Erinyes](Erinyes) strike fear into the hearts of most women. Their uniforms are jet black and they are responsible for the personal safety of [Princess Selina](Princess-Selina) and her family. They have even more broad powers than [Town Guards](Town-Guards) and are privy to high-level intelligence. They can detain without any sort of warrant or probable cause and many women who have disappeared into the cells below the [The Royal Palace](The-Royal-Palace) emerge considerably chastened and humbled by the experience. Some have not emerged at all, and have been sighted later working as [palace slaves](Legal-Slavery).
+Independent from [Town Guards](Town-Guards) and answerable only to the Monarch herself, the [Erinyes](Erinyes) strike fear into the hearts of most women. Their uniforms are jet black and they are responsible for the personal safety of [Princess Selina](Princess-Selina) and her family. They have even more broad powers than [Town Guards](Town-Guards) and are privy to high-level intelligence. They can detain without any sort of warrant or probable cause and many women who have disappeared into the cells below the [The Royal Palace](The-Royal-Palace) emerge considerably chastened and humbled by the experience. Some have not emerged at all, and have been sighted later working as [palace slaves](Legal-Slavery). Serving in the Erinyes is the highest honour a guard can achieve in her career.
+
+### The Royal Guards
+
+Hundreds of guards, usually former town guards, are deployed to the security of the palace (or its local equivalent.) It is considered a high honour and is a reward for loyalty and service. It is also far more highly paid. Royal Guards wear a deep purple uniform and are concerned with the general security of the palace and its denizens. They answer to Captain Asuka Ryona, head of the Erinyes, and many of the Erinyes started out as Royal Guards before proving their worth.
 
 ### Judiciary
 
@@ -39,3 +43,10 @@ The position of Guard Captain is partly a political role, and given that it is b
 
 The current Guard Captain of [Sapphory City](Sapphory-City) is [Audrey Elysee](Captain-Elysee) and the current guard captain of [Fivaviana](Fivaviana) is [Alyssa Makstis](Alyssa-Makstis).
 
+### Local Governesses
+
+Each province of [Sapphory](Island-of-Sapphory) is ruled over by a Governess. Usually, this will be the matriarch of the ruling [Noble Family](The-Nobility). They run their fiefdoms with absolute authority, though to prevent them from building private power structures that could threaten the [monarchy](Princess-Selina), they are not permitted to have a standing army and all of their [guards](Town-Guards) must swear the same oath to serve the [Monarch](Princess-Selina) as the [Sapphory City](Sapphory-City) [guards](Town-Guards) do, though they also swear to serve the Governess as the [Monarch's](Princess-Selina) rightful proxy. To display their loyalty, they will usually appoint a member of the [Monarch's](Princess-Selina) family to a sensitive position in their cabinet, and to fail to do so is considered a breach of protocol, which may result in their being censured by the Royal Court.
+
+Each province's capital building (usually the Governess's home, which will be a palatial mansion,) serves as the hub for government in the area. It collects [tribute](Sapphorian-Economy), runs marriage, [reproduction](Female-Asexual-Reproduction) and [sex work](Prostitution) licensing, and operates civil and criminal [courts](Laws-of-Sapphory.
+
+Governesses will generally be protected by a group of personal guards. Unlike the [Royal Guards](Sapphorian-Government), who operate separately from the [Town Guards](Town-Guards) of [Sapphory City](Sapphory-City), the local guard captain will usually be responsible for assigning her best women to protect the Governess.
