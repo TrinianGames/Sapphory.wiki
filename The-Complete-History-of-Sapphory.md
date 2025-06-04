@@ -19,6 +19,7 @@ _This section is under construction_
 **SY 24:** [Isabella I](Isabella-I) becomes the first Queen of Sapphory. The other families in the coalition become the Nobility. The First Era begins.<br>
 **SY 26:** Female Asexual Reproduction enters use.<br>
 **SY 29:** World War Three breaks out and the Outside world is obliterated. Sapphory declares Martial Law and uses this pretext to permanently remove a raft of freedoms from the populace before the declaration is lifted several weeks later.<br>
+**SY 29:** Governess Hiro of Okonrin is removed by Royal Decree and charged with treason for aiding and abetting the Okonrin Separatists. After being tried and convicted in Sapphory City, she is publicly displayed naked in a display post outside the palace every day for two weeks before beginning a life sentence in prison. Her replacement is the ultra-loyal Governess Rinta. There are protests in Okonrin, which escalate to riots several months later.
 **SY 30:** The Okonrin Uprising is crushed. The treatment of its ringleaders is the earliest recorded use of humiliation-based punishment.<br>
 **SY 31:** The Treaty of Fivaviana is signed, solidifying and confirming the Nobility's hold on power.<br>
 **SY 33:** The uninhabited Isle of Dreams off the coast of Western Sapphory is repurposed as a penal colony. It later acquires the name "The Isle of Chains."<br>
