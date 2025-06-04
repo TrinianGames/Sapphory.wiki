@@ -2,7 +2,7 @@ Founders Day is an annual public holiday celebrated across [Sapphory](Island-of-
 
 The day is usually marked by processions through the centres of each of [Sapphory's](Island-of-Sapphory) major cities. The celebrations are highly festive, and the cities are well decorated for several weeks before. On the day itself, it is customary for young [Sapphorian](Homo-sapphorians) girls to march alongside the floats, as the day is considered to be about celebrating [Sapphory's](Island-of-Sapphory) past, present and future.  [Missy](Missy-(Character)) and her friends took part in this every year when they were at [Primary](Mariana-Primary-School) and [Middle School](Sapphory-City-Central-Middle-School). It is not normally the case that [high school](Saint-Alancia's) girls participate, though they are allowed to, and some continue to do so for several years after turning 18.
 
-### Sapphory City
+### Celebrations in [Sapphory City](Sapphory-City)
 
 In [Sapphory City](Sapphory-City), the parade begins at the [Royal Palace](The-Royal-Palace), and makes its way through [Mount Pleasant](Mount-Pleasant), [Lady Gardens](Lady-Gardens), [Fallulah Park](Fallulah-Park), the [town centre](Town-Square-(Sapphory-City)), [Lady Flower](Lady-Flower-Estate) and finishes at [the waterfront](Sapphory-City-Docks), where a large fair, with stalls, rides and sweet treats is set up. In the evening, there is a spectacular fireworks display over the bay area.
 
@@ -12,7 +12,7 @@ Most non-essential businesses close on Founder's Day, excepting those who can be
 
 As an official state holiday, it is customary for the monarch to make an appearance at the Founder's Day celebrations, and [Princess Selina](Princess-Selina) has always got stuck into this role with gusto. As a little girl, she would march with the rest of the Sapphorian youth alongside the floats, (albeit with heavy security nearby,) and continued to be seen for much of the day as a young woman before her ascension to the throne. Now, as ruler, she officially opens the parade at her home at the [Royal Palace](The-Royal-Palace), then gives an address at [the waterfront](Sapphory-City-Docks) in the evening. Rumour has it that she still moves among the common folk in disguise at other times of the day.
 
-### [Fivaviana](Fivaviana)
+### Celebrations in [Fivaviana](Fivaviana)
 
 The celebrations in [Fivaviana](Fivaviana) are quite similar. [Governess Kisimi](Governess-Kisimi) officially opens the parade from her mansion in Old Town North, which then proceeds through Old Town and the town square, concluding at the waterfront. The fireworks display is operated from the port area and lights up the sky over [Sentinel Island](Sentinel-Island), with the [Boudicca](Boudicca) usually taking part as well, as she spends most of her time berthed at [Fivaviana](Fivaviana). In years past, the [Governess](Governess-Kisimi)'s daughters would march beside the floats, but all are now over 18 and this has ceased. The [Governess](Governess-Kisimi)'s two grandchildren, the daughters of Mercedes and Francesca respectively, are currently infants, but will most likely take up this tradition in due course.
 
