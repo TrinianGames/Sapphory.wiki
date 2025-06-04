@@ -11,7 +11,7 @@ Meredith Kisimi (26)<br>
 Tabitha Kisimi (23)<br>
 Constance Kisimi (21)<br>
 [Cordelia Kisimi](Cordelia-Kisimi) (19)
-<br><br>
+
 ### Granddaughters
 She also has two grandchildren:
 
