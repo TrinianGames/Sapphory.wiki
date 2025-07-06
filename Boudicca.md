@@ -20,4 +20,4 @@ In British history, [Queen Boudicca](https://en.wikipedia.org/wiki/Boudica) of t
 
 ### Fleet
 
-The Sapphorian Navy currently has eight Dominatrix-Class battleships, each leading one of the naval fleets that comprise the island's main line of defence. They are the Boudicca, the Cleopatra, the Elizabeth, The Joan d'Arc, the Catherine, the Nefertiti and the Hillary Clinton
+The Sapphorian Navy currently has eight Dominatrix-Class battleships, each leading one of the naval fleets that comprise the island's main line of defence. They are the Boudicca, the Cleopatra, the Elizabeth, The Joan d'Arc, the Catherine, the Nefertiti, the Victoria and the Hillary Clinton
