@@ -41,7 +41,7 @@ Jessica will receive a romance quest in a future update.
 
 ### Trivia
 
-Jessica's act of cruelty, (the prerequisite to joining the [Bad Girls](Bad-Girls),) was to replace [Miss Boceta's](Gladys-Boceta) pills with laxatives, presumably with highly embarrassing and/or amusing consequences. She was never found out and the entire class were stripped naked in retaliation.
+Jessica's act of cruelty, (the prerequisite to joining the [Bad Girls](Bad-Girls),) was to replace [Miss Boceta's](Gladys-Boceta) pills with laxatives, presumably with highly embarrassing and/or amusing consequences. She was never found out and the entire class were made to strip naked in retaliation.
 
 Jessica may have lost her virginity to [Emma](Emma), as the two have previously experimented sexually, including performing cunnilingus on one another.
 
