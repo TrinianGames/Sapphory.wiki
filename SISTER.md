@@ -35,4 +35,4 @@ There are no characters currently known to be operatives of SISTER.
 
 ### Easter Eggs
 
-In the decommissioned SISTER facility, the sign says it was opened by Chief Spymistress Lana Sandiego. This is a reference to the TV series _Archer_ and _Where in the World is Carmen Sandiego?_ which are both spy-related.
+In the decommissioned SISTER facility, the sign says it was opened by Chief Spymistress Lana Sandiego. This is a reference to the TV series _Archer_ and _Where in the World is Carmen Sandiego?_ which are both espionage-related.
