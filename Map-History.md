@@ -46,5 +46,18 @@ Fivaviana Waterfront + Port Authority<br>
 Fivaviana Town Square + Magpie's Nest + Sacapuntas<br>
 Temple of the Mothers<br>
 Fivaviana Old Town<br>
-Fivaviana Slave Market<br>
+Fivaviana Slave Market + Slave Pens<br>
 Mara Park<br>
+
+### 0.8 - The Reign of Jess (Part 3)
+Fivaviana Old Town North + Weathersporks + Flower Shop<br>
+Governess Kisimi's Mansion + Interior<br>
+Elizabeth's House 1F + 2F + Basement + Tunnel<br>
+Scarlett's Base B3 + B2 + B1<br>
+Fivaviana Port<br>
+
+### 0.9 - Slave to Love
+Chloe's Apartment<br>
+Great Arena Exterior<br>
+Sapphory City Slave Pens + Interior<br>
+Shadyview Apartments
