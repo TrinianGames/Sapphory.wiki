@@ -32,3 +32,7 @@ There are no characters currently known to be operatives of SISTER.
 
 [Elizabeth Paris](Elizabeth-Paris) (Dishonourably discharged)<br>
 [Scarlett Raine](Scarlett-Raine) (Honourably discharged and made amnesiac.)
+
+### Easter Eggs
+
+In the decommissioned SISTER facility, the sign says it was opened by Chief Spymistress Lana Sandiego. This is a reference to the TV series _Archer_ and _Where in the World is Carmen Sandiego?_ which are both spy-related.
