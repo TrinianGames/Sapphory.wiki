@@ -1,4 +1,4 @@
-The Sapphorian Naval Ship Boudicca is the flagship of the Sapphorian Navy and the most powerful warship in the world. She is currently berthed at [Fivaviana](Fivaviana).
+The RNS Boudicca is the flagship of the Sapphorian Navy and the most powerful warship in the world. She is currently berthed at [Fivaviana](Fivaviana).
 
 Measuring just under 800ft from prow to stern, the ship is of a comparable size to the warships of the [ancient world](Ancient-World), and although far less advanced, she is still more than a match for anything the [outside world](The-Outside-World) has to offer.  Her guns have an effective range of almost a mile and she is surprisingly fast.  Her battle group maintains a constant vigil around the island.
 
