@@ -32,6 +32,8 @@ _This section contains spoilers for the main storyline._
 
 There are currently 6 chapters in the main story, comprising the first of three planned Acts. They cover the first day at school, a package delivery quest with a twist, a story covering what happened with Missy's mothers and the three part finale _The Reign of Jess_, in which [Jessica](Jessica) makes a stunning power play which [Missy](Missy-(Character)) and[Abbie](Abbie) must work together to counter.
 
+The seventh chapter is working-titled _Women in Prison_ and will feature the return of the slavers. Its opening dialogue is currently playable, but the chapter is currently at the planning stage.
+
 ### Relationship Quests
 
 Missy can currently romance [Abbie](Abbie) and [Lola](Lola).  Other characters who have upcoming confirmed relationship quests are [Jessica](Jessica), [Miss Paris](Eva-Paris) and [Becky](Becky).
