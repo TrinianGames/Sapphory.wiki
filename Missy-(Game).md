@@ -1,6 +1,4 @@
-_This article is a stub.  It will be expanded in the future._
-
-Missy is a 2021 video game created by Trinian Games.  It is in early access.  The game follows the title character [Missy](Missy-(Character)) as she goes about her life in [Sapphory](Island-of-Sapphory).  It is an adult title, with explicit content and themes centered around lesbians, humiliation, domination and submission, public nudity (ENF) and slavery.
+Missy is a 2021 video game created by Trinian Games.  It is in early access.  The game follows the title character [Missy](Missy-(Character)) as she goes about her life in [Sapphory](Island-of-Sapphory).  It is an adult title, with explicit content and themes centred around lesbians, humiliation, domination and submission, public nudity (ENF) and [slavery](Legal-Slavery).
 
 The game has been generally well received, with particular praise given to the writing, character development and world building.
 
@@ -10,27 +8,29 @@ The setting of Missy is [Sapphory](Island-of-Sapphory), an island nation inhabit
 
 ### School Day
 
-The game's primary gameplay loop follows a repeating, procedurally generated school day.  This consists of 4 lesson periods, with morning, lunchtime and afternoon breaks in between, plus an after-school period in which the player may join an after school club or activity unless Missy has been ordered to report for punishment.
+The game's primary gameplay loop follows a repeating, procedurally generated school day.  This consists of 4 lesson periods, with morning, lunchtime and afternoon breaks in between, plus an after-school period in which the player may join an after school club or activity unless [Missy](Missy-(Character)) has been ordered to report for punishment.
 
 ### Free Roaming
 
-The player controls the progression of time and can start a new school day by going to Missy's bed.  After each school day is over, the player may free roam around the game world for as long as they like before initiating the next day.  The main game overworld is [Sapphory City](Sapphory-City) and a number of the game's quests take place entirely outside of school.
+The player controls the progression of time and can start a new school day by going to [Missy's](Missy-(Character)) bed.  After each school day is over, the player may free roam around the game world for as long as they like before initiating the next day.  The main game overworld is [Sapphory City](Sapphory-City) and a number of the game's quests take place entirely outside of school.
 
 ### Characters
 
-The game has a large and growing cast of characters, including Missy's school friends and teachers, family and many other inhabitants of Sapphory.  Each of the 20 other girls in Missy's class at school has her own name, unique personality and character model, as do many of the girls in other year groups at the school.
+The game has a large and growing cast of characters, including [Missy's](Missy-(Character)) school friends and teachers, family and many other inhabitants of [Sapphory](Island-of-Sapphory).  Each of the 20 other girls in [Missy's](Missy-(Character)) class at school has her own name, unique personality and character model, as do many of the girls in other year groups at the school.
 
 Main characters:
 
 [Missy](Missy-(Character)) - The protagonist of the game. She is free-spirited and upbeat, but the rest is up to you.<br>
-[Abbie](Abbie) - Missy's best friend and first love interest. She will also be playable in an upcoming update.<br>
+[Abbie](Abbie) - Missy's best friend and first love interest. She is also playable in some chapters.<br>
+[Lola](Lola) - A shy and quiet shrinking violet with a wild side who can be romanced.<br>
 [Jessica](Jessica) - The school bully, primary antagonist and... love interest.<br>
 [Miss Paris](Eva-Paris) - Missy's teacher, a beautiful but very strict disciplinarian with a penchant for slinky dresses.<br>
 [Karen](Karen) - Missy's psychotic carer, a cruel monster who delights in humiliating her.<br>
 
 ### Main Storyline
+_This section contains spoilers for the main storyline._
 
-There are currently 4 chapters in the main story.  They cover Missy's first day of the new school term, a package delivery quest and a quest in which we learn more about Missy's mothers.  The fourth chapter _The Reign of Jess (Part 1)_ starts a new arc in which Missy will be the target of Jessica's malevolence.
+There are currently 6 chapters in the main story, comprising the first of three planned Acts. They cover the first day at school, a package delivery quest with a twist, a story covering what happened with Missy's mothers and the three part finale _The Reign of Jess_, in which [Jessica](Jessica) makes a stunning power play which [Missy](Missy-(Character)) and[Abbie](Abbie) must work together to counter.
 
 ### Relationship Quests
 
@@ -38,4 +38,8 @@ Missy can currently romance [Abbie](Abbie) and [Lola](Lola).  Other characters w
 
 ### Other Side Quests
 
-The game features several other side quests.  These are: _The Bad Girl's Bitch_ or _Down with the Bad Girls!_ which begins [Poppy's](Poppy) story, and _Queen of the Ring,_ in which Missy must help [Jessica](Jessica) and [Miss Cuchucha](Valerie-Cuchucha) set up a school wrestling club.
+The game features several other side quests.  These are: _The Bad Girl's Bitch_ or _Down with the Bad Girls!_ which begins [Poppy's](Poppy) story, and _Queen of the Ring,_ in which Missy must help [Jessica](Jessica) and [Miss Cuchucha](Valerie-Cuchucha) set up a school wrestling club. Two side quests have so far been made for Act 2, _Avenging Angel_, which continues [Poppy's](Poppy) story and _Slave to Love_, in which the household gets a slave who is more than what she seems.
+
+### Roadmap
+
+The game is in a continuous development cycle for the time being with no firm date for a finished product.
