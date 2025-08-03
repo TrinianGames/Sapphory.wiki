@@ -26,6 +26,8 @@ Main characters:
 [Jessica](Jessica) - The school bully, primary antagonist and... love interest.<br>
 [Miss Paris](Eva-Paris) - Missy's teacher, a beautiful but very strict disciplinarian with a penchant for slinky dresses.<br>
 [Karen](Karen) - Missy's psychotic carer, a cruel monster who delights in humiliating her.<br>
+[Stacey](Stacey) - Missy's adopted sibling. Sullen and aloof, she is extremely contemptuous of everyone around her.<br>
+[Poppy](Poppy) - An extremely ambitious and cruel bad girl who will attempt to make Missy her slave.<br>
 
 ### Main Storyline
 _This section contains spoilers for the main storyline._
