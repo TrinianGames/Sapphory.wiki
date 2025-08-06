@@ -4,7 +4,9 @@ _This article is incomplete.  It will be expanded in the future._
 
 _This section is under construction_
 
-### Timeline of Sapphorian History and other events relevant to the game
+## Timeline of Sapphorian History and other events relevant to the game
+
+### The First Era - Ancient Sapphory
 
 **10 BSE:** _(Before Sapphorian Era)_ Approximate date of [Sapphory's](Island-of-Sapphory) formation by underwater volcanic activity. Disruption of geological monitoring at the time makes knowing the exact timeline impossible.<br>
 **SY 0:** _(Sapphorian Year)_ Discovery of [Sapphory](Island-of-Sapphory) by [The Founding Mothers](The-Founding-Mothers). Foundation of [Sapphory City](Sapphory-City), [Fivaviana](Fivaviana). Formation of the Citizen's Council.<br>
@@ -39,16 +41,25 @@ _This section is under construction_
 **SY 82:** Queen Illiyana is taken ill. The Royal Court passes a resolution suggesting a retirement age for Sapphorian Monarchs due to the stress of the job. Illiyana resists their demands, but agrees that she should abdicate when her health and vitality decline too much, citing her mother's early demise.<br>
 **SY 84:** Queen Illiyana becomes the first monarch to abdicate. Her daughter Eleanor I becomes the third Queen of Sapphory.<br>
 **SY 116:** Queen Eleanor abdicates, succeeded by Selina I.<br>
+
+### The Second Era - Classical Sapphory
+
 **SY 165:** The Second Era begins.<br>
 **SY 194:** The "Two Queens era" begins as the abdication of Crown Princess Anyssa while her mother is still alive poses a problem of protocol for the Royal Court. In the end, it is decided that Anyssa will take the title of Queen, and Queen Marielle will be known as Queen Mother. Crown Princess Scarlett takes the throne.<br>
 **SY 213:** Queen Scarlett dies. Queen Narcissa takes the throne.<br>
 **SY 214:** Queen Narcissa enacts a series of illogical and unworkable laws effectively banning any women from being prettier than her. Hundreds of commoners are rounded up and put in the stocks "for their insolence" over the next two years.<br>
 **SY 216:** Queen Narcissa becomes the first and only Sapphorian Monarch to be assassinated. Though it is an open secret that her fellow Noblewomen had her killed, the death is officially blamed on a small illegal slaver group, who are hunted down and exiled. Fifteen palace slave girls are also implicated, and following suitable punishment, are also exiled. The Schiede-Rinta family quietly breaks several key alliances with what they suspect to be the true perpetrators, though no further violence ensues.<br>
 **SY 282:** [Saint Alancia's School for Girls](Saint-Alancia's) is formally opened by the Minister for Education.<br>
+
+### The Third Era - Sapphorian Reformation
+
 **SY 295:** The Third Era begins.<br>
 **SY 315:** Queen Justine II abdicates, succeeded by [Justine III](Justine-III).<br>
 **SY 323:** Marriage of [Queen Justine III](Justine-III) to an unknown palace slave girl shortly following the death of Princess Persephone. Theories abound of the Queen murdering her sister and then marrying the only witness to cover it up.<br>
 **SY 344:** [Justine III](Justine-III) Abdicates, succeeded by Marianne.<br>
+
+### The Modern Era
+
 **SY 501:** The modern, or Fourth Era begins.<br>
 **SY 563:** [Princess Selina](Princess-Selina) is born. The oldest child of [Queen Maxine](Queen-Maxine), she becomes first in line to the throne.<br>
 **SY 568:** Queen Josephine abdicates. [Crown Princess Maxine](Queen-Maxine) takes the throne, making the 5-year-old [Princess Selina](Princess-Selina) first in line of succession.<br>
