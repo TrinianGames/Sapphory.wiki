@@ -39,11 +39,11 @@ _This section is under construction_
 **SY 82:** Queen Illiyana is taken ill. The Royal Court passes a resolution suggesting a retirement age for Sapphorian Monarchs due to the stress of the job. Illiyana resists their demands, but agrees that she should abdicate when her health and vitality decline too much, citing her mother's early demise.<br>
 **SY 84:** Queen Illiyana becomes the first monarch to abdicate. Her daughter Eleanor I becomes the third Queen of Sapphory.<br>
 **SY 116:** Queen Eleanor abdicates, succeeded by Selina I.<br>
-
 **SY 165:** The Second Era begins.<br>
 **SY 194:** The "Two Queens era" begins as the abdication of Crown Princess Anyssa while her mother is still alive poses a problem of protocol for the Royal Court. In the end, it is decided that Anyssa will take the title of Queen, and Queen Marielle will be known as Queen Mother. Crown Princess Scarlett takes the throne.<br>
 **SY 213:** Queen Scarlett dies. Queen Narcissa takes the throne.<br>
-**SY 216:** Queen Narcissa becomes the first and only Sapphorian Monarch to be assassinated. Though it is an open secret that her fellow Noblewomen had her killed, the death is officially blamed on a small illegal slaver group, who are hunted down and exiled. Fifteen palace slave girls are also implicated, and following suitable punishment, are also exiled. The Schiede-Rinta family quietly breaks several key alliances with what they suspect to be the true perpetrators, though no further violence takes place.<br>
+**SY 214:** Queen Narcissa enacts a series of illogical and unworkable laws effectively banning any women from being prettier than her. Hundreds of commoners are rounded up and put in the stocks "for their insolence" over the next two years.<br>
+**SY 216:** Queen Narcissa becomes the first and only Sapphorian Monarch to be assassinated. Though it is an open secret that her fellow Noblewomen had her killed, the death is officially blamed on a small illegal slaver group, who are hunted down and exiled. Fifteen palace slave girls are also implicated, and following suitable punishment, are also exiled. The Schiede-Rinta family quietly breaks several key alliances with what they suspect to be the true perpetrators, though no further violence ensues.<br>
 **SY 282:** [Saint Alancia's School for Girls](Saint-Alancia's) is formally opened by the Minister for Education.<br>
 **SY 295:** The Third Era begins.<br>
 **SY 315:** Queen Justine II abdicates, succeeded by [Justine III](Justine-III).<br>
