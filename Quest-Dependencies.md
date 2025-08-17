@@ -38,6 +38,7 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 ### Best Frenemies (Jessica) THIS QUEST IS UNDER DEVELOPMENT AND HAS NOT BEEN RELEASED YET.
 - Must be in Act 2
 - Avenging Angel must be complete.
+- Slave to Love must either be complete or have yet to start.
 
 ## Side Quests
 
@@ -63,6 +64,7 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 
 ### Slave to Love
 - Complete Chapter Six and have seen the opening of Act 2.
+- Best Frenemies must be either complete or have yet to start.
 - Go to the [The Pussy Pit](The-Pussy-Pit) and view the scene with [Harmony](Terminator) after being contacted by [Nissa](Nissa).
 
 If you have checked carefully that the dependencies for a quest have all been met but the quest has not started, please submit a bug report.
