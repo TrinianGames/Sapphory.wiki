@@ -6,4 +6,4 @@ Kusankhana Memorial Hospital is a location in [Sapphory City](Sapphory-City).  I
 
 The signboard at the entrance to the hospital reads "Nurses for a Healthy Sapphory (NHS) welcomes you to Kusankhana Memorial Hospital." this is a comedic reference to the acronym of Britain's National Health Service.
 
-Kusankhana is one of the five [Founding Mothers](The-Founding-Mothers), and the creator of [Female Asexual Reprodution](Female-Asexual-Reproduction).
+Kusankhana was one of the five [Founding Mothers](The-Founding-Mothers), and the creator of [Female Asexual Reprodution](Female-Asexual-Reproduction).
