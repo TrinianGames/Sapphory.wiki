@@ -2,6 +2,12 @@ Poppy is a 22-year-old schoolgirl attending [Saint Alancia's](Saint-Alancia's) s
 
 Poppy lives in [Lady Gardens](Lady-Gardens), the well-to-do area of [Sapphory City](Sapphory-City).  She inhabits an external annexe, known as the Summer House, which is located behind her parents home.  [Isabelle](Isabelle) explains to [Missy](Missy-(Character)) that the reason for this is because her mothers found her difficult to live with, though Poppy herself puts it more charitably.
 
+### Relationships
+
+Poppy's relationship with [Missy](Missy-(Character)) is defined by the player. If the player submits, she will be her mistress, whereas if [Missy](Missy-(Character)) resists, their relationship will be more complicated than that. It is not possible for Poppy to become [Missy's](Missy-(Character)) girlfriend.
+
+Poppy states that she has two girlfriends. In Best Frenemies, Chantelle mentions that one of them is [Kaitlyn Mico](Kaitlyn). She is however, as sexually liberated as any unmarried Sapphorian woman and will have casual sex as she sees fit.
+
 ### The Bad Girls Bitch
 
 _From this point on, the article contains gameplay spoilers._
