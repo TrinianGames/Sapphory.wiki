@@ -6,7 +6,7 @@ Poppy lives in [Lady Gardens](Lady-Gardens), the well-to-do area of [Sapphory Ci
 
 Poppy's relationship with [Missy](Missy-(Character)) is defined by the player. If the player submits, she will be her mistress, whereas if [Missy](Missy-(Character)) resists, their relationship will be more complicated than that. It is not possible for Poppy to become [Missy's](Missy-(Character)) girlfriend.
 
-Poppy states that she has two girlfriends. In Best Frenemies, Chantelle mentions that one of them is [Kaitlyn Mico](Kaitlyn). She is however, as sexually liberated as any unmarried Sapphorian woman and will have casual sex as she sees fit.
+Poppy states that she has two girlfriends. In _Best Frenemies_, [Chantelle](Chantelle) mentions that one of them is [Kaitlyn Mico](Kaitlyn). She is however, as sexually liberated as any unmarried Sapphorian woman and will have casual sex as she sees fit.
 
 [Isabelle](Isabelle) is Poppy's ex-girlfriend. The two parted acrimoniously and relations between them still haven't thawed. This is likely due to Poppy's clandestine creation of a sex tape of them together.
 
