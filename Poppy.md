@@ -8,6 +8,8 @@ Poppy's relationship with [Missy](Missy-(Character)) is defined by the player. I
 
 Poppy states that she has two girlfriends. In Best Frenemies, Chantelle mentions that one of them is [Kaitlyn Mico](Kaitlyn). She is however, as sexually liberated as any unmarried Sapphorian woman and will have casual sex as she sees fit.
 
+[Isabelle](Isabelle) is Poppy's ex-girlfriend. The two parted acrimoniously and relations between them still haven't thawed. This is likely due to Poppy's clandestine creation of a sex tape of them together.
+
 ### The Bad Girls Bitch
 
 _From this point on, the article contains gameplay spoilers._
