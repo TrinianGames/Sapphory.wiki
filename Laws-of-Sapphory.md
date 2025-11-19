@@ -5,11 +5,13 @@ Sapphory's first and highest law is that no male may set foot anywhere on the is
 ## Categories of offence
 
 ### Capital Crimes
-Murder and treason remain punishable by death. There has not been an execution in Sapphory for centuries, however, as the culture of its women is to humiliate their enemies rather than kill them. Exile is more commonly used, usually after an extended period of public humiliation is completed.
+Murder and treason remain punishable by death. There has not been an execution in Sapphory for centuries, however, as the culture of its women is to humiliate their enemies rather than kill them. There are few opportunities to commit Treason in the isolationist nation and murder rates in Sapphory are extremely low.
 
-This section is under construction.
+The Nobility long ago came to the conclusion that forcing an enemy to live in perpetual suffering and humiliation is far crueller than simply killing her, which, regardless of ones beliefs regarding the hereafter, ensures she can suffer no more. For this reason, executions are phenomenally rare. Political prisoners and those who have in some way directly angered a Noblewoman are kept around for punishment for some time before eventual exile or enslavement.
 
 ### Serious Crimes
+
+
 ### Moderate Crimes
 ### Low-level Crimes
 ### Financial Crimes
