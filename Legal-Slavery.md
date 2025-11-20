@@ -60,11 +60,17 @@ Criminal acts committed by slaves are considered to be the responsibility of the
 
 Slave owners convicted of crimes committed by their slaves are treated as if they had committed the act themselves.  On the other hand, if a slave owner can demonstrate that she did not instruct the slave to commit the crime, the slave will be very severely punished, and sent on a mandatory course of retraining.
 
+### Slaves in Sapphorian Culture
+
+Sapphorian cultural attitudes towards slavery are very relaxed. After six centuries of the practice being normalised, and in a culture with no concept of human rights or dignity, it seems only natural that those who have found themselves in this position should be required to serve, and to have no will or agency of their own. Legal slaves generally accept their lot quickly, and do not question their owner's right to do with them as she wishes. 
+
+There is no appetite within Sapphorian society for emancipation as this is an alien concept to even free Sapphorians and in any event, such a movement would be swiftly crushed by the Nobility's ruthless servants. Finally, most women are also comfortable with slavery that is not happening to them, as they enjoy seeing debtors put to work, as it is commonly assumed that any woman who ends up in this position is there through her own fecklessness.
+
 ### Slave Training and Retraining
 
 Slaves are expected to obey all orders and instructions from the moment they are enslaved, and most do.  However, a small percentage of women are unable to accept enslavement straight away.  These are usually identified before they are sold, but in either case, they are taken to a purpose-build slave breaking facility (not to be confused with the slave breaking process used by [illegal Slavers](Illegal-Slavery), though there are many similarities,) and subjected to several days of intense "training." Here, they are chained, hobbled and are fitted with a remote vibrator, then forced to repeatedly perform tedious, humiliating tasks, such standing up and kneeling down, doing star jumps, putting their hands on their head, then by their side, bending over in lewd ways, and suchlike for hours at a time, all of course completely naked and usually in front of cameras or even an audience.
 
-They will also be leashed and forced to crawl around on the floor, made to "walk to heel" like a dog, assume and hold humiliating poses, such as face-down-ass-up for long periods of time, they will be made to beg for breaks and food, and denied these things if they refuse.  At night, they will sleep in a cage, often hogtied if they have misbehaved or failed in their training that day.
+They will also be leashed and forced to crawl around on the floor, made to "walk to heel" like a dog, assume and hold humiliating poses, such as face-down-ass-up or laying on their back holding their legs open by the ankles, for long periods of time, they will be made to beg for breaks and food, and denied these things if they refuse.  At night, they will sleep in a cage, often hogtied if they have misbehaved or failed in their training that day.
 
 Each time they refuse an order, they are spanked.  Each time they complete a series of instructions successfully, they are vibed as a reward. (Though obviously, being forced to orgasm nude in front of a group of strangers is its own form of humiliation.)
 
