@@ -82,6 +82,11 @@ Fourth Year<br>
 [Miss Whorle](Gloria-Whorle) | 
 [Miss Fafine](Helena-Fafine)
 
+### Former Pupils
+[Celine](Celine) | 
+[Erin](Erin) | 
+[Kaitlyn](Kaitlyn)
+
 ### Parents
 [Callie](Callie) |
 [Carmella](Carmella) |
@@ -108,7 +113,6 @@ Fourth Year<br>
 [Emily](Emily) | 
 [Gladys Boceta](Gladys-Boceta) |
 [Harmony](Terminator) | 
-[Kaitlyn](Kaitlyn) | 
 [Karen](Karen) |
 [Lara](Lara) |
 [Madeline](Madeline)  | 
