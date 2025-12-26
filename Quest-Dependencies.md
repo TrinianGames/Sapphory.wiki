@@ -35,8 +35,8 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 ### It's always the Quiet ones (Lola)
 - Talk to Lola at school to start this quest.
 
-### Best Frenemies (Jessica) THIS QUEST IS UNDER DEVELOPMENT AND HAS NOT BEEN RELEASED YET.
-- Must be in Act 2
+### Best Frenemies (Jessica)
+- Must be in Act 2 and have seen the full school assembly.
 - Avenging Angel must be complete.
 - Slave to Love must either be complete or have yet to start.
 
