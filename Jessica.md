@@ -37,7 +37,9 @@ Jessica is left with no memories of these events, and the following day at schoo
 
 ### Romanceable
 
-Jessica will receive a romance quest in a future update.
+As of 0.10, Jessica is romanceable. Her relationship quest _Best Frenemies_ can end with her being [Missy's](Missy-(Character)) girlfriend, mistress, domme or sub. She can also be rejected outright, which prematurely ends her relationship arc.
+
+Assuming Jessica becomes the player's girlfriend/mistress, many of her school day interactions and dialogue will change somewhat, but she remains the same person and will continue to bully [Missy](Missy-(Character)) at school.
 
 ### Trivia
 
@@ -45,12 +47,12 @@ Jessica's act of cruelty, (the prerequisite to joining the [Bad Girls](Bad-Girls
 
 Jessica may have lost her virginity to [Emma](Emma), as the two have previously experimented sexually, including performing cunnilingus on one another.
 
-Jessica is a squirter, as revealed in the ending to chapter 4.
+Jessica is a squirter, but not always.
 
-Despite being a bad girl, Jessica always wears regulation white underwear.
+Despite being a [Bad Girl](Bad-Girls), Jessica always wears regulation white underwear.
 
 Jessica is far more confident about her body than most other girls. She enjoys wearing very short skirts, even outside school and seems less bothered than others when she is stripped. She is particularly proud of her legs.
 
 Jessica spends a lot of time on her hair, as mentioned in her Patreon/Subscribestar interview.
 
-Jessica is unquestionably a dominant, and enjoys facesitting and putting her lovers/victims in chains and bondage.
+Jessica is unquestionably a dominant, and enjoys facesitting and putting her lovers/victims in chains and bondage, though her submissive side can be awakened in _Best Frenemies_, depending upon the player's choices.
