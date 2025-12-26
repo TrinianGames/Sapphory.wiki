@@ -13,6 +13,10 @@ Dr Kuntz performs the humiliating medical exam on [Missy](Missy-(Character)) at 
 
 Dr Kuntz is one of [The Ghost of Christmas Present's](Emily) house guests in the 2022 [Christmas special.](A-Christmas-Karen) She is similarly cold and unsympathetic of [Karen's](Karen) humiliation by the ghost, seeming to enjoy taunting and humiliating her. Because it is unclear whether any of the events of the game really happened, none of the scene is considered canon.
 
+### Best Frenemies
+
+Dr Kuntz returns towards the end of _Best Frenemies_, where she treats the girls after they are rescued.
+
 ## Personality
 
 She is cold and clinical in her assessment of [Missy](Missy-(Character)), neither taking pleasure in humiliating her nor expressing much sympathy.  As many women in [Sapphory](Island-of-Sapphory), including [slaves](Legal-Slavery) and others like [Missy](Missy-(Character)) who have been placed in similar court ordered punishment arrangements must report regularly for a check-up of this nature, it is likely that in her years of doing it she has become desensitised to the humiliation of those under her care.
