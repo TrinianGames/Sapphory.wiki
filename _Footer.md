@@ -192,7 +192,7 @@ Queen Narcissa |
 [Young Founders](Young-Founders)
 
 ## Games
-[Missy](Missy-(Game)) | [Christmas Eva](Christmas-Eva) | [A Christmas Karen](A-Christmas-Karen)
+[Missy](Missy-(Game)) | [Christmas Eva](Christmas-Eva) | [A Christmas Karen](A-Christmas-Karen) | [The Rise of Poppy](The-Rise-of-Poppy))
 
 ## Behind-the-scenes
 [The End of Time](The-End-of-Time)
