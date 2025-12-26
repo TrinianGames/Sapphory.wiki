@@ -52,4 +52,4 @@ Missy is in the second term of her first year at [Saint Alancia's School for Gir
 
 Other than her parents, Missy has no other known family. She has many friends and is popular at school. Her best friend is [Abbie Mesami](Abbie) and her school rival is [Jessica Merkin](Jessica).
 
-Missy can currently gain two girlfriends in the game, [Abbie](Abbie) and [Lola](Lola). Relationship arcs are also planned for [Jessica](Jessica), [Becky](Becky), [Miss Paris](Eva-Paris) and [Mary](Mary).
+Missy can currently gain three girlfriends in the game: [Jessica](Jessica), [Abbie](Abbie) and [Lola](Lola). Relationship arcs are also planned for [Becky](Becky), [Miss Paris](Eva-Paris) and [Mary](Mary).
