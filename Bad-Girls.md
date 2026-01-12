@@ -9,25 +9,19 @@ The bad girls do not have formal roles or structure.  [Malia](Malia) describes t
 ### Known bad girls:
 
 _First Year_<br>
-[Jessica](Jessica)<br>
-[Emma](Emma)<br>
-[Vicky](Vicky)<br>
-[Chantelle](Chantelle)<br>
+[Jessica](Jessica) - [Emma](Emma) - [Vicky](Vicky) - [Chantelle](Chantelle)<br>
 
 _Second Year_<br>
-[Britney](Britney)<br>
-[Letitia](Letitia)<br>
-[Shannon](Shannon)<br>
+[Britney](Britney) - [Letitia](Letitia) - [Shannon](Shannon)<br>
 
 _Third Year_<br>
-[Allison](Allison)<br>
-[Elouise](Elouise)<br>
+[Allison](Allison) - [Elouise](Elouise)<br>
 
 _Fourth Year_<br>
 [Poppy](Poppy)<br>
 
 _Former Bad Girls_<br>
-[Kaitlyn](Kaitlyn)<br>
+[Celine](Celine) - [Kaitlyn](Kaitlyn)<br>
 
 
 ### Trivia
