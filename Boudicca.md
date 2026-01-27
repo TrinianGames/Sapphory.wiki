@@ -12,11 +12,11 @@ Her armaments include long-range cannons for ship-to-ship exchanges with minigun
 
 ### History
 
-The Boudicca is actually the twelfth ship to carry the name, though elements of the first ship remain to this day. As each new build nears completion, the previous one is decommissioned and dismantled at the Fivaviana Shipbreaking Yard. Large parts of the hull, fittings and any weapons that have not been superseded by newer versions are then transferred across. During this time, the flag is temporarily transferred to one of the fleet's other Dominatrix-Class ships, then with great pomp and ceremony, the new Boudicca is commissioned, christened and launched. This last happened 17 years ago, with the launch being overseen by Crown Princess Selina, as though her mother was still Monarch at the time, her health was already frail.
+The Boudicca is actually the twelfth ship to carry the name, though elements of the first ship remain to this day. As each new build nears completion, the previous one is decommissioned and dismantled at the [Fivaviana](Fivaviana) Shipbreaking Yard. Large parts of the hull, fittings and any weapons that have not been superseded by newer versions are then transferred across. During this time, the flag is temporarily transferred to one of the fleet's other Dominatrix-Class ships, then with great pomp and ceremony, the new Boudicca is commissioned, christened and launched. This last happened 17 years ago, with the launch being overseen by [Crown Princess Selina](Princess-Selina) , as though [her mother](Queen-Maxine) was still Monarch at the time, her health was already frail.
 
 ### Etymology
 
-In British history, [Queen Boudicca](https://en.wikipedia.org/wiki/Boudica) of the Iceni was a warrior woman who led an uprising against the conquering Roman forces in AD60-61. She is considered a heroine and a symbol of liberty, making her the perfect namesake for the Sapphorian's flagship, as she too is a symbol of their independence and strength.
+In British history, [Queen Boudicca](https://en.wikipedia.org/wiki/Boudica) of the Iceni was a warrior woman who led an uprising against the conquering Roman forces in AD60-61. She is considered a heroine and a symbol of liberty, making her the perfect namesake for the [Sapphorian](Island-of-Sapphory)  flagship, as she too is a symbol of their independence and strength.
 
 ### Fleet
 
