@@ -6,8 +6,8 @@ Isabelle is bubbly and friendly, though four years at [Saint Alancia's](Saint-Al
 
 ### Appearances in game
 
-**Down [The Bad Girls](Bad-Girls)!**<br>
+_Down [The Bad Girls](Bad-Girls)!_<br>
 When [Missy](Missy-(Character)) is trying to get [Poppy](Poppy) off her back, she seeks out the help of Isabelle at the suggestion of [Naomi](Naomi). Isabelle shares with [Missy](Missy-(Character)) that [Poppy](Poppy) made a sex tape of them together - and specifically of [Poppy](Poppy) spanking her - without her permission. She agrees to help [Missy](Missy-(Character)) in return for [Missy](Missy-(Character)) destroying this sex tape. With the help of [Samira](Samira), [Missy](Missy-(Character)) delivers a virus to [Poppy's](Poppy) laptop which grants [Samira](Samira) control over it, allowing her to both delete the sex tape and acquire the evidence that [The Popular Girls](Popular-Girls) need to make [Poppy](Poppy) back off [Missy](Missy-(Character)).
 
-**[The Rise of Poppy](The-Rise-of-Poppy)**<br>
+_[The Rise of Poppy](The-Rise-of-Poppy)_<br>
 In [Poppy's](Poppy) origin story, Isabelle is still her girlfriend and discusses the choice [Poppy](Poppy) faces between the [Bad Girls](Bad-Girls) and [Popular Girls](Popular-Girls) at length. Isabelle does not approve of [Poppy](Poppy) trying to join the [Bad Girls](Bad-Girls) and is especially distrustful of [Kaitlyn](Kaitlyn). Though [Poppy](Poppy) fears that Isabelle may be jealous of her, Isabelle shares that she has been quite promiscuous herself, sleeping with 4 other women while in a relationship with [Poppy](Poppy). When [Poppy](Poppy) becomes the [Bad Girl](Bad-Girls) leader at the end, Isabelle is supportive, in spite of her earlier discomfort.
