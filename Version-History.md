@@ -89,7 +89,7 @@ Release Dates: 3rd May 2025 (Supporters) 21st May 2025 (Public)
 Added Defeat Mode.
 
 ## 0.10 - Jessica's Relationship Arc
-Release Dates: 27th Deember 2025 (Supporters) 17th December 2025 (Public)
+Release Dates: 27th November 2025 (Supporters) 17th December 2025 (Public)
 
 Introduced Characters: Redhead slaver, blue-haired slaver, Slaver Boss.
 
