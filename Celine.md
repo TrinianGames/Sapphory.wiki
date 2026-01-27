@@ -4,4 +4,5 @@ Celine is a 25-year-old [Sapphorian](Homo-sapphorians) woman with blonde hair an
 
 ### The Rise of Poppy
 
-Celine's story will be told in the upcoming game _The Rise of Poppy_.
+Two years ago, Celine was in her final year at Saint Alancias. She was the leader of the Bad Girls, but led them at a time of weakness when both their numbers and their influence were badly diminished. Unusually, she remained active and involved with her clique, where most girls in their final year focus on their studies. This may explain why she is now a stripper.
+
