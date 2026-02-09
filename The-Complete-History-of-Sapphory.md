@@ -61,7 +61,7 @@ _This section is under construction_
 ### The Modern Era
 
 **SY 501:** The modern, or Fourth Era begins.<br>
-**SY 563:** [Princess Selina](Princess-Selina) is born. The oldest child of [Queen Maxine](Queen-Maxine), she becomes first in line to the throne.<br>
+**SY 563:** [Princess Selina](Princess-Selina) is born. The oldest child of [Queen Maxine](Queen-Maxine), she becomes second in line to the throne.<br>
 **SY 568:** Queen Josephine abdicates. [Crown Princess Maxine](Queen-Maxine) takes the throne, making the 5-year-old [Princess Selina](Princess-Selina) first in line of succession.<br>
 **SY 594:** [Missy](Missy-(Character)) is born.<br>
 **SY 598:** [Queen Maxine](Queen-Maxine) abdicates, [Crown Princess Selina](Princess-Selina) takes the throne.<br>
