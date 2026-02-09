@@ -8,7 +8,7 @@ Abbie is very affectionate and caring, and has taken pity on her best friend [Mi
 
 ### Family
 
-Abbie lives in [Honeypot-Fields](Honeypot Fields) with her mothers and sister [Malia](Malia). She feels outshone by her attractive, popular sister and this has made her somewhat doubt her own attractiveness. At several points in the game, she self-deprecatingly plays down her own looks. 
+Abbie lives in [Honeypot Fields](Honeypot-Fields) with her mothers and sister [Malia](Malia). She feels outshone by her attractive, popular sister and this has made her somewhat doubt her own attractiveness. At several points in the game, she self-deprecatingly plays down her own looks. 
 
 ### Relationships with other characters
 
