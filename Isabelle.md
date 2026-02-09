@@ -6,7 +6,7 @@ Isabelle is bubbly and friendly, though four years at [Saint Alancia's](Saint-Al
 
 ### Appearances in game
 
-_Down [The Bad Girls](Bad-Girls)!_<br>
+_Down With [The Bad Girls](Bad-Girls)!_<br>
 When [Missy](Missy-(Character)) is trying to get [Poppy](Poppy) off her back, she seeks out the help of Isabelle at the suggestion of [Naomi](Naomi). Isabelle shares with [Missy](Missy-(Character)) that [Poppy](Poppy) made a sex tape of them together - and specifically of [Poppy](Poppy) spanking her - without her permission. She agrees to help [Missy](Missy-(Character)) in return for [Missy](Missy-(Character)) destroying this sex tape. With the help of [Samira](Samira), [Missy](Missy-(Character)) delivers a virus to [Poppy's](Poppy) laptop which grants [Samira](Samira) control over it, allowing her to both delete the sex tape and acquire the evidence that [The Popular Girls](Popular-Girls) need to make [Poppy](Poppy) back off [Missy](Missy-(Character)).
 
 _[The Rise of Poppy](The-Rise-of-Poppy)_<br>
