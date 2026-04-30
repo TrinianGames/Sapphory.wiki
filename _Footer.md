@@ -175,7 +175,7 @@ Taiwhanga |
 [Mariella Kisimi](Mariella-Kisimi) | 
 [Queen Isabella I](Isabella-I) | 
 [Queen Justine the Mad](Justine-III) | 
-Queen Narcissa | 
+[Queen Narcissa](Queen-Narcissa) | 
 [Seraphina Kisimi](Seraphina-Kisimi) | 
 
 ## Misc. Game Concepts
