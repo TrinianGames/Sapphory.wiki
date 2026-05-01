@@ -95,4 +95,4 @@ Introduced Characters: Redhead slaver, blue-haired slaver, Slaver Boss.
 
 Added Quest: _Best Frenemies_
 
-Added Locations: The Catacombs, Slaver Base II.
+Added Locations: Abandoned Shop, The Catacombs, Slaver Base II, The Great Hall.
