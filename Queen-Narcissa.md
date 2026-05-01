@@ -13,6 +13,11 @@ The unexpected and untimely death of Queen Scarlett in SY 213 put Narcissa on th
 ### Reign of Terror
 
 ### Death
+Queen Narcissa was murdered in her sleep on the 15th March SY 216 after reigning for just short of three years. The assassination plunged Sapphory into crisis, risked the unity of the Nobility and scandalised the Erinyes, with their Captain ultimately being exiled for her failure to protect the monarch. Though Crown Princess Isabella was quickly made the new monarch, it was a fraught time for the Sapphorian Nobility.
+
+In the weeks following the assassination, evidence emerged that a small and obscure illegal slaver group with ties to the Okonrin separatist dissidents had been responsible for the assassination. They were hunted down to a woman and exiled after a series of very public show trials and a long period of humiliation. Fifteen palace slave girls were also convicted of aiding the assassin, and were, following their conviction and public humiliation, also exiled. It is widely agreed by historians that neither they nor the slaver group had anything to do with the assassination and were merely a convenient scapegoat as the true assassins were almost certainly working for the Nobility itself, who were the only ones with the resources and contacts to successfully murder the heavily protected Queen.
+
+In the months following the assassination, the Schiede-Rinta dynasty quietly reassessed several of its alliances with other Noble families. However, this was as far as the recriminations went, and probably offers the best clue as to which families were behind the plot. It is likely that many in Narcissa's family understood the need for her removal from power, even if they may have disagreed with the extreme method chosen.
 
 ### Legacy
 
