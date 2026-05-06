@@ -8,7 +8,7 @@ During her schooling, her teachers (themselves, of course, members of the Nobili
 
 ### Ascension to the Throne
 
-The unexpected and untimely death of Queen Scarlett in SY 213 put Narcissa on the Throne far sooner than anyone expected. Her coronation was unorthodox, with a number of elements of the event removed and others, such as a parade of nude, chained slaves with the population invited to "punish" them added instead. Instead of prayers being offered to Mara as is traditional, Narcissa insisted that they be offered to her instead. An official protest was lodged by the Cult of Mara, though it goes ignored by the palace.
+The unexpected and untimely death of Queen Scarlett in SY 213 put Narcissa on the Throne far sooner than anyone expected. Her coronation was unorthodox, with a number of elements of the event removed and others, such as a parade of nude, chained slaves with the population invited to "punish" them. Instead of prayers being offered to Mara as is traditional, Narcissa insisted that they be offered to her instead. An official protest was lodged by the Cult of Mara, though it was ignored by the palace.
 
 ### Reign of Terror
 
