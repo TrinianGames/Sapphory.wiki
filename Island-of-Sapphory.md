@@ -1,5 +1,5 @@
 Location: Central Pacific Ocean<br>
-Discovered: SY 0<br>
+Discovered: SY 0 (Approximately 2081)<br>
 Discoverers: [The Founding Mothers](The-Founding-Mothers).<br>
 Surface area: 97,000 sqm (approx)<br>
 Territories: The mainland, The [Isle of Chains](Isle-of-Chains), various smaller islands within 10 miles of the coastline.<br>
