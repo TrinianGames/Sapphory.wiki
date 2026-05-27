@@ -18,3 +18,7 @@ In _Avenging Angel_ [Missy](Missy-(Character)) is introduced to Angel by [Melani
 Angel directs [Missy](Missy-(Character)) to complete a series of tasks intended to undermine [Poppy's](Poppy) control over the [Bad Girls](Bad-Girls). The player can choose to follow her instructions, to help [Poppy](Poppy) instead, or to play both sides.  Eventually, however, [Poppy](Poppy) realises that she is losing and needs a big move in order to turn things around after her planned attack against [Hayley](Hayley) is thwarted. [Poppy](Poppy) enlists [Missy](Missy-(Character))'s help in stealing files from [Miss Fafine's](Helena-Fafine) computer. The player can decide to send the files to either Angel or [Poppy](Poppy), deciding the outcome of the battle.
 
 If the player betrayed [Poppy](Poppy), the victorious [Popular Girls](Popular-Girls) have her put in [isolation](Isolation) while if [Poppy](Poppy) wins, she blackmails Angel and makes her into her sex slave.
+
+### [The Rise of Poppy](The-Rise-of-Poppy)
+
+Angel features in the prequel game [The Rise of Poppy](The-Rise-of-Poppy). She is in her fifth year but is already a highly respected/feared popular girl. She is happy to follow [Erin's](Erin) lead and also teases [Poppy](Poppy), calling her "Poppetha" when she refuses to shorten Angel's name. Their interactions foreshadow their later rivalry.
