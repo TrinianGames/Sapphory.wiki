@@ -5,3 +5,6 @@ Kaitlyn Mico is a 24-year-old [Sapphorian](Homo-sapphorians) Woman.  She has red
 ### Relationships
 
 Kaitlyn is one of [Poppy's](Poppy) two girlfriends.
+
+### [The Rise of Poppy](The-Rise-of-Poppy)
+In the prequel game [The Rise of Poppy](The-Rise-of-Poppy), Kaitlyn is a fourth year [Bad Girl](Bad-Girls) at [Saint Alancia's School for Girls](Saint-Alancia's). She seems to be [Celine's](Celine) right hand, though this is never clarified. She is the only [Bad Girl](Bad-Girls) to be supportive and encouraging towards [Poppy](Poppy) because of their past (and future) relationship and is the first to turn against [Celine's](Celine) after [Poppy](Poppy) defeats her.
