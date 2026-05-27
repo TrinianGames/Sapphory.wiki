@@ -33,3 +33,7 @@ The breadbasket of Sapphory City, to the far south, the buildings become much mo
 ### Lady Gardens
 
 The upper-middle class area of Lady Gardens occupies a large area of the city's East. The homes here are large and spacious and the residents reasonably well-to-do. It borders both the Financial district the Noble enclave of Mount Pleasant, and as such, properties command extreme prices.
+
+### Mount Pleasant
+
+The upper east side of the city is the home of the landed aristocracy and lesser [Nobility](The-Nobility). With its panoramic views of both Widow Bay and the rolling fields of Matriarch Province, the area commands the highest prices in all of Sapphory, and the women here are the richest in the country. Each owns swathes of [slaves](Legal-Slavery), who can be seen going about their mistress's business at all times of the day.
