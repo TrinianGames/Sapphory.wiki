@@ -1,7 +1,7 @@
 ## Technical Information
 [Quest Dependencies](Quest-Dependencies) | 
-[Version History](Version-History)
-
+[Version History](Version-History) | 
+[Map History](Map-History)
 ## World information
 [Missy Cinematic Universe](Missy-Cinematic-Universe) | 
 [The island of Sapphory](Island-of-Sapphory) | 
