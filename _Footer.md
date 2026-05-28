@@ -140,7 +140,6 @@ Sheryl
 [Lady Flower Estate](Lady-Flower-Estate) | 
 [Honeypot Fields](Honeypot-Fields) - [The Furry Beaver](Furry-Beaver) | 
 [Lady Gardens](Lady-Gardens) | 
-[Mount Puki](Mount-Puki) | 
 [The Red Light District](The-Red-Light-District) - [Cervexa](Cervexa) - [The Pussy Pit](The-Pussy-Pit) | 
 [The Great Arena](The-Great-Arena) | 
 [The Royal Palace](The-Royal-Palace) | 
@@ -151,6 +150,10 @@ Sheryl
 [Sapphory City Docks](Sapphory-City-Docks)
 
 ### [Fivaviana](Fivaviana)
+
+### Other Locations
+
+[Mount Puki](Mount-Puki)
 
 ## Non-game locations 
 _Some non-game locations will become in-game locations later in development_<br>
