@@ -53,3 +53,5 @@ Missy is in the second term of her first year at [Saint Alancia's School for Gir
 Other than her parents, Missy has no other known family. She has many friends and is popular at school. Her best friend is [Abbie Mesami](Abbie) and her school rival is [Jessica Merkin](Jessica).
 
 Missy can currently gain three girlfriends in the game: [Jessica](Jessica), [Abbie](Abbie) and [Lola](Lola). Relationship arcs are also planned for [Becky](Becky), [Miss Paris](Eva-Paris) and [Mary](Mary).
+
+Missy is approached early in the game by [Poppy](Poppy), a fourth year and the leader of [The Bad Girls](Bad-Girls). [Poppy](Poppy) will initially attempt to dominate Missy, unleashing a campaign of terror on her if she refuses (and extreme humiliation if she agrees.) Later in Avenging Angel, their relationship can be taken in several new directions, including Missy impressing her enough to join [The Bad Girls](Bad-Girls).
