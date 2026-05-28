@@ -61,3 +61,7 @@ Chloe's Apartment<br>
 Great Arena Exterior<br>
 Sapphory City Slave Pens + Interior<br>
 Shadyview Apartments
+
+### 0.10 - Best Frenemies
+Slaver Base II + The Catacombs + Abandoned shop<br>
+The Great Hall (Party version)
