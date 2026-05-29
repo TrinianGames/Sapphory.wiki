@@ -41,14 +41,18 @@ _This section is under construction_
 **SY 82:** Queen Illiyana is taken ill. The Royal Court passes a resolution suggesting a retirement age for Sapphorian Monarchs due to the stress of the job. Illiyana resists their demands, but agrees that she should abdicate when her health and vitality decline too much, citing her mother's early demise.<br>
 **SY 84:** Queen Illiyana becomes the first monarch to abdicate. Her daughter Eleanor I becomes the third Queen of Sapphory.<br>
 **SY 116:** Queen Eleanor abdicates, succeeded by Selina I.<br>
+**SY 149:** Selina abdicates, Crown Princess Marielle takes the throne.
+**SY 165:** Princess Contessa of Kadin causes a stir at the Royal Debutantes' winter ball by wearing last season's colours. The social and diplomatic fallout becomes misleadingly known as the "trial of Contessa," referring to her judgement by popular opinion. In the wake of these events, the Nobility is restructured, with more power concentrated among the Matriarchs and other high-ranking courtiers. The new two-tier system of Nobility's emergence is agreed by historians to mark the end of early Sapphory's more primitive model and the beginning of what comes to be known as the second era. Queen Marielle abdicates shortly after seeing this project to completion.
 
 ### The Second Era - Classical Sapphory
 
-**SY 165:** The Second Era begins.<br>
+**SY 165:** The Second Era begins. Crown Princess Anyssa takes the throne.<br>
 **SY 194:** The "Two Queens era" begins as the abdication of Crown Princess Anyssa while her mother is still alive poses a problem of protocol for the Royal Court. In the end, it is decided that Anyssa will take the title of Queen, and Queen Marielle will be known as Queen Mother. Crown Princess Scarlett takes the throne.<br>
 **SY 213:** Queen Scarlett dies. Queen Narcissa takes the throne.<br>
 **SY 214:** Queen Narcissa enacts a series of illogical and unworkable laws effectively banning any women from being prettier than her. Hundreds of commoners are rounded up and put in the stocks "for their insolence" over the next two years.<br>
 **SY 216:** Queen Narcissa becomes the first and only Sapphorian Monarch to be assassinated. Though it is an open secret that her fellow Noblewomen had her killed, the death is officially blamed on a small illegal slaver group, who are hunted down and exiled. Fifteen palace slave girls are also implicated, and following suitable punishment, are also exiled. The Schiede-Rinta family quietly breaks several key alliances with what they suspect to be the true perpetrators, though no further violence ensues. Her younger sister Isabella II takes the throne.<br>
+**SY 244:** Isabella abdicates, and Crown Princess Justine takes the throne.
+**SY 280:** Queen Justine abdicates, and her daughter Justine II takes the throne.
 **SY 282:** [Saint Alancia's School for Girls](Saint-Alancia's) is formally opened by the Minister for Education.<br>
 
 ### The Third Era - Sapphorian Reformation
