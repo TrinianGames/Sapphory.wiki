@@ -58,6 +58,6 @@ By the end of this second act, Poppy's fate is largely in the hands of the playe
 
 The Third and concluding part of Poppy's story is being planned for a future update. It is working-titled "Popularpocalypse," but no other details have been revealed.
 
-### The Rise of Poppy ([Main Article](Rise-of-Poppy))
+### The Rise of Poppy ([Main Article](The-Rise-of-Poppy))
 
 The 2025 short game Missy: The Rise of Poppy tells her origin story. Poppy is a second-year girl held in contempt by the [Bad Girls](Bad-Girls) and ignored by the [Popular Girls](Popular-Girls). With the help of her ally/fuckbuddy [Kaitlyn](Kaitlyn)and girlfriend [Isabelle](Isabelle), she sets about changing this.
