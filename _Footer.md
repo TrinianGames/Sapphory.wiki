@@ -193,7 +193,7 @@ Taiwhanga |
 [Okonrin Separatist Movement, The](Okonrin-Separatists) | 
 [Prostitution](Prostitution) |
 [SISTER](SISTER) | 
-[SNS Boudicca](Boudicca) | 
+[RNS Boudicca](Boudicca) | 
 [Tinkleflower](Tinkleflower) | 
 [Town Guards](Town-Guards) | 
 [Treaty of Fivaviana, The](Treaty-of-Fivaviana) | 
