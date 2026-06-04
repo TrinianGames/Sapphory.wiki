@@ -192,8 +192,8 @@ Taiwhanga |
 [Obedience Schools](Obedience-Schools) | 
 [Okonrin Separatist Movement, The](Okonrin-Separatists) | 
 [Prostitution](Prostitution) |
-[SISTER](SISTER) | 
 [RNS Boudicca](Boudicca) | 
+[SISTER](SISTER) | 
 [Tinkleflower](Tinkleflower) | 
 [Town Guards](Town-Guards) | 
 [Treaty of Fivaviana, The](Treaty-of-Fivaviana) | 
