@@ -21,4 +21,4 @@ If the player betrayed [Poppy](Poppy), the victorious [Popular Girls](Popular-Gi
 
 ### [The Rise of Poppy](The-Rise-of-Poppy)
 
-Angel features in the prequel game [The Rise of Poppy](The-Rise-of-Poppy). She is in her fifth year but is already a highly respected/feared popular girl. She is happy to follow [Erin's](Erin) lead and also teases [Poppy](Poppy), calling her "Poppetha" when she refuses to shorten Angel's name. Their interactions foreshadow their later rivalry.
+Angel features in the prequel game [The Rise of Poppy](The-Rise-of-Poppy). She is in her third year but is already a highly respected/feared popular girl. She is happy to follow [Erin's](Erin) lead and also teases [Poppy](Poppy), calling her "Poppetha" when she refuses to shorten Angel's name. Their interactions foreshadow their later rivalry.
