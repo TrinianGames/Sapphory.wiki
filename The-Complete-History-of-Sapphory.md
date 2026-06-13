@@ -6,7 +6,8 @@ _This section is under construction_
 
 ## Timeline of Sapphorian History and other events relevant to the game
 
-### The First Era - Ancient Sapphory
+### The First Era - Ancient Sapphory<br>
+_The First Era began with Sapphory's discovery and birth and was characterised by large-scale changes. As the initial soft and feminised way of life gave way to the harsh and punishing land that it became, the Nobility rose to and consolidated its power._
 
 **10 BSE:** _(Before Sapphorian Era)_ Approximate date of [Sapphory's](Island-of-Sapphory) formation by underwater volcanic activity. Disruption of geological monitoring at the time makes knowing the exact timeline impossible.<br>
 **SY 0:** _(Sapphorian Year)_ Discovery of [Sapphory](Island-of-Sapphory) by [The Founding Mothers](The-Founding-Mothers). Foundation of [Sapphory City](Sapphory-City), [Fivaviana](Fivaviana). Formation of the Citizen's Council.<br>
