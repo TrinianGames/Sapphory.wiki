@@ -55,6 +55,7 @@ _The First Era began with Sapphory's discovery and birth and was characterised b
 **SY 244:** Isabella abdicates, and Crown Princess Justine takes the throne.<br>
 **SY 280:** Queen Justine abdicates, and her daughter Justine II takes the throne.<br>
 **SY 282:** [Saint Alancia's School for Girls](Saint-Alancia's) is formally opened by the Minister for Education.<br>
+**SY 294:** Myra West, a serial killer, becomes the last woman in Sapphory to be executed. Her crimes - outstandingly rare in an all-female society - attract public outrage and lead to sweeping changes in the way the [guards](Town-Guards) | operate. Opinion polls also show a significant public appetite for such criminals to suffer rather than die, and the effective abandonment of execution at this point - even though it was never actually abolished - is considered by historians to be the end of the Second Era.<br>
 
 ### The Third Era - Sapphorian Reformation
 
