@@ -64,12 +64,13 @@ _The First Era began with Sapphory's discovery and birth and was characterised b
 **SY 323:** Marriage of [Queen Justine III](Justine-III) to an unknown palace slave girl shortly following the death of Princess Persephone. Theories abound of the Queen murdering her sister and then marrying the only witness to cover it up.<br>
 **SY 344:** [Justine III](Justine-III) Abdicates, succeeded by Marianne.<br>
 **SY 415:** A documentary detailing the life of [Queen Justine III](Justine-III) raises the uncomfortable prospect that the events of her sister's murder could have had the potential to plunge Sapphory into a constitutional crisis. Though the film makers are punished and the film heavily edited, the Nobility nonetheless embarks on a series of fraught negotiations to limit the power of a monarch accused of a capital crime.<br>
-**SY 418:** After three years of negotiations, the result is that the Disabling Act is passed, allowing the court to temporarily remove a monarch accused of a capital crime. The subsequent restructuring of the Monarch's inner circle and upper echelons of Government is agreed by historians to be the moment that the Sapphorian Government entered its modern stage.
+**SY 418:** After three years of negotiations, the result is that the Disabling Act is passed, allowing the court to temporarily remove a monarch accused of a capital crime. The subsequent restructuring of the Monarch's inner circle and upper echelons of Government is agreed by historians to be the moment that the Sapphorian Government entered its modern stage.<br>
 
 ### The Modern Era
 
 **SY 419:** The modern, or Fourth Era begins.<br>
-**SY 563:** [Princess Selina](Princess-Selina) is born. The oldest child of [Queen Maxine](Queen-Maxine), she becomes second in line to the throne.<br>
+**SY 419:** Queen Eleanor abdicates, making way for Crown Princess Josephine to take the throne.
+**SY 563:** [Princess Selina](Princess-Selina) is born. The oldest child of [Crown Princess Maxine](Queen-Maxine), she becomes second in line to the throne.<br>
 **SY 568:** Queen Josephine abdicates. [Crown Princess Maxine](Queen-Maxine) takes the throne, making the 5-year-old [Princess Selina](Princess-Selina) first in line of succession.<br>
 **SY 594:** [Missy](Missy-(Character)) is born.<br>
 **SY 598:** [Queen Maxine](Queen-Maxine) abdicates, [Crown Princess Selina](Princess-Selina) takes the throne.<br>
