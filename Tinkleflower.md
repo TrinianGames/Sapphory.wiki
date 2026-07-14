@@ -6,3 +6,5 @@ Tinkleflower is an illegal narcotic made from a plant that grows naturally in pa
 _This section contains spoilers._
 
 [Poppy](Poppy) hatches a plan to humiliate [Malia](Malia) and the other fourth year [Popular Girls](Popular-Girls) by planting tinkleflower in their lockers, then having her slave [Missy](Missy-(Character)) rat them out to [Miss Cuchucha](Valerie-Cuchucha).  The player will have the opportunity to decide whether to obey her and do this, or help the popular girls turn the tables on Poppy.
+
+Tinkleflower is a component of the slave breaking drugs used on [Missy](Missy-(Character)) and [Jessica](Jessica) in _Best Frenemies_.
