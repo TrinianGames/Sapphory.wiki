@@ -7,3 +7,16 @@ _This article is a stub.  It will be expanded in the future._
 As there are few functioning nation-states in the outside world, there is little with which the [Sapphorian state](Sapphorian-Government) can attempt to have diplomatic relations. Over the centuries, a few of the fragile nations that have risen (and in most cases subsequently fallen,) have established embassies and consulates in [Sapphory City](Sapphory-City). The [Sapphorians](Homo-sapphorians) allow this, but do not encourage it, and of course all ambassadors and other diplomatic staff must be female. The [Sapphorians](Homo-sapphorians) do not extend diplomatic immunity to them and rarely establish reciprocal facilities abroad.
 
 Many of the pacific trade ports operate routes to [Fivaviana](Fivaviana), and outsider women can often be spotted in the town.
+
+### Characters from the outside world
+
+Sarina, the love interest of the planned future quest __It's Just a Phase__ is French.
+
+A nameless sailor at Fivaviana docks hails from Australia.
+
+Liberty, a woman who can be met in Fivaviana Old Town is from the continental United States.
+
+### Locations mentioned in game
+
+New Paris in the former French territories was the home of Sarina and her family before she moved to Sapphory.
+
