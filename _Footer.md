@@ -203,7 +203,7 @@ Taiwhanga |
 [Missy](Missy-(Game)) | [Christmas Eva](Christmas-Eva) | [A Christmas Karen](A-Christmas-Karen) | [The Rise of Poppy](The-Rise-of-Poppy)
 
 ## Behind-the-scenes
-[The End of Time](The-End-of-Time)
+[The End of Time](The-End-of-Time) | [Easter Eggs](Easter-Eggs)
 
 ## April Fools gags
 [2022: Magical Missy](Magical-Missy) | [2023: Missy: World of Men](Missy-World-of-Men) | [2024: Missy: School of Sass](Missy-School-of-Sass) | [2025: Missy: Victorious Coward](Missy-Victorious-Coward) | [2026: Rise of Poppy: Viva La Resistance!](viva-la-resistance)
