@@ -18,6 +18,10 @@ Examining the well will cause Missy to make a lame dad joke then ask what a dad 
 
 Examining the pillory behind Jessica's house before Chapter 5 will cause Missy to foreshadow later events by saying she's sure this isn't foreshadowing later events.
 
+**Town Square**
+
+Jan Winters, the lingerie chain, is a reference to British sex shop chain Ann Summers.
+
 **Renée's Slaver Base**
 
 Sitting on Renée's throne during the slaver party will cause Missy to proclaim herself "the sexy slaver queen."
