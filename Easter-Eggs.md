@@ -59,3 +59,7 @@ For posterity, the messages you could get were:
 "Gross, I'm not switching panties with Jess." (When you attempt to equip Jessica's underwear to Missy.)
 "I can't ask her to do that, don't be ridiculous." (When you attempt to equip the punishment outfit to Abbie in Chapter 4.)
 "Gross, these tiny panties have been up my bum, I'm not asking her to put them on." (When you attempt to equip the tiny panties to Abbie in Chapter 4.)
+
+* A Christmas Karen *
+
+During the scene in Emily's house, Doctor Kuntz and Lara recite several lines from the _Archer_ episode _Lo Scandalo_, culminating in Lara calling her a "Sullen Wench."
