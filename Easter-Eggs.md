@@ -63,3 +63,5 @@ For posterity, the messages you could get were:
 # A Christmas Karen
 
 During the scene in Emily's house, Doctor Kuntz and Lara recite several lines from the _Archer_ episode _Lo Scandalo_, culminating in Lara calling her a "Sullen Wench."
+
+The entire game is, of course, a bastardisation of Charles Dickens' _A Christmas Carol_.
