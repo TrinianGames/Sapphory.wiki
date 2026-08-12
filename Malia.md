@@ -28,6 +28,10 @@ If Missy betrayed [The Popular Girls](Popular-Girls) in _The Bad Girl's Bitch!_,
 
 If [Poppy](Poppy) wins _Avenging Angel_ Malia and her friends find that their power is fading and their options diminishing. If [Angel](Angel) wins, then the victorious [Popular Girls](Popular-Girls) cement their position and solidify their grip on the school and its cohort. Either way, it is revealed that [Jessica](Jessica) is a double-agent, and has been working with [Angel](Angel) the whole time.
 
+### [The Rise of Poppy](The-Rise-of-Poppy)
+
+In the prequel game, Malia is not yet a [Popular Girl](Popular-Girls). However, on the second day, she is invited to join with great pomp and ceremony. The event enrages [Poppy](Poppy), who believed that she should have been chosen instead, and precipitates her battle with [Celine](Celine), which starts her off on her fateful path to become leader of [The Bad Girls](Bad-Girls).
+
 ### Family
 [Abbie](Abbie) (Sister)<br>
 [Carmella](Carmella) (Natal Mother)<br>
