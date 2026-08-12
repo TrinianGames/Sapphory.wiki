@@ -25,7 +25,7 @@ Added Quest: _Chapter Three: In Loco Parentis_
 
 Added Locations, The Pussy Pit, The Slaver Base, [Kusankhana Hospital](Kusankhana-Hospital), The Financial District, The Guard Barracks
 
-## 0.4 - Queen on the Ring
+## 0.4 - Queen of the Ring
 Release Dates: January 28th 2022 (Supporters) February 9th 2022 (Public)
 
 Introduced Characters: [Sophia](Sophia-Cuchucha), [Jane](Jane)
