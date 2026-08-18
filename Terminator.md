@@ -1,2 +1,1 @@
-#REDIRECT [[Harmony]]
-
+This page has move to [Here](Harmony)
