@@ -1,4 +1,4 @@
-The following Easter Eggs and reference jokes can be found in the game.
+The following Easter Eggs, fourth wall breaks and reference jokes can be found in the game.
 
 **Girls' Restroom, Saint Alancia's**
 
@@ -26,6 +26,10 @@ Jan Winters, the lingerie chain, is a reference to British sex shop chain Ann Su
 
 Sitting on Renée's throne during the slaver party will cause Missy to proclaim herself "the sexy slaver queen."
 
+**Slaver Base II**
+
+Jessica twice breaks the fourth wall, firstly when she questions why the chest holds nothing but the key needed to access the next area, then later when the slavers intercept the girls, she says "Oh look, a fucking dragon" in reference to her earlier musings on the likelihood of a boss fight.
+
 **Narnia**
 
 The gallery, accessed by entering the wardrobe in the spare room, and leading to a snowy clearing is a direct reference to The Lion, The Witch and The Wardrobe.
@@ -34,15 +38,15 @@ The gallery, accessed by entering the wardrobe in the spare room, and leading to
 
 "Baelynn's" line "Mornin, nice day for fishing" is a reference to the character Baelin on Viva La Dirt League.
 
-The "Flower Girl" and her associates "Lockheart" and "Barette" are all references to Final Fantasy VII.
+The "Flower Girl" and her associates "Lockheart" and "Barrette" are all references to Final Fantasy VII.
 
 In Fivaviana Precinct, the player can listen in on officers Riggs and Murtaugh (Lethal Weapon reference) and McLane, who will shout "Yippee Kiyay, motherfucker!" (Die Hard reference.)
+
+The Sacapuntas janitor Scruffy, who is permanently on break, is a reference to Futurama.
 
 [The End of Time](The-End-of-Time)
 
 The debug area is one big reference to Chrono Trigger, though it is not possible to go there without being in developer mode.
-
-The Sacapuntas janitor Scruffy, who is permanently on break, is a reference to Futurama.
 
 [**The Rise of Poppy**](The-Rise-of-Poppy)
 
@@ -53,8 +57,8 @@ The Sacapuntas janitor Scruffy, who is permanently on break, is a reference to F
 It used to be possible to attempt to switch clothes with Abbie, Lola or Jessica when they were in the party. Doing so would cause Missy to comment on this before the clothes were returned to their respective owners. Due to this causing bugs, this functionality was eventually simply disabled.
 
 For posterity, the messages you could get were:
-"Abbie and I are not switching clothes!  We're not even the same size!" (When you attempt to equip Abbie's dress to Missy.)
-"Abbie and I are not switching panties!  And her bra won't fit me." (When you attempt to equip Abbie's underwear to Missy.)
+"Abbie and I are not switching clothes! We're not even the same size!" (When you attempt to equip Abbie's dress to Missy.)
+"Abbie and I are not switching panties! And her bra won't fit me." (When you attempt to equip Abbie's underwear to Missy.)
 "I can't make her take her clothes off, remember?" (When you attempt to unequip Jessica's uniform.)
 "Gross, I'm not switching panties with Jess." (When you attempt to equip Jessica's underwear to Missy.)
 "I can't ask her to do that, don't be ridiculous." (When you attempt to equip the punishment outfit to Abbie in Chapter 4.)
