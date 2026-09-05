@@ -4,4 +4,4 @@ Natasha is a 21-year-old schoolgirl in her fourth year at [Saint Alancia's](Sain
 
 ### Trivia
 
-She never wears underwear to school.
+She never wears underwear to school. This can cost her dearly during the _Jealous Girlfriend_ lunchtime event.
