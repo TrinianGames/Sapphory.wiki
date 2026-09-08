@@ -1,5 +1,3 @@
-_This article is a stub.  It will be expanded in the future._
-
 Nissa is a 19-year-old schoolgirl in her second year at [Saint Alancia's](Saint-Alancia's) in [Miss Musumi](Francesca-Musumi)'s class.  She is tall and slender with brown eyes and light blue hair, highlighted purple which is clearly dyed.  Her natural colour is not obvious, however, as she has shaved her pubic hair.  Nissa moved to Saint Alancia's from [Ubufazi College](Ubufazi-College) and was horrified by how much more strict the school is.  She is very passionate about wrestling, and is a switch in bed, enjoying being both dominant and submissive to her sexual partners.
 
 ### [The Pussy Pit](The-Pussy-Pit)
