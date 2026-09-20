@@ -1,6 +1,6 @@
 _This article is a stub.  It will be expanded in the future._
 
-Her Royal Highness Crown Princess Selina Gloriana Schiede-Rinta - AKA Selina III is the Monarch of [Sapphory](Island-of-Sapphory), making her the most powerful woman in the world.  She is 50 years old, and has been monarch since the age of 35 when her mother Queen Maxine I abdicated due to ill-health.  Selina is the twentieth Monarch of [Sapphory](Island-of-Sapphory). She is directly descended from [Queen Isabella I](Isabella-I), the first ruler of [Sapphory](Island-of-Sapphory), and the eldest of Maxine's seven offspring. She cannot yet be met in the game.
+Her Royal Highness Crown Princess Selina Gloriana Schiede-Rinta - AKA Selina III is the Monarch of [Sapphory](Island-of-Sapphory), making her the most powerful woman in the world.  She is 50 years old, and has been monarch since the age of 35 when her mother [Queen Maxine](Queen-Maxine) abdicated due to ill-health.  Selina is the twentieth Monarch of [Sapphory](Island-of-Sapphory). She is directly descended from [Queen Isabella I](Isabella-I), the first ruler of [Sapphory](Island-of-Sapphory), and the eldest of Maxine's seven offspring. She cannot yet be met in the game.
 
 ## Character
 
