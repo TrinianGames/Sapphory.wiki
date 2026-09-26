@@ -30,6 +30,8 @@ Sitting on Renée's throne during the slaver party will cause Missy to proclaim 
 
 Jessica twice breaks the fourth wall, firstly when she questions why the chest holds nothing but the key needed to access the next area, then later when the slavers intercept the girls, she says "Oh look, a fucking dragon" in reference to her earlier musings on the likelihood of a boss fight.
 
+[Captain Elysee](Captain-Elysee) and the slaver boss misquote Pirates of the Caribbean with their exchange of "You are the worst slaver I've ever heard of." "But you have heard of me!"
+
 **Narnia**
 
 The gallery, accessed by entering the wardrobe in the spare room, and leading to a snowy clearing is a direct reference to The Lion, The Witch and The Wardrobe.
