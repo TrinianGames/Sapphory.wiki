@@ -1,5 +1,7 @@
 _This article is incomplete.  It will be expanded in the future._
 
+The [Sapphorian](Homo-sapphorians) calendar is based on the Gregorian calendar used in most of the [Ancient World](Ancient-World). It runs from January 1st to December 31st, with a leap year every fourth year. The main difference is that it was reset to year zero with the discovery of [the island](Island-of-Sapphory). The current year is given in the game by [Dr Kuntz](Wheta-Kuntz) as SY613, equivalent to 2694 in Gregorian years, though between the ruin of the [The Outside World](The-Outside-World) and the severing of the [Sapphorians](Homo-sapphorians) from it, no one is aware of this connection.
+
 # Overview
 
 _This section is under construction_
@@ -61,7 +63,7 @@ _The First Era began with Sapphory's discovery and birth and was characterised b
 
 **SY 295:** The Third Era begins.<br>
 **SY 315:** Queen Justine II abdicates, succeeded by [Justine III](Justine-III).<br>
-**SY 323:** Marriage of [Queen Justine III](Justine-III) to an unknown palace slave girl shortly following the death of Princess Persephone. Theories abound of the Queen murdering her sister and then marrying the only witness to cover it up.<br>
+**SY 323:** Marriage of [Queen Justine III](Justine-III) to an unknown palace slave girl shortly following the disappearance of Princess Persephone. Theories abound of the Queen murdering her sister and then marrying the only witness to cover it up.<br>
 **SY 344:** [Justine III](Justine-III) Abdicates, succeeded by Marianne.<br>
 **SY 344:** Queen Marianne dies, Queen Selina II takes the throne.<br>
 **SY 403:** Queen Selina abdicates, Crown Princess Fiona takes the throne.<br>
