@@ -20,3 +20,7 @@ The majority of Sapphory's land is within a few hundred feet of sea level and is
 The land of Sapphory is fertile and the island is located in warm seas.  But the real treasure is to be found under it, where vast deposits of gold, diamonds, uranium and other precious metals and materials were pushed near the surface by underground volcanic activity.  Exploiting these resources early in its history catapulted Sapphory to prosperity, and later to being the only global superpower following the third world war.
 
 Sapphory's biome is a mixture of cultivated farmlands and lush jungle dotted with settlements of all sizes.  The jungle covers approximately 67% of the island's surface and is home to many species, including some previously thought extinct.
+
+### Trivia
+
+Sapphory was discovered on what will (or would) be Trinian's 100th birthday.
