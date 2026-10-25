@@ -65,3 +65,6 @@ Shadyview Apartments
 ### 0.10 - Best Frenemies
 Slaver Base II + The Catacombs + Abandoned shop<br>
 The Great Hall (Party version)
+
+### 0.11 - Charity Begins at School
+The Great Hall (Coffee Morning version)
