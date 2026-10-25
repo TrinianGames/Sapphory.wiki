@@ -10,4 +10,10 @@ Selina is viewed as slightly more authoritarian than average among [Sapphorian](
 
 ## Title
 
-Despite being the sovereign, Selina retains the title of Crown Princess, and not Queen. By tradition, this will remain the case as long as her mother Queen Maxine lives, and only after her death will Selina take her title. Though she has abdicated, Maxine can never relinquish the title of Queen, even though the actual power has now passed to her daughter.
+Despite being the sovereign, Selina retains the title of Crown Princess, and not Queen. By tradition, this will remain the case as long as her mother [Queen Maxine](Queen-Maxine) lives, and only after her death will Selina take her title. Though she has abdicated, Maxine can never relinquish the title of Queen, even though the actual power has now passed to her daughter.
+
+## Family and Heirs
+
+Selina's natal mother is [Queen Maxine](Queen-Maxine) and her progenitor mother was the late Lady Margaret, first consort of the Queen. She has six sisters, all younger.
+
+Selina has three daughters: Heidi (22), Ayiana, (20) and Felicia (15). Princess Heidi is first in line to the throne should her mother die or abdicate. All are currently away at boarding school. 
