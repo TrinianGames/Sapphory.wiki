@@ -24,7 +24,9 @@ _This section contains spoilers for the main storyline.
 
 <details>
 <summary>Reveal spoiler</summary>
+
 During Chapter five, the player can assume control of Abbie, and accompany her on her journey to [Fivaviana](Fivaviana). During this time, we learn more about her and see just how far she is willing to go to protect [Missy](Missy-(Character)) from [Jessica](Jessica).
 
 Abbie continues her quest in Chapter Six, working with the mysterious [Scarlett Raine](Scarlett-Raine) to uncover the mysteries of [Fivaviana](Fivaviana) and find [Elizabeth Paris](Elizabeth-Paris)
+
 </details>
