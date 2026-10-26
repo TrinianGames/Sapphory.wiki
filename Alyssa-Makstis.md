@@ -7,5 +7,7 @@ _This section contains spoilers for the main storyline._
 
 <details>
 <summary>Reveal spoiler</summary>
+
 Captain Makstis can be met in the [Fivaviana](Fivaviana) Guard Precinct when [Abbie](Abbie) is trying to convince [Claree](Claree) to have [Mirabelle's](Mirabelle) underwear removed from her mouth so that [Abbie](Abbie) can speak to her. She deputises [Abbie](Abbie), allowing her to assist with civilian support duties.
+
 </details>
