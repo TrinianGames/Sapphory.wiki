@@ -13,11 +13,17 @@ Angel was previously in a relationship with [Hayley](Hayley) but now they are si
 ### Avenging Angel
 _This section contains spoilers for Poppy's Story._
 
+<details>
+<summary>Reveal spoiler</summary>
+
 In _Avenging Angel_ [Missy](Missy-(Character)) is introduced to Angel by [Melanie](Melanie) after the popular girls enlist her help. Angel will inform [Missy](Missy-(Character)) that she intends to use her as a tool to defeat [Poppy](Poppy). Depending on whether [Missy](Missy-(Character)) is coming to her as a slave or an ally, she may be nice or not about how she does so.
 
 Angel directs [Missy](Missy-(Character)) to complete a series of tasks intended to undermine [Poppy's](Poppy) control over the [Bad Girls](Bad-Girls). The player can choose to follow her instructions, to help [Poppy](Poppy) instead, or to play both sides.  Eventually, however, [Poppy](Poppy) realises that she is losing and needs a big move in order to turn things around after her planned attack against [Hayley](Hayley) is thwarted. [Poppy](Poppy) enlists [Missy](Missy-(Character))'s help in stealing files from [Miss Fafine's](Helena-Fafine) computer. The player can decide to send the files to either Angel or [Poppy](Poppy), deciding the outcome of the battle.
 
 If the player betrayed [Poppy](Poppy), the victorious [Popular Girls](Popular-Girls) have her put in [isolation](Isolation) while if [Poppy](Poppy) wins, she blackmails Angel and makes her into her sex slave.
+
+</details>
+
 
 ### [The Rise of Poppy](The-Rise-of-Poppy)
 
