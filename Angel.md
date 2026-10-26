@@ -1,5 +1,3 @@
-_This article is a stub. It will be expanded in the future._
-
 Angelica "Angel" Bron is a schoolgirl in her fifth year at [Saint Alancia's](Saint-Alancia's). She is a member of the [Popular Girls](Popular-Girls).
 
 Angel is 23 years old and has brown hair and blue eyes.  She is strikingly beautiful, a trait she frequently leverages to her advantage.  She is in [Miss Argolla's](Beth-Argolla) class at [Saint Alancia's](Saint-Alancia's), and is largely outside the struggle between the [Popular Girls](Popular-Girls) and the [Bad Girls](Bad-Girls). She lives in [Lady Gardens](Lady-Gardens) with her mothers Aurelia and Rosaline.
