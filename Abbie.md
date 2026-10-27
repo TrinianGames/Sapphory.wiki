@@ -27,6 +27,6 @@ _This section contains spoilers for the main storyline._
 
 During Chapter five, the player can assume control of Abbie, and accompany her on her journey to [Fivaviana](Fivaviana). During this time, we learn more about her and see just how far she is willing to go to protect [Missy](Missy-(Character)) from [Jessica](Jessica).
 
-Abbie continues her quest in Chapter Six, working with the mysterious [Scarlett Raine](Scarlett-Raine) to uncover the mysteries of [Fivaviana](Fivaviana) and find [Elizabeth Paris](Elizabeth-Paris)
+Abbie continues her quest in Chapter Six, working with the mysterious [Scarlett Raine](Scarlett-Raine) to uncover the mysteries of [Fivaviana](Fivaviana) and find [Elizabeth Paris](Elizabeth-Paris). Eventually, she discovers Elizabeth's safe house under her home and finds out the truth. However, at that moment, she is captured by Scarlett, who reveals herself to be a member of [SISTER](SISTER), a clandestine branch of the security services. Scarlett takes Abbie deep underground and prepares to interrogate her. Abbie is able to escape first, discovering along the way the truth - that Scarlett was discharged from [SISTER](SISTER) and is now an [Illegal Slaver](Illegal-Slavery). Abbie barely escapes Scarlett's clutches and returns to [Sapphory City](Sapphory-City) with the oblidar drug, which she successfully uses to wipe Jessica's memories and reset things to how they were before.
 
 </details>
