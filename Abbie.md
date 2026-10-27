@@ -20,7 +20,7 @@ Abbie's circle of close friends other than Missy includes [Annie](Annie), [Lisa]
 
 ### Appearances in-game
 
-_This section contains spoilers for the main storyline.
+_This section contains spoilers for the main storyline._
 
 <details>
 <summary>Reveal spoiler</summary>
