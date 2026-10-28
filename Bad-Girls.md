@@ -19,16 +19,37 @@ The calling card of the Bad Girls is the red ribbons they wear in their hair. It
 ### Known bad girls:
 
 _First Year_<br>
-[Jessica](Jessica) - [Emma](Emma) - [Vicky](Vicky) - [Chantelle](Chantelle)<br>
+[Jessica](Jessica)
+_Cruel Act: Replaced [Miss Boceta's](Gladys-Boceta) medication with laxatives_
+
+[Emma](Emma)
+_Cruel Act: Theft_
+
+[Vicky](Vicky)
+_Cruel Act: unknown_
+
+[Chantelle](Chantelle)
+_Cruel Act: unknown_
 
 _Second Year_<br>
-[Britney](Britney) - [Letitia](Letitia) - [Shannon](Shannon)<br>
+[Britney](Britney)
+ _Cruel Act: Defeated a rival in a fight then forced her face into her panties._
+
+[Letitia](Letitia)
+_Cruel Act: Stole panties from a classmate before [Uniform Inspection](Uniform-Inspection)_
+
+[Shannon](Shannon)
+_Cruel Act: Forcibly removed a girl's skirt_
 
 _Third Year_<br>
-[Allison](Allison) - [Elouise](Elouise)<br>
+[Allison](Allison)
+
+[Elouise](Elouise)
+_Cruel Act: unknown (Previously failed when attempting to pants [Poppy](Poppy)_
 
 _Fourth Year_<br>
-[Poppy](Poppy)<br>
+[Poppy](Poppy)
+_Cruel Act: Stripped, humiliated and enslaved [Celine](Celine) in front of all of the other Bad Girls._
 
 _Former Bad Girls_<br>
 [Celine](Celine) - [Kaitlyn](Kaitlyn)<br>
