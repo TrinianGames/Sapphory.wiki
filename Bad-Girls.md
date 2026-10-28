@@ -43,6 +43,7 @@ _Cruel Act: Forcibly removed a girl's skirt_
 
 _Third Year_<br>
 [Allison](Allison)
+_Cruel Act: unknown_
 
 [Elouise](Elouise)
 _Cruel Act: unknown (Previously failed when attempting to pants [Poppy](Poppy)_
