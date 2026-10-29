@@ -46,6 +46,6 @@ The game features several other side quests.  These are: _The Bad Girl's Bitch_ 
 
 ### Roadmap
 
-The game is in a continuous development cycle for the time being with no firm date for a finished product.
+The game is in a continuous development cycle for the time being with no firm date for a finished product. The main storyline is envisaged to comprise approximately 15 chapters over three acts, 6-8 relationship quests and an undecided number of side stories.
 
 The game was originally created in the RPG Maker VX Ace engine, then in 2022, migrated to RPG Maker MZ.
