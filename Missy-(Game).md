@@ -38,7 +38,7 @@ The seventh chapter is working-titled _Women in Prison_ and will feature the ret
 
 ### Relationship Quests
 
-Missy can currently romance [Abbie](Abbie) and [Lola](Lola).  Other characters who have upcoming confirmed relationship quests are [Jessica](Jessica), [Miss Paris](Eva-Paris) and [Becky](Becky).
+Missy can currently romance [Jessica](Jessica), [Abbie](Abbie) and [Lola](Lola). Other characters who have upcoming confirmed relationship quests are [Miss Paris](Eva-Paris), [Becky](Becky) and [Mary](Mary).
 
 ### Other Side Quests
 
