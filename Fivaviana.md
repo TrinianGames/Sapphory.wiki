@@ -41,3 +41,14 @@ The beating heart of Fivaviana's economy is the massive shipping and freight ter
 ### Kisimi Mansion
 
 The centre of Fivaviana's government and the home of the Kisimi Noble family.
+
+### In the game
+
+_This section contains major plot spoilers for the main storyline_
+
+<details>
+<summary>Reveal spoiler</summary>
+
+Fivaviana is the setting of most of chapters five and six. [Abbie](Abbie) must find the truth about [Elizabeth Paris](Elizabeth-Paris), sister of [Miss Paris](Eva-Paris) in order to free [Missy](Missy-(Character)) from [Jessica's](Jessica) control. She enlists the help of [Rose](Rose), [Tina](Tina) and [Mirabelle](Mirabelle), almost falling into the clutches of the [Illegal Slaver](Illegal-Slavery) [Scarlett Raine](Scarlett-Raine).
+
+</details>
