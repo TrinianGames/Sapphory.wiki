@@ -6,7 +6,7 @@ Between them, the noble families own the vast majority of [Sapphory](Island-of-S
 
 ### Encountering a Noble
 
-Unless they work directly for them, commoners can expect to encounter Nobles only in the most upmarket areas. There is a high chance of this around the Royal Palace (or it's local equivalent,) and in [Mount Pleasant](Mount-Pleasant). It is required that appropriate respect be shown to a Noble, and free women are expected to avert their eyes and curtsy, while slaves must immediately kneel. Either may face punishment for failing.
+Unless they work directly for them, commoners can expect to encounter Nobles only in the most upmarket areas. There is a high chance of this around [The Royal Palace](The-Royal-Palace) (or it's local equivalent,) and in [Mount Pleasant](Mount-Pleasant). It is required that appropriate respect be shown to a Noble, and free women are expected to avert their eyes and curtsy, while slaves must immediately kneel. Either may face punishment for failing.
 
 Lesser Nobles are to be addressed as "My Lady" while Royalty or immediate members of a Matriarch's family should be addressed as "Your Excellency." [The Sovereign](Princess-Selina) should be addressed as "Your Majesty" if she is Queen or or "My Princess" if she is Crown Princess.
 
