@@ -116,7 +116,7 @@ Sheryl
 [Dayna](Dayna)  | 
 [Emily](Emily) | 
 [Gladys Boceta](Gladys-Boceta) |
-[Harmony](Terminator) | 
+[Harmony](Harmony) | 
 [Karen](Karen) |
 [Lara](Lara) |
 [Madeline](Madeline)  | 
