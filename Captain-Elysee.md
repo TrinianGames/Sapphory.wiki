@@ -11,6 +11,10 @@ Elysee was recruited straight out of high school. She served as a guardswoman fo
 
 Elysee's time as Captain has seen the Guard professionalise and reform in an attempt to rebuild their reputation in the eyes of the [Nobility](The-Nobility). She has focused on zero-tolerance policing and formed links with captains in several other cities to share information on active [slaver](Illegal-Slavery) rings. It is rumoured that in the next honours list, the [Princess](Princess-Selina) will award her the Order of the Mothers for her service.
 
+## Family
+
+Captain Elysee is married and has one daughter, who is currently in [Mariana Primary School](Mariana-Primary-School).
+
 ## In-game appearances
 
 _This section contains spoilers of the main storyline_
