@@ -177,7 +177,7 @@ Taiwhanga |
 
 ### First Era Monarchs
 
-[Queen Isabella I](Isabella-I) | 
+[Queen Isabella I](Isabella-I)
 Queen Illiyana | 
 Queen Eleanor I | 
 Queen Selina I | 
@@ -189,7 +189,7 @@ Queen Anyssa |
 Queen Scarlett | 
 [Queen Narcissa](Queen-Narcissa) | 
 Queen Isabella II | 
-Queen Justine I | 
+Queen Justine I
 
 ### Third Era Monarchs
 
@@ -197,7 +197,7 @@ Queen Justine II |
 [Queen Justine the Mad](Justine-III) | 
 Queen Marianne SY | 
 Queen Selina II | 
-Queen Fiona | 
+Queen Fiona
 
 ### Modern Era Monarchs
 Queen Ophelia | 
