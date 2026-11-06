@@ -173,12 +173,38 @@ Taiwhanga |
 [Superior Court of Sapphory](Superior-Court-of-Sapphory) |
 [Ubufazi College](Ubufazi-College)
 
-## Historical Figures
+## First Era Monarchs
+
+[Queen Isabella I](Isabella-I) | 
+Queen Illiyana | 
+Queen Eleanor I | 
+Queen Selina I | 
+Queen Marielle | 
+
+## Second Era Monarchs
+
+Queen Anyssa | 
+Queen Scarlett | 
+[Queen Narcissa](Queen-Narcissa) | 
+Queen Isabella II | 
+Queen Justine I | 
+
+## Third Era Monarchs
+
+Queen Justine II | 
+[Queen Justine the Mad](Justine-III) | 
+Queen Marianne SY | 
+Queen Selina II | 
+Queen Fiona | 
+
+## Modern Era Monarchs
+Queen Ophelia | 
+Queen Eleanor II | 
+Queen Josephine
+
+## Other Historical Figures
 [The Founding Mothers](The-Founding-Mothers) | 
 [Mariella Kisimi](Mariella-Kisimi) | 
-[Queen Isabella I](Isabella-I) | 
-[Queen Justine the Mad](Justine-III) | 
-[Queen Narcissa](Queen-Narcissa) | 
 [Seraphina Kisimi](Seraphina-Kisimi) | 
 
 ## Misc. Game Concepts
