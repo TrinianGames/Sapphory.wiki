@@ -181,7 +181,7 @@ Taiwhanga |
 Queen Illiyana | 
 Queen Eleanor I | 
 Queen Selina I | 
-Queen Marielle | 
+Queen Marielle
 
 ### Second Era Monarchs
 
