@@ -173,7 +173,9 @@ Taiwhanga |
 [Superior Court of Sapphory](Superior-Court-of-Sapphory) |
 [Ubufazi College](Ubufazi-College)
 
-## First Era Monarchs
+## Historical Figures
+
+### First Era Monarchs
 
 [Queen Isabella I](Isabella-I) | 
 Queen Illiyana | 
@@ -181,7 +183,7 @@ Queen Eleanor I |
 Queen Selina I | 
 Queen Marielle | 
 
-## Second Era Monarchs
+### Second Era Monarchs
 
 Queen Anyssa | 
 Queen Scarlett | 
@@ -189,7 +191,7 @@ Queen Scarlett |
 Queen Isabella II | 
 Queen Justine I | 
 
-## Third Era Monarchs
+### Third Era Monarchs
 
 Queen Justine II | 
 [Queen Justine the Mad](Justine-III) | 
@@ -197,12 +199,12 @@ Queen Marianne SY |
 Queen Selina II | 
 Queen Fiona | 
 
-## Modern Era Monarchs
+### Modern Era Monarchs
 Queen Ophelia | 
 Queen Eleanor II | 
 Queen Josephine
 
-## Other Historical Figures
+### Other Historical Figures
 [The Founding Mothers](The-Founding-Mothers) | 
 [Mariella Kisimi](Mariella-Kisimi) | 
 [Seraphina Kisimi](Seraphina-Kisimi) | 
