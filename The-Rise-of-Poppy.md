@@ -4,7 +4,7 @@ Missy: The Rise of Poppy is a 2025 short game and the fourth in the [Missy Cinem
 
 The player pilots [Poppy](Poppy), who is the game's protagonist. The game serves as significant character development for her. The other main characters in the piece are [Celine](Celine), the current [Bad Girl](Bad-Girls) leader, [Isabelle](Isabelle), Poppy's girlfriend and [Kaitlyn](Kaitlyn), Poppy's friend and on-off lover. Supporting characters include [Malia](Malia), [Angel](Angel) and [Erin](Erin).
 
-Several new character models were created for the game: [Isabelle](Isabelle), who had thus far only had placeholder assets in the main game, as well as new Bad Girls Charlotte and Sheryl, who are introduced in this game, but are still in fifth year in the main game and will appear there later.
+Several new character models were created for the game: [Celine](Celine), who is a completely new character, [Isabelle](Isabelle), who had thus far only had placeholder assets in the main game, as well as new Bad Girls [Charlotte](Charlotte) and [Sheryl](Sheryl), who are introduced in this game, but are still in fifth year in the main game and will appear there later.
 
 ## Story
 
