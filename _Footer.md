@@ -47,8 +47,8 @@ Fourth Year<br>
 [Samira](Samira) 
 
 Fifth Year<br>
-Charlotte | 
-Sheryl
+[Charlotte](Charlotte) | 
+[Sheryl](Sheryl)
 
 ### [The Bad Girls](Bad-Girls)
 [Jessica](Jessica) | 
