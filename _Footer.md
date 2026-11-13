@@ -195,7 +195,7 @@ Queen Justine I
 
 Queen Justine II | 
 [Queen Justine the Mad](Justine-III) | 
-Queen Marianne SY | 
+Queen Marianne | 
 Queen Selina II | 
 Queen Fiona
 
