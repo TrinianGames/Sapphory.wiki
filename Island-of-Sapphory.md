@@ -1,5 +1,5 @@
 Location: Central Pacific Ocean<br>
-Discovered: SY 0 (May 11th 2081)<br>
+Discovered: SY 0<br>
 Discoverers: [The Founding Mothers](The-Founding-Mothers).<br>
 Surface area: 97,000 sqm (approx)<br>
 Territories: The mainland, The [Isle of Chains](Isle-of-Chains), various smaller islands within 10 miles of the coastline.<br>
@@ -21,6 +21,22 @@ The land of Sapphory is fertile and the island is located in warm seas.  But the
 
 Sapphory's biome is a mixture of cultivated farmlands and lush jungle dotted with settlements of all sizes.  The jungle covers approximately 67% of the island's surface and is home to many species, including some previously thought extinct.
 
-### Trivia
+### Notable Provinces
 
-Sapphory was discovered on what will (or would) be Trinian's 100th birthday.
+Matriarch<br>
+Capital: [Sapphory City](Sapphory-City)<br>
+Location: Western Sapphory
+
+Located on Sapphory's western coast, Matriarch Province is the most populous and heavily developed area of the country owing to the presence of the Capital City. The presence of the seat of power, the centre of finance and the cultural nexus that is Sapphory City has a massively distorting effect on both property prices and choice of location for Sapphory's main corporations. While the entire island is massively unequal in terms of wealth, in Matriarch, where the majority of the [Nobility](The-Nobility) live, it is more extreme still.
+
+Fivaviana<br>
+Capital: [Fivaviana](Fivaviana)<br>
+Location: Western Sapphory
+
+Kadin<br>
+Capital: Kadin<br>
+Location: South-western Sapphory
+
+Rinta<br>
+Capital: Okonrin<br>
+Location: Eastern Sapphory
