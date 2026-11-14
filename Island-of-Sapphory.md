@@ -23,20 +23,20 @@ Sapphory's biome is a mixture of cultivated farmlands and lush jungle dotted wit
 
 ### Notable Provinces
 
-Matriarch<br>
+**Matriarch**<br>
 Capital: [Sapphory City](Sapphory-City)<br>
 Location: Western Sapphory
 
 Located on Sapphory's western coast, Matriarch Province is the most populous and heavily developed area of the country owing to the presence of the Capital City. The presence of the seat of power, the centre of finance and the cultural nexus that is Sapphory City has a massively distorting effect on both property prices and choice of location for Sapphory's main corporations. While the entire island is massively unequal in terms of wealth, in Matriarch, where the majority of the [Nobility](The-Nobility) live, it is more extreme still.
 
-Fivaviana<br>
+**Fivaviana**<br>
 Capital: [Fivaviana](Fivaviana)<br>
 Location: Western Sapphory
 
-Kadin<br>
+**Kadin**<br>
 Capital: Kadin<br>
 Location: South-western Sapphory
 
-Rinta<br>
+**Rinta**<br>
 Capital: Okonrin<br>
 Location: Eastern Sapphory
