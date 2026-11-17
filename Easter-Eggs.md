@@ -70,6 +70,6 @@ The entire game is, of course, a bastardisation of Charles Dickens' _A Christmas
 
 # The Rise of Poppy
 
-16-year-old Missy can be seen in Fallulah Park when you leave school for the day.
+16-year-old Missy can be seen in Fallulah Park when you leave school for the day. Though it's hard to make out, the sprite was even edited to be wearing the red skirt of [Sapphory City Central Middle School](Sapphory-City-Central-Middle-School).
 
 Kaitlyn's entreaty to "let the cruelty flow through you" after Poppy's cruel act is a reference to Emperor Palpatine from Star Wars and works in the context that Poppy is turning to the "dark side" by joining the bad girls.
