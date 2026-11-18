@@ -1,5 +1,5 @@
 <div style="float: right; width: 250px; margin: 0 0 10px 15px; text-align: center;">
-  <img src="[IMAGE_URL](https://github.com/TrinianGames/Sapphory/blob/main/SapphCityMap010.png)" width="500" alt="Image description">
+  <img src="https://github.com/TrinianGames/Sapphory/blob/main/SapphCityMap010.png" width="500" alt="Image description">
   <p><small>Your permanent descriptive caption goes here.</small></p>
 </div>
 
