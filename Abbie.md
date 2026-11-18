@@ -1,4 +1,4 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/Abbie_Portrait.png" width="250" align="right" alt="Abbie">
+<img src="https://github.com/TrinianGames/Sapphory/blob/main/Abbie_Portrait2.png" width="250" align="right" alt="Abbie">
 
 Abigail Mesami (she prefers Abbie) is [Missy](Missy-(Character))'s best friend.  She is a red-haired, green-eyed 18-year-old schoolgirl, attending Saint Alancia's in first year.  She is slightly built and highly intelligent.  She is sensible and grounded, complementing Missy's ditziness. She lives in [Honeypot Fields](Honeypot-Fields) with her parents [Carmella](Carmella) and [Janette](Janette) and sister [Malia](Malia).
 
