@@ -1,5 +1,8 @@
 This page is a record of which parts of the game world were added in which expansion.
 
+<img src="https://github.com/TrinianGames/Sapphory/blob/main/SapphCityMap010.png" width="500" align="right" alt="Sapphory City Map">
+<img src="https://github.com/TrinianGames/Sapphory/blob/main/FivavianaMap010.png" width="500" align="right" alt="Fivaviana Map">
+
 ### 0.1 - Initial Release
 Missy's House<br>
 Lady Flower Estate + Emily's House<br>
