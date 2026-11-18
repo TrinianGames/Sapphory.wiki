@@ -1,4 +1,4 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/SapphCityMap010.png" width="250" align="right" alt="Sapphory City Map"  title="Sapphory City Map">
+<img src="https://github.com/TrinianGames/Sapphory/blob/main/SapphCityMap010.png" width="500" align="right" alt="Sapphory City Map"  title="Sapphory City Map">
 
 This page is a record of which parts of the game world were added in which expansion.
 
