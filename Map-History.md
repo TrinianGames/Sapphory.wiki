@@ -1,12 +1,13 @@
-This page is a record of which parts of the game world were added in which expansion.
-
-
 <p align="right">
-  <img src="https://github.com/TrinianGames/Sapphory/blob/main/SapphCityMap010.png" width="500" alt="Image description"><br>
+  <img src="https://github.com/TrinianGames/Sapphory/blob/main/SapphCityMap010.png" width="500" alt="Sapphory City Map"><br>
   <em>Sapphory City Map.</em>
 </p>
+<p align="right">
+  <img src="https://github.com/TrinianGames/Sapphory/blob/main/FivavianaMap010.png" width="500" alt="Fivaviana Map"><br>
+  <em>Fivaviana  Map.</em>
+</p>
 
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/FivavianaMap010.png" width="500" align="right" alt="Fivaviana Map">
+This page is a record of which parts of the game world were added in which expansion.
 
 ### 0.1 - Initial Release
 Missy's House<br>
