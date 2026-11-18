@@ -59,4 +59,4 @@ Jessica is unquestionably a dominant, and enjoys facesitting and putting her lov
 
 An early design of Jessica would have seen her cast as a [Popular Girl](Popular-Girls). In this version, the Popular Girls would have been more overtly malevolent, as opposed to the moral grey area they came to occupy in the final design.
 
-![Jessica's Faceset]https://github.com/TrinianGames/Sapphory/blob/main/Jess_Faceset.png(url)
+![Jessica's Faceset](https://github.com/TrinianGames/Sapphory/blob/main/Jess_Faceset.png)
