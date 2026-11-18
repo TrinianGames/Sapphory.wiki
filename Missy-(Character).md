@@ -1,4 +1,4 @@
-<img src="[IMAGE_URL](https://github.com/TrinianGames/Sapphory/blob/main/Missy_Portrait.png?)" width="250" align="right" alt="Missy">
+<img src="https://github.com/TrinianGames/Sapphory/blob/main/Missy_Portrait.png" width="250" align="right" alt="Missy">
 
 Missy is an 18-year-old schoolgirl and the protagonist of the game.  She is a [Sapphorian](Homo-sapphorians), born through the process of [Female Asexual Reprodution](Female-Asexual-Reproduction), and, like all Sapphorians, is a lesbian.  Her natal mother is [Ezra](Ezra) and her progenitor mother is [Renée](Renee). She was born on May 24th SY594.
 
