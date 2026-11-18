@@ -60,5 +60,3 @@ Jessica spends a lot of time on her hair, as mentioned in her Patreon/Subscribes
 Jessica is unquestionably a dominant, and enjoys facesitting and putting her lovers/victims in chains and bondage, though her submissive side can be awakened in _Best Frenemies_, depending upon the player's choices.
 
 An early design of Jessica would have seen her cast as a [Popular Girl](Popular-Girls). In this version, the Popular Girls would have been more overtly malevolent, as opposed to the moral grey area they came to occupy in the final design.
-
-![Jessica's Faceset](https://github.com/TrinianGames/Sapphory/blob/main/Jess_Faceset.png)
