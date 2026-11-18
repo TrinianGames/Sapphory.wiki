@@ -1,8 +1,3 @@
-<div style="float: right; width: 250px; margin: 0 0 10px 15px; text-align: center;">
-  <img src="https://github.com/TrinianGames/Sapphory/blob/main/SapphCityMap010.png" width="500" alt="Image description">
-  <p><small>Your permanent descriptive caption goes here.</small></p>
-</div>
-
 This page is a record of which parts of the game world were added in which expansion.
 
 ### 0.1 - Initial Release
@@ -73,3 +68,9 @@ The Great Hall (Party version)
 
 ### 0.11 - Charity Begins at School
 The Great Hall (Coffee Morning version)
+
+<img src="https://github.com/TrinianGames/Sapphory/blob/main/SapphCityMap010.png" alt="Sapphory City Map">
+Map of Sapphory City as of 0.10
+
+<img src="https://github.com/TrinianGames/Sapphory/blob/main/FivavianaMap010.png" alt="Fivaviana Map">
+Map of Fivaviana as of 0.10
