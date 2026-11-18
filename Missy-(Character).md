@@ -1,4 +1,4 @@
-_This article contains spoiler information on the main storyline._<br>
+<img src="[IMAGE_URL](https://github.com/TrinianGames/Sapphory/blob/main/Missy_Portrait.png?raw=true)" width="250" align="right" alt="Missy">
 
 Missy is an 18-year-old schoolgirl and the protagonist of the game.  She is a [Sapphorian](Homo-sapphorians), born through the process of [Female Asexual Reprodution](Female-Asexual-Reproduction), and, like all Sapphorians, is a lesbian.  Her natal mother is [Ezra](Ezra) and her progenitor mother is [Renée](Renee). She was born on May 24th SY594.
 
@@ -20,9 +20,18 @@ Missy is a nymphomaniac. She has a very high sex drive, even for a [Sapphorian](
 
 ### Family
 
+_This section contains spoiler information on the main storyline._<br>
+<details>
+<summary>Reveal spoiler</summary>
 Missy has two mothers, [Renée](Renee) and [Ezra](Ezra). She is an only child. Both are wanted [slavers](Illegal-Slavery) on the run from the authorities.  Missy was convicted of helping them to flee the [guards](Town-Guards) before they could be arrested and was placed with her current carer [Karen](Karen) as a punishment.
+</details>
 
 ### Early Life
+
+_This section contains spoiler information on the main storyline._<br>
+
+<details>
+<summary>Reveal spoiler</summary>
 
 Missy lived in [Sapphory City](Sapphory-City) with her mothers [Ezra](Ezra) and [Renée](Renee), attending school and having a normal life, all the while unaware that her mothers were operating an [illegal slaving](Illegal-Slavery) operation.  Her childhood was fairly idyllic, and she recalls that her mothers were strict, which is normal for [Sapphorians](Homo-sapphorians), but also very loving towards her.  [Renée](Renee) informs Missy later on that she and her wife's entire reasoning for having a child was so that they would have someone to whom they could leave the fortune they had amassed.  She attended [Mariana Primary School](Mariana-Primary-School), then [Sapphory City Central Middle School](Sapphory-City-Central-Middle-School).
 
@@ -31,6 +40,9 @@ When Missy was 17, the [authorities](Sapphorian-Government) managed to piece tog
 Unfortunately, when the [guards](Town-Guards) found the tunnel, they worked out that Missy had aided her mothers' escape. Missy was arrested and brought before the Sapphorian youth court where she was charged with aiding and abetting [slavers](Illegal-Slavery). Her advocate, Miss Tupp failed to convince the justices that she was unaware of her mothers' activities and had aided them out of a misguided belief that the women coming for them were "bad women" and not, in fact [town guards](Town-Guards). Missy was found guilty on all counts and her sentence was to be placed in the care of [Karen](Karen) until her 25th birthday. With her 18th birthday rapidly approaching, she would shortly be old enough for stripping, spanking and humiliation to be used to punish her, and [Karen](Karen) was empowered to use all of these methods, though strictly forbidden from going further.
 
 Missy was immediately moved into [Karen](Karen)'s home, where the remainder of her 17th year gave her a brief respite before the real nightmare started.
+
+</details>
+
 
 ### Home Life
 
