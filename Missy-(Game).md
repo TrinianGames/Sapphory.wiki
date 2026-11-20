@@ -6,7 +6,7 @@ The game has been generally well received, with particular praise given to the w
 
 ### Setting
 
-The setting of Missy is [Sapphory](Island-of-Sapphory), an island nation inhabited entirely by lesbian women.  
+The setting of Missy is [Sapphory](Island-of-Sapphory), an island nation inhabited entirely by lesbian women. There are no men, though they still exist in the [Outside World](The-Outside-World) which is described, but never shown. The world was created for the purposes of making a game in which there are not merely no males involved in the sex scenes, but no males in the story at all.
 
 ### School Day
 
