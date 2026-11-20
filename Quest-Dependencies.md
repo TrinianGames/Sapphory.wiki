@@ -67,4 +67,9 @@ No requirements, will start as soon as you enter Saint Alancia's for the first t
 - Best Frenemies must be either complete or have yet to start.
 - Go to the [The Pussy Pit](The-Pussy-Pit) and view the scene with [Harmony](Terminator) after being contacted by [Nissa](Nissa).
 
+### Charity Begins at School
+- Must be in Act 2.
+- Must have completed Best Frenemies and Slave to Love.
+- Avenging Angel cannot be in progress.
+
 If you have checked carefully that the dependencies for a quest have all been met but the quest has not started, please submit a bug report.
