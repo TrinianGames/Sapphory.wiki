@@ -75,3 +75,15 @@ The entire game is, of course, a bastardisation of Charles Dickens' _A Christmas
 16-year-old Missy can be seen in Fallulah Park when you leave school for the day. Though it's hard to make out, the sprite was even edited to be wearing the red skirt of [Sapphory City Central Middle School](Sapphory-City-Central-Middle-School).
 
 Kaitlyn's entreaty to "let the cruelty flow through you" after Poppy's cruel act is a reference to Emperor Palpatine from Star Wars and works in the context that Poppy is turning to the "dark side" by joining the bad girls.
+
+# Humorous acronyms
+
+Sapphorian Underling Bureau (SUB) - the organisation that manages slaves.
+Department Of Maids, Mistresses, Etc. (DOMME) - no information is given, but can be assumed to be a subdivision of the SUB.
+Sapphorian Educational Control System (SECS) - The educational authority.
+Sapphorian Intelligence Service: Tactics, Espionage and Reconnaissance ([SISTER](SISTER)) - Ultra-secret branch of the intelligence service believed to be nothing more than a conspiracy theory.
+
+# Gender-swapped famous individuals
+
+Alexa Jones - Alex Jones, conspiracy theorist.
+Carolyn Klein - Calvin Klein, Fashion designer.
