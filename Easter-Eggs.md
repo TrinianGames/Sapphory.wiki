@@ -82,6 +82,7 @@ Sapphorian Underling Bureau (SUB) - the organisation that manages slaves.<br>
 Department Of Maids, Mistresses, Etc. (DOMME) - no information is given, but can be assumed to be a subdivision of the SUB.<br>
 Sapphorian Educational Control System (SECS) - The educational authority.<br>
 Sapphorian Intelligence Service: Tactics, Espionage and Reconnaissance ([SISTER](SISTER)) - Ultra-secret branch of the intelligence service believed to be nothing more than a conspiracy theory.<br>
+Clean Up Now Team (CUNT) - A youth organisation dedicated to civic cleaning and maintenance work.
 
 ## Gender-swapped famous individuals
 
