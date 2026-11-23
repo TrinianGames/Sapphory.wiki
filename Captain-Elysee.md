@@ -2,7 +2,7 @@
 
 Audrey Elysee is a 38-year-old Sapphorian Woman and is Captain of the [Guard](Town-Guards) in [Sapphory City](Sapphory-City). This makes her one of the most trusted women outside of the Nobility, as she is charged with maintaining order in the capital. She reports directly to the Minister of Justice, a Noblewoman in the [Princess's](Princess-Selina) inner circle.
 
-## Appearance and character
+### Appearance and character
 Captain Elysee is tall and athletic, exactly as one would expect of a career guardswoman. She has auburn-ginger hair and brown eyes. She received a character model in 0.10. She carries and comports herself in a deliberate and precise manner, brusque and businesslike with all except her closest friends and family. This is likely due to her position and she has learned that one must never be misunderstood when dealing with the Nobility, which she must do often as the town guards are also responsible for the security of the palace exterior. (The grounds and interior are the responsibility of the [Royal Guards](Royal Guards) and the [Princess's](Princess-Selina) personal security is the responsibility of the [Erinyes](Erinyes).)
 
 ## Career
