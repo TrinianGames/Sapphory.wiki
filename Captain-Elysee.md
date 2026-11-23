@@ -5,17 +5,17 @@ Audrey Elysee is a 38-year-old Sapphorian Woman and is Captain of the [Guard](To
 ### Appearance and character
 Captain Elysee is tall and athletic, exactly as one would expect of a career guardswoman. She has auburn-ginger hair and brown eyes. She received a character model in 0.10. She carries and comports herself in a deliberate and precise manner, brusque and businesslike with all except her closest friends and family. This is likely due to her position and she has learned that one must never be misunderstood when dealing with the Nobility, which she must do often as the town guards are also responsible for the security of the palace exterior. (The grounds and interior are the responsibility of the [Royal Guards](Royal Guards) and the [Princess's](Princess-Selina) personal security is the responsibility of the [Erinyes](Erinyes).)
 
-## Career
+### Career
 
 Elysee was recruited straight out of high school. She served as a guardswoman for 5 years, eventually earning promotion to Sergeant at 28, Superintendent at 33, Deputy Captain at 36 and, last year, was promoted unexpectedly early to the role of Captain when her predecessor Captain Rodnica was forced into early retirement following the outing of [Ezra](Ezra) and [Renée](Renee) as slavers and the scandal that it caused to the Sapphory City Guard for having missed this for several years prior.
 
 Elysee's time as Captain has seen the Guard professionalise and reform in an attempt to rebuild their reputation in the eyes of the [Nobility](The-Nobility). She has focused on zero-tolerance policing and formed links with captains in several other cities to share information on active [slaver](Illegal-Slavery) rings. It is rumoured that in the next honours list, the [Princess](Princess-Selina) will award her the Order of the Mothers for her service.
 
-## Family
+### Family
 
 Captain Elysee is married and has one daughter, who is currently in [Mariana Primary School](Mariana-Primary-School).
 
-## In-game appearances
+### In-game appearances
 
 _This section contains spoilers of the main storyline_
 
