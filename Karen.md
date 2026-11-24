@@ -1,3 +1,5 @@
+<img src="https://github.com/TrinianGames/Sapphory/blob/main/Karen_Portrait.png" width="250" align="right" alt="Karen"  title="Karen">
+
 _This article is a stub.  It will be expanded in the future._
 
 Karen is a 31-year-old Sapphorian woman who lives in [Lady Flower Estate](Lady-Flower-Estate).  She is [Missy](Missy-(Character)) and [Stacey](Stacey)'s carer by order of the [Sapphorian Superior Court](Superior-Court-of-Sapphory).  She of average height and build with brown hair and eyes.  Karen was convicted of running unlicenced prostitutes, whom she treated very poorly, and is serving a sentence of having to care for two teenage schoolgirls using only basic disciplinary measures.  She is short-tempered, cruel and an alcoholic.
