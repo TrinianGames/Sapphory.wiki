@@ -46,7 +46,7 @@ _Third Year_<br>
 _Cruel Act: unknown_
 
 [Elouise](Elouise)
-_Cruel Act: unknown (Previously failed when attempting to pants [Poppy](Poppy)_
+_Cruel Act: unknown (Previously failed when attempting to pants [Poppy](Poppy))_
 
 _Fourth Year_<br>
 [Poppy](Poppy)
