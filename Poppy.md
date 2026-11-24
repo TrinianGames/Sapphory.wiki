@@ -60,4 +60,4 @@ The Third and concluding part of Poppy's story is being planned for a future upd
 
 ### The Rise of Poppy ([Main Article](The-Rise-of-Poppy))
 
-The 2025 short game Missy: The Rise of Poppy tells her origin story. Poppy is a second-year girl held in contempt by the [Bad Girls](Bad-Girls) and ignored by the [Popular Girls](Popular-Girls). With the help of her ally/fuckbuddy [Kaitlyn](Kaitlyn)and girlfriend [Isabelle](Isabelle), she sets about changing this.
+The 2025 short game Missy: The Rise of Poppy tells her origin story. Poppy is a second-year girl held in contempt by the [Bad Girls](Bad-Girls) and ignored by the [Popular Girls](Popular-Girls). With the help of her ally/fuckbuddy [Kaitlyn](Kaitlyn) and girlfriend [Isabelle](Isabelle), she sets about changing this.
