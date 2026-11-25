@@ -1,3 +1,5 @@
+<img src="https://github.com/TrinianGames/Sapphory/blob/main/Scarlett_Portrait.png" width="250" align="right" alt="Scarlett"  title="Scarlett">
+
 Scarlett Raine is a 31-year-old [Sapphorian](Homo-sapphorians) Woman. She is tall, slim and extremely attractive. She has olive green eyes and dark hair. Scarlett is a corporate attaché for the [Mulligan Corporation](Mulligan-Corporation), and her extremely well-remunerated job sees her rubbing shoulders with [The Nobility](The-Nobility), whom she is comfortable dealing with. She dresses provocatively, including wearing very revealing underwear, as her job may even require her to go as far as sleeping with members of [The Nobility](The-Nobility) in order to influence them.
 
 ## Appearances in-game
