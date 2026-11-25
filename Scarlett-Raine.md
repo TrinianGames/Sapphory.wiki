@@ -8,7 +8,12 @@ Scarlett Raine is a 31-year-old [Sapphorian](Homo-sapphorians) Woman. She is tal
 
 _This section contains spoilers for the main storyline_
 
+<details>
+<summary>Reveal spoiler</summary>
+
 Scarlett can be found in [Fivaviana](Fivaviana), where she will be meeting with [Cordelia Kisimi](Cordelia-Kisimi), daughter of the [Governess](Governess-Kisimi). She is thwarted in her attempt to meet with the girl due to [Abbie](Abbie)'s actions in distracting [Cordelia](Cordelia-Kisimi) from harassing [Tina](Tina). [Abbie](Abbie) is later free to engage Scarlett in conversation to advance her goal of finding information on [Elizabeth Paris](Elizabeth-Paris).
+
+</details>
 
 **Chapter 6: The Reign of Jess (Part 3)**
 
