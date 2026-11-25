@@ -1,3 +1,5 @@
+<img src="https://github.com/TrinianGames/Sapphory/blob/main/Malia_Portrait.png" width="250" align="right" alt="Malia"  title="Malia">
+
 Malia Mesami is a 22-year-old schoolgirl who attends [Saint Alancia's](Saint-Alancia's) where she is in [Miss Cuchucha's](Valerie-Cuchucha) fourth year class.  She is [Abbie's](Abbie) sister, and a member of the [Popular Girls](Popular-Girls).  She is short and stocky, but not overweight, a trait she gets from her progenitor mother [Janette](Janette), and has red hair and green eyes, which she has inherited from her natal mother [Carmella](Carmella).  She is exceptionally intelligent and quick-witted, which, along with her good looks all but assured her a place in the popular girls, but she has a soft spot for [Missy](Missy-(Character)) and is constantly saying how cute she is.
 
 ### Personality
@@ -31,6 +33,12 @@ If [Poppy](Poppy) wins _Avenging Angel_ Malia and her friends find that their po
 ### [The Rise of Poppy](The-Rise-of-Poppy)
 
 In the prequel game, Malia is not yet a [Popular Girl](Popular-Girls). However, on the second day, she is invited to join with great pomp and ceremony. The event enrages [Poppy](Poppy), who believed that she should have been chosen instead, and precipitates her battle with [Celine](Celine), which starts her off on her fateful path to become leader of [The Bad Girls](Bad-Girls).
+
+### Trivia
+
+Malia's flower worn in her hair is a holdover from the early VX Ace version of the game. The accessory was added to the sprite to make her distinctive and added to the character model for continuity.
+
+Malia may or may not have had sexual relations with her best friend [Melanie](Melanie). In [The Rise of Poppy](The-Rise-of-Poppy) prequel, [Poppy](Poppy) insinuates that this is the case, and Malia refuses to be drawn on it.
 
 ### Family
 [Abbie](Abbie) (Sister)<br>
