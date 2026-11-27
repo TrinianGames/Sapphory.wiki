@@ -113,3 +113,16 @@ The most powerful faction at the school is the [Popular Girls](Popular-Girls), a
 **The Bad Girls** ([Main article](Bad-Girls))
 
 Feared by other girls at the school, the most badly behaved have banded together to more effectively bully and intimidate others.  The bad girls are identifiable by the red ribbons they wear in their hair.  Membership is granted by the common assent of the other bad girls and usually requires the prospect to perform an act of cruelty.
+
+### Staff
+
+[Miss Gloria Whorle](Gloria-Whorle) - Headmistress
+
+[Miss Eva Paris](Eva-Paris) - First Year Class Teacher
+[Miss Francesca Musumi](Francesca-Musumi) - Second Year Class Teacher
+[Miss Stephanie Pupusa](Stephanie-Pupusa) - Third Year Class Teacher
+[Miss Valerie Cuchucha](Valerie-Cuchucha) - Fourth Year Class Teacher
+[Miss Bethany Argolla](Beth-Argolla) - Fifth Year Class Teacher
+
+[Miss Helena Fafine](Helena-Fafine) - School Counsellor
+[Miss Carina Kurva](Carina-Kurva) - School Nurse
