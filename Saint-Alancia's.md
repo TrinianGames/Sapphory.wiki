@@ -118,11 +118,11 @@ Feared by other girls at the school, the most badly behaved have banded together
 
 [Miss Gloria Whorle](Gloria-Whorle) - Headmistress
 
-[Miss Eva Paris](Eva-Paris) - First Year Class Teacher
-[Miss Francesca Musumi](Francesca-Musumi) - Second Year Class Teacher
-[Miss Stephanie Pupusa](Stephanie-Pupusa) - Third Year Class Teacher
-[Miss Valerie Cuchucha](Valerie-Cuchucha) - Fourth Year Class Teacher
-[Miss Bethany Argolla](Beth-Argolla) - Fifth Year Class Teacher
+[Miss Eva Paris](Eva-Paris) - First Year Class Teacher<br>
+[Miss Francesca Musumi](Francesca-Musumi) - Second Year Class Teacher<br>
+[Miss Stephanie Pupusa](Stephanie-Pupusa) - Third Year Class Teacher<br>
+[Miss Valerie Cuchucha](Valerie-Cuchucha) - Fourth Year Class Teacher<br>
+[Miss Bethany Argolla](Beth-Argolla) - Fifth Year Class Teacher, Deputy Head<br>
 
-[Miss Helena Fafine](Helena-Fafine) - School Counsellor
+[Miss Helena Fafine](Helena-Fafine) - School Counsellor<br>
 [Miss Carina Kurva](Carina-Kurva) - School Nurse
