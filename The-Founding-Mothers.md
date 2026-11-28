@@ -6,7 +6,7 @@ Information about the Founding Mothers is well documented in [Sapphorian history
 
 ### The five Founding Mothers
 
-**Founding Mother Alancia**, also known as Alancia the Beautiful, was the leader of the expedition and hailed from France.  She held that all women should have the right to reach their full potential, and it is for this guiding principle that [Saint Alancia's](Saint-Alancia's) was named after her.
+**Founding Mother Alancia**, also known as Alancia the Beautiful, was the leader of the expedition and hailed from France.  She held that all women should have the right to reach their full potential, and it is for this guiding principle that [Saint Alancia's](Saint-Alancia's) was named after her. According to [Abbie](Abbie) during the Human Statues event, Alancia had blonde hair and blue eyes.
 
 **Founding Mother Aurora**, also known as Aurora the wise, hailed from Great Britain and was the ship's translator.  A skilled diplomat, Aurora mediated many early disputes among the island's settlers and spearheaded attempts to negotiate with the [outside world](The-Outside-World).  Later, she averted civil war by brokering the [Treaty of Fivaviana](Treaty-of-Fivaviana).
 
