@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+The Valkyries are a loose group of professional fighters who are based in [The Great Arena](The-Great-Arena) in [Sapphory City](Sapphory-City). They are feted as the greatest athletes and wrestlers in [Sapphory](Island-of-Sapphory) and have achieved celebrity status, both on syndicated television and the [Intranet](Intranet). The Valkyries have not yet appeared in-game, but are planned for a future release.
