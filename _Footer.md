@@ -225,6 +225,7 @@ Queen Josephine
 [Tinkleflower](Tinkleflower) | 
 [Town Guards](Town-Guards) | 
 [Treaty of Fivaviana, The](Treaty-of-Fivaviana) | 
+[The Valkyries](The-Valkyries) | 
 [Young Founders](Young-Founders)
 
 ## Games
