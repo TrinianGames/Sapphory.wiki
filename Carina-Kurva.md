@@ -5,3 +5,7 @@ Miss Kurva is not feared among the girls as she is friendly and approachable eno
 ### Appearances in-game
 
 Miss Kurva performs the girls' health inspection in Act 2. She gives little consideration to their privacy or dignity, setting up a curtain, but not using it to block the girls sight of their classmates being inspected, forcing the girls to remove their underwear for breast and vaginal checks and fingering them without even using gloves. However, her manner is friendly, professional and polite, in contrast with the teachers' habit of talking down to the girls.
+
+### Trivia
+
+Her name was originally going to be Miss Puxa, but this was deemed to close to [Pupusa](Stephanie-Pupusa) and might be confusing.
