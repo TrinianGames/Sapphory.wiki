@@ -48,7 +48,7 @@ The Sacapuntas janitor Scruffy, who is permanently on break, is a reference to F
 
 The Guard at Kisimi Mansion says "I used to be a schoolgirl like you. Then I took a paddle to the backside" in a misquoting of the famous line from Skyrim.
 
-[The End of Time](The-End-of-Time)
+**[The End of Time](The-End-of-Time)**
 
 The debug area is one big reference to Chrono Trigger, though it is not possible to go there without being in developer mode.
 
