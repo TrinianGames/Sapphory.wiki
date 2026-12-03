@@ -78,11 +78,13 @@ Kaitlyn's entreaty to "let the cruelty flow through you" after Poppy's cruel act
 
 ## Humorous acronyms
 
-Sapphorian Underling Bureau (SUB) - the organisation that manages slaves.<br>
+Bureau of Authority for Bearing Young (BABY) - The department which grants reproduction licences.<br>
+Clean Up Now Team (CUNT) - A youth organisation dedicated to civic cleaning and maintenance work.<br>
 Department Of Maids, Mistresses, Etc. (DOMME) - no information is given, but can be assumed to be a subdivision of the SUB.<br>
+Nurses for a Healthy Sapphory (NHS) - Health organisation with the same acronym as the British National Health Service.<br>
 Sapphorian Educational Control System (SECS) - The educational authority.<br>
 Sapphorian Intelligence Service: Tactics, Espionage and Reconnaissance ([SISTER](SISTER)) - Ultra-secret branch of the intelligence service believed to be nothing more than a conspiracy theory.<br>
-Clean Up Now Team (CUNT) - A youth organisation dedicated to civic cleaning and maintenance work.
+Sapphorian Underling Bureau (SUB) - the organisation that manages slaves.<br>
 
 ## Gender-swapped famous individuals
 
