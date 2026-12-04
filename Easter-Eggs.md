@@ -92,3 +92,4 @@ Sapphorian Underling Bureau (SUB) - the organisation that manages slaves.<br>
 
 Alexa Jones - Alex Jones, conspiracy theorist.<br>
 Carolyn Klein - Calvin Klein, Fashion designer.<br>
+Ivanka Pavlov - Ivan Pavlov, Experimental Neurologist and Physiologist.<br>
