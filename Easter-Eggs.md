@@ -24,7 +24,9 @@ Jan Winters, the lingerie chain, is a reference to British sex shop chain Ann Su
 
 **Renée's Slaver Base**
 
-Sitting on Renée's throne during the slaver party will cause Missy to proclaim herself "the sexy slaver queen."
+When trying to figure out how to leave the first area, if the player inspects the cracked wall, [Missy](Missy-(Character)) will break the fourth wall to reference the girl-stuck-in-the-wall trope.
+
+Sitting on Renée's throne during the slaver party will cause [Missy](Missy-(Character)) to proclaim herself "the sexy slaver queen."
 
 **Slaver Base II**
 
