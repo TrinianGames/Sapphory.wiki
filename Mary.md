@@ -4,7 +4,7 @@ Mary is an 18-year-old schoolgirl in her first year at [Saint Alancia's](Saint-A
 
 ### Missy
 
-Mary is a recurring character in the [main game](Missy-(Game)).  Her first appearance is being victimised by two [bulliees](Bad-Girls) at lunchtime, with the player having a number of options to save her, which can earn the player the badass tag, (or leave her to their mercy, which will earn the player the coward tag.)  She later appears at third break in an event in which she may reward a dominant [Missy](Missy-(Character)) for protecting her, or even make out with the player in order to tease [Jessica](Jessica) if the player has her in tow.
+Mary is a recurring character in the [main game](Missy-(Game)).  Her first appearance is being victimised by two [bullies](Bad-Girls) at lunchtime, with the player having a number of options to save her, which can earn the player the badass tag, (or leave her to their mercy, which will earn the player the coward tag.)  She later appears at third break in an event in which she may reward a dominant [Missy](Missy-(Character)) for protecting her, or even make out with the player in order to tease [Jessica](Jessica) if the player has her in tow.
 
 ### Christmas Eva
 
