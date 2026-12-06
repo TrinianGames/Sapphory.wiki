@@ -12,4 +12,4 @@ The only character attending the school that can be met in-game so far is a name
 
 ### Past Pupils
 
-[Missy](Missy-(Character)) and all of her friends attended the school before they moved up to high school.
+[Missy](Missy-(Character)) and all of her friends attended the school before they moved up to high school. The name of Missy's teacher in her last year of Middle School was Elspeth Bradavica.
