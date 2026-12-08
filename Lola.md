@@ -1,4 +1,42 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/Lola_Portrait.png" width="250" align="right" alt="Image description">
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Lola</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Lola_Portrait.png"
+           width="250"
+           alt="Lola">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Love Interest</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>18</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Schoolgirl</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman (Under 25)</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Friendly</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Honeypot Fields</td>
+  </tr>
+</table>
 
 _This article is a stub.  It will be expanded in the future._
 
