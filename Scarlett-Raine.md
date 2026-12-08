@@ -1,4 +1,42 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/Scarlett_Portrait.png" width="250" align="right" alt="Scarlett"  title="Scarlett">
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Scarlett</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Scarlett_Portrait.png"
+           width="250"
+           alt="Scarlett">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Woman of Mystery</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>18</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Madivin</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Coroporate Attaché</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Not at School</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Silka</td>
+  </tr>
+</table>
 
 Scarlett Raine is a 31-year-old [Sapphorian](Homo-sapphorians) Woman. She is tall, slim and extremely attractive. She has olive green eyes and dark hair. Scarlett is a corporate attaché for the [Mulligan Corporation](Mulligan-Corporation), and her extremely well-remunerated job sees her rubbing shoulders with [The Nobility](The-Nobility), whom she is comfortable dealing with. She dresses provocatively, including wearing very revealing underwear, as her job may even require her to go as far as sleeping with members of [The Nobility](The-Nobility) in order to influence them.
 
