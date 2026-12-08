@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <td><b>Age</b></td>
-    <td>18</td>
+    <td>31</td>
   </tr>
   <tr>
     <td><b>Birthplace</b></td>
