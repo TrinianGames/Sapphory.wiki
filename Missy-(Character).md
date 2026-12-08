@@ -10,7 +10,7 @@
     </td>
   </tr>
   <tr>
-    <th colspan="2" align="center">Protagonist</th>
+    <th colspan="2" align="center">Protagonist of the game</th>
   </tr>
   <tr>
     <td><b>Age</b></td>
