@@ -1,4 +1,42 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/MissParis_Portrait.png" width="250" align="right" alt="Eva Paris">
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Miss Paris</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/MissParis_Portrait.png"
+           width="250"
+           alt="Miss Paris">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">First Year Teacher</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>29</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Teacher</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Teacher</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Apartment Complex</td>
+  </tr>
+</table>
 
 Miss Eva Paris is the first year class teacher at [Saint Alancia's](Saint-Alancia's).  She is 29 years old, has raven-black hair and dark grey eyes.  She is outstandingly attractive, even by Sapphorian standards.  She is usually seen wearing a figure-hugging red dress with a hemline above the knee and matching high heels.  Miss Paris believes above all else that a woman's appearance and demeanour matter, living this reality every day and attempting to instil the same self-discipline within her pupils.
 
