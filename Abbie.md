@@ -1,4 +1,42 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/Abbie_Portrait2.png" width="250" align="right" alt="Abbie">
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Abbie</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Abbie_Portrait2.png.png"
+           width="250"
+           alt="Abbie">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Secondary Protagonist and Love Interest</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>18</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Schoolgirl</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman - Under 25</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Neutral</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Honeypot Fields</td>
+  </tr>
+</table>
 
 Abigail Mesami (she prefers Abbie) is [Missy](Missy-(Character))'s best friend.  She is a red-haired, green-eyed 18-year-old schoolgirl, attending Saint Alancia's in first year.  She is slightly built and highly intelligent.  She is sensible and grounded, complementing Missy's ditziness. She lives in [Honeypot Fields](Honeypot-Fields) with her parents [Carmella](Carmella) and [Janette](Janette) and sister [Malia](Malia). Her Bra size is 34C.
 
