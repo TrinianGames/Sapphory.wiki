@@ -30,7 +30,7 @@
   </tr>
   <tr>
     <td><b>Alignment</b></td>
-    <td>Neutral</td>
+    <td>Friendly</td>
   </tr>
   <tr>
     <td><b>Lives in</b></td>
