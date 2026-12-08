@@ -1,4 +1,42 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/Missy_Portrait.png" width="250" align="right" alt="Missy">
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Missy</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Missy_Portrait.png"
+           width="250"
+           alt="Missy">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Protagonist</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>18</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Schoolgirl</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman - Under 25</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Determined by player actions</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Lady Flower</td>
+  </tr>
+</table>
 
 For the game, go [here.](Missy-(Game))
 
