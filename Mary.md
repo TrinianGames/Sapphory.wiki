@@ -1,3 +1,43 @@
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Mary</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Mary_Portrait.png"
+           width="250"
+           alt="Mary">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Love Interest</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>18</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Schoolgirl</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman (Under 25)</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Friendly</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Lady Flower</td>
+  </tr>
+</table>
+
 _This article is a stub.  It will be expanded in the future._
 
 Mary is an 18-year-old schoolgirl in her first year at [Saint Alancia's](Saint-Alancia's) where she is in [Miss Paris](Eva-Paris)'s class.  She is slightly built with brown hair and eyes.  She is quiet and fairly shy, an easy target for the [Bad Girls](Bad-Girls) who bully her.  She does not simply roll over for them however, and refuses to kneel on command.  She is however turned on by dominant behaviour by women in other contexts and rides the line on the school's [underwear rules,](Saint-Alancia's#uniform) perhaps secretly hoping that [Miss Paris](Eva-Paris) will spank her.
