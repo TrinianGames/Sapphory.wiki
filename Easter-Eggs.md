@@ -28,6 +28,12 @@ When trying to figure out how to leave the first area, if the player inspects th
 
 Sitting on Renée's throne during the slaver party will cause [Missy](Missy-(Character)) to proclaim herself "the sexy slaver queen."
 
+**The Catacombs**
+
+During the initial conversation, Jess's assertion that "stuff can be two things" is a reference to Brooklyn Nine Nine.
+
+
+
 **Slaver Base II**
 
 Jessica twice breaks the fourth wall, firstly when she questions why the chest holds nothing but the key needed to access the next area, then later when the slavers intercept the girls, she says "Oh look, a fucking dragon" in reference to her earlier musings on the likelihood of a boss fight.
