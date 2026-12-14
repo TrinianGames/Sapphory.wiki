@@ -1,4 +1,4 @@
-<table align="right" style="width:100%; max-width:270px;">
+<table align="right" width="40%">
   <tr>
     <th colspan="2" align="center">The Island of Sapphory</th>
   </tr>
