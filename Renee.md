@@ -1,3 +1,48 @@
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Renée</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Renee_Portrait.png"
+           width="250"
+           alt="Renée">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Progenitor Mother</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>43</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td><details>
+<summary>Reveal spoiler</summary>
+
+Slaver
+
+</details></td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman (Under 25)</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Determined by player actions</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Lady Flower</td>
+  </tr>
+</table>
+
 _This article is a stub.  It will be expanded in the future._<br>
 _This article contains spoilers for the main storyline._
 
