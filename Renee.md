@@ -31,15 +31,20 @@ Slaver
   </tr>
   <tr>
     <td><b>Status</b></td>
-    <td>Free woman (Under 25)</td>
+    <td><details>
+<summary>Outlaw</summary>
+
+(text)
+
+</details></td>
   </tr>
   <tr>
     <td><b>Alignment</b></td>
-    <td>Determined by player actions</td>
+    <td>Not at School</td>
   </tr>
   <tr>
     <td><b>Lives in</b></td>
-    <td>Lady Flower</td>
+    <td>Various</td>
   </tr>
 </table>
 
