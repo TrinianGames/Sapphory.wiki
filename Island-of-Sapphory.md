@@ -51,11 +51,19 @@
   </tr>
   <tr>
     <td><b>Head of State:</b></td>
-    <td>[HRH Crown Princess Selina III](Princess-Selina)</td>
+    <td>
+
+[HRH Crown Princess Selina III](Princess-Selina)
+
+</td>
   </tr>
   <tr>
     <td><b>Capital:</b></td>
-    <td>[Sapphory City](Sapphory-City)</td>
+    <td>
+
+[Sapphory City](Sapphory-City)
+
+</td>
   </tr>
   <tr>
     <td><b>Currency:</b></td>
