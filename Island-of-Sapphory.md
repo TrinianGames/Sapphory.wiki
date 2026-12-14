@@ -32,13 +32,14 @@
     <td><b>Surface area:</b></td>
     <td>97,000 sqm (approx)</td>
   </tr>
-  <tr>
-    <td><b>Territories:</b></td>
-    <td>The mainland, The [Isle of Chains](Isle-of-Chains), various smaller islands within 10 miles of the coastline.</td>
   </tr>
   <tr>
     <td><b>Highest point:</b></td>
-    <td>[Mount Puki](Mount-Puki)</td>
+    <td>
+
+[Mount Puki](Mount-Puki)
+
+</td>
   </tr>
   <tr>
     <td><b>Population:</b></td>
@@ -62,7 +63,7 @@
   </tr>
   <tr>
     <td><b>Technology level: /b></td>
-    <td>Mixed (limited by availability of materials.)</td>
+    <td>Mixed</td>
   </tr>
 </table>
 
