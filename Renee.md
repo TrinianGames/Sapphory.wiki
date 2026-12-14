@@ -32,9 +32,9 @@ Slaver
   <tr>
     <td><b>Status</b></td>
     <td><details>
-<summary>Outlaw</summary>
+<summary>Reveal spoiler</summary>
 
-(text)
+Outlaw
 
 </details></td>
   </tr>
