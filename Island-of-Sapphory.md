@@ -70,7 +70,7 @@
     <td>Sapphorian Credit</td>
   </tr>
   <tr>
-    <td><b>Technology level: /b></td>
+    <td><b>Technology level:</b></td>
     <td>Mixed</td>
   </tr>
 </table>
