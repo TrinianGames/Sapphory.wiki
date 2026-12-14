@@ -22,7 +22,11 @@
   </tr>
   <tr>
     <td><b>Discoverers:</b></td>
-    <td>[The Founding Mothers](The-Founding-Mothers).</td>
+    <td>
+
+[The Founding Mothers](The-Founding-Mothers).
+
+</td>
   </tr>
   <tr>
     <td><b>Surface area:</b></td>
