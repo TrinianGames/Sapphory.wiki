@@ -1,4 +1,42 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/Poppy_Portrait.png" width="250" align="right" alt="Poppy"  title="Poppy">
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Poppy</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Poppy_Portrait.png"
+           width="250"
+           alt="Poppy">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Secondary Antagonist</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>22</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Schoolgirl</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman (Under 25)</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Bad Girl</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Lady Gardens</td>
+  </tr>
+</table>
 
 Poppy is a 22-year-old schoolgirl attending [Saint Alancia's](Saint-Alancia's) school where she is in fourth year.  She is a member of the [Bad Girls](Bad-Girls) and, as one of the oldest and easily the toughest, their de-facto leader.  She has mousey brown hair, grey-green eyes and is tall and powerfully built.  She is exceptionally cruel and capricious, and scares even the [popular girls](Popular-Girls).
 
