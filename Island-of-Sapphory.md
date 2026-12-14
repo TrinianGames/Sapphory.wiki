@@ -1,15 +1,66 @@
-Location: Central Pacific Ocean<br>
-Discovered: SY 0<br>
-Discoverers: [The Founding Mothers](The-Founding-Mothers).<br>
-Surface area: 97,000 sqm (approx)<br>
-Territories: The mainland, The [Isle of Chains](Isle-of-Chains), various smaller islands within 10 miles of the coastline.<br>
-Highest point: [Mount Puki](Mount-Puki)<br>
-Population: 24,300,000 (approx)<br>
-System of Government: Feudal Monarchy<br>
-Head of State: [HRH Crown Princess Selina III](Princess-Selina)<br>
-Capital: [Sapphory City](Sapphory-City)<br>
-Currency: Sapphorian Credit<br>
-Technology level: Mixed (limited by availability of materials.)
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">The Island of Sapphory</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/SapphorySatelliteAI.jpg"
+           width="250"
+           alt="Sapphory">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Setting of the game</th>
+  </tr>
+  <tr>
+    <td><b>Location:</b></td>
+    <td>Central Pacific Ocean</td>
+  </tr>
+  <tr>
+    <td><b>Discovered:</b></td>
+    <td>SY 0</td>
+  </tr>
+  <tr>
+    <td><b>Discoverers:</b></td>
+    <td>[The Founding Mothers](The-Founding-Mothers).</td>
+  </tr>
+  <tr>
+    <td><b>Surface area:</b></td>
+    <td>97,000 sqm (approx)</td>
+  </tr>
+  <tr>
+    <td><b>Territories:</b></td>
+    <td>The mainland, The [Isle of Chains](Isle-of-Chains), various smaller islands within 10 miles of the coastline.</td>
+  </tr>
+  <tr>
+    <td><b>Highest point:</b></td>
+    <td>[Mount Puki](Mount-Puki)</td>
+  </tr>
+  <tr>
+    <td><b>Population:</b></td>
+    <td>24,300,000 (approx)</td>
+  </tr>
+  <tr>
+    <td><b>System of Government:</b></td>
+    <td>Feudal Monarchy</td>
+  </tr>
+  <tr>
+    <td><b>Head of State:</b></td>
+    <td>[HRH Crown Princess Selina III](Princess-Selina)</td>
+  </tr>
+  <tr>
+    <td><b>Capital:</b></td>
+    <td>[Sapphory City](Sapphory-City)</td>
+  </tr>
+  <tr>
+    <td><b>Currency:</b></td>
+    <td>Sapphorian Credit</td>
+  </tr>
+  <tr>
+    <td><b>Technology level: /b></td>
+    <td>Mixed (limited by availability of materials.)</td>
+  </tr>
+</table>
 
 Sapphory is a Sovereign island nation located in the central Pacific Ocean, approximately 70 miles north of the equator.  The landmass was formed by volcanic activity in the 21st Century.  The tectonic movement necessary to create an area of this size was considerable, and would have been catastrophic had it occurred on land.  Indeed, should such an event ever happen in the same way at the same location again, it would destroy Sapphory and kill all of its people.  Monitoring for signs of such an event is ongoing at the Mariana Research station on Pridefall island off the coast of [Okonrin](Okonrin), but has found nothing to cause alarm in the island's entire history.
 
