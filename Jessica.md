@@ -1,4 +1,42 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/Jess_Portrait.png" width="250" align="right" alt="Image description">
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Jessica</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Jess_Portrait.png"
+           width="250"
+           alt="Jessica">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Primary Antagonist, Love Interest</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>18</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Schoolgirl</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman (Under 25)</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Bad Girl</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Lady Gardens</td>
+  </tr>
+</table>
 
 Jessica Merkin is an 18-year-old schoolgirl who lives in [Lady Gardens](Lady-Gardens) in [Sapphory City](Sapphory-City) and is in first year at [Saint Alancia's](Saint-Alancia's). She has brown hair and eyes, is of average height, weight and build and is very beautiful and highly intelligent, though she conceals this well. She is a primary antagonist and love interest.
 
