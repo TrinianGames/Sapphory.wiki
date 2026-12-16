@@ -1,3 +1,47 @@
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Fivaviana</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Missy_Portrait.png"
+           width="250"
+           alt="Fivaviana">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Port City</th>
+  </tr>
+  <tr>
+    <td><b>Location</b></td>
+    <td>Western Sapphory</td>
+  </tr>
+  <tr>
+    <td><b>Province</b></td>
+    <td>Fivaviana (Capital)</td>
+  </tr>
+  <tr>
+    <td><b>Population</b></td>
+    <td>1,200,000 (Approx)</td>
+  </tr>
+  <tr>
+    <td><b>Governess</b></td>
+    <td>
+
+[Clementine Kisimi](Governess-Kisimi)
+
+</td>
+  </tr>
+  <tr>
+    <td><b>Capital Building</b></td>
+    <td>Kisimi Mansion</td>
+  </tr>
+  <tr>
+    <td><b>Landmarks</b></td>
+    <td>Fivaviana Port<br>Temple of the Mothers<br>Fivaviana Slave Market</td>
+  </tr>
+</table>
+
 Fivaviana is the capital of Fivaviana Province and the second largest city in [Sapphory](Island-of-Sapphory).  Located approximately 40 miles up the coast from [Sapphory City](Sapphory-City), it is the main trading hub for Western Sapphory, and the only city that trades with the [Outside World](The-Outside-World).  It was added in Missy 0.7, becoming the second explorable city. It is the setting for chapters five and six.
 
 ## Foundation
