@@ -53,7 +53,9 @@
     <td><b>Head of State:</b></td>
     <td>
 
-[HRH Crown Princess Selina III](Princess-Selina)
+[HRH Crown Princess](Princess-Selina)
+<br>
+[Selina III](Princess-Selina)
 
 </td>
   </tr>
