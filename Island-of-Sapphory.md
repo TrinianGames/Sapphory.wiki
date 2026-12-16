@@ -24,7 +24,7 @@
     <td><b>Discoverers:</b></td>
     <td>
 
-[The Founding Mothers](The-Founding-Mothers).
+[The Founding Mothers](The-Founding-Mothers)
 
 </td>
   </tr>
