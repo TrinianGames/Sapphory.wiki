@@ -1,3 +1,43 @@
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Angel</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Angel_Portrait.png"
+           width="250"
+           alt="Angel">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Popular Girl Fixer</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>23</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Schoolgirl</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman (Under 25)</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Popular Girl</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Lady Gardens</td>
+  </tr>
+</table>
+
 Angelica "Angel" Bron is a schoolgirl in her fifth year at [Saint Alancia's](Saint-Alancia's). She is a member of the [Popular Girls](Popular-Girls).
 
 Angel is 23 years old and has brown hair and blue eyes.  She is strikingly beautiful, a trait she frequently leverages to her advantage.  She is in [Miss Argolla's](Beth-Argolla) class at [Saint Alancia's](Saint-Alancia's), and is largely outside the struggle between the [Popular Girls](Popular-Girls) and the [Bad Girls](Bad-Girls). She lives in [Lady Gardens](Lady-Gardens) with her mothers Aurelia and Rosaline.
