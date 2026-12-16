@@ -4,7 +4,7 @@
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Missy_Portrait.png"
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Fivaviana.jpg"
            width="250"
            alt="Fivaviana">
     </td>
