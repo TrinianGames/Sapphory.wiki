@@ -76,7 +76,7 @@ The Town Square and Fallulah Park sit just offset from the Royal Palace and are 
 
 The large suburbs to the west of the city centre are home to most of Sapphory City's middle class. The houses range from starter homes to large seafront properties owned by the wealthy. The presence of the nearby Red Light District depresses the price of properties around the middle of the conurbation.
 
-**Honeypot Fields **
+**Honeypot Fields**
 
 The breadbasket of Sapphory City, to the far south, the buildings become much more sparse and large areas are given over to farming. While not as remote or undeveloped as the far-flung areas of Wild Sapphory, Honeypot is by far the most rural area of the city.
 
