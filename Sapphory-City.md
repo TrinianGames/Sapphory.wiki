@@ -1,4 +1,54 @@
-_This article is a stub.  It will be expanded in the future._
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Sapphory City</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/SapphCity_Portrait.jpg"
+           width="250"
+           alt="Sapphory City">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Capital of Sapphory</th>
+  </tr>
+  <tr>
+    <td><b>Location</b></td>
+    <td>Western Sapphory</td>
+  </tr>
+  <tr>
+    <td><b>Province</b></td>
+    <td>Matriarch (Capital)</td>
+  </tr>
+  <tr>
+    <td><b>Population</b></td>
+    <td>4,070,000 (Approx)</td>
+  </tr>
+  <tr>
+    <td><b>Governess</b></td>
+    <td>
+
+[Princess Selina](Princess-Selina)
+
+</td>
+  </tr>
+  <tr>
+    <td><b>Capital Building</b></td>
+    <td>
+
+[The Royal Palace](The-Royal-Palace)
+
+</td>
+  </tr>
+  <tr>
+    <td><b>Landmarks</b></td>
+    <td>
+
+[The Royal Palace](The-Royal-Palace)<br>
+[The Great Arena](The-Great-Arena)
+ </td>
+  </tr>
+</table>
 
 Sapphory City, also known colloquially to its residents as "Sapph-City" is the capital of [Sapphory](Island-of-Sapphory), the location of [The Royal Palace](The-Royal-Palace) and the home of [Princess Selina](Princess-Selina) as well as most of [the Nobility](The-Nobility). Due to this, the city is a fortress, protected on all sides by high walls and legions of [Town Guards](Town-Guards). It has a population of approximately four million and was the first city founded after the discovery of [the island](Island-of-Sapphory). It is located in Western Sapphory, fifteen miles south of [Discovery Point](Discovery-Point). This location was chosen because it offers excellent natural defences. Sapphory City is also the capital of Matriarch Province.
 
