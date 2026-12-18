@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <td><b>Location</b></td>
-    <td>Western Sapphory</td>
+    <td>Widow Bay,<br>Western Sapphory</td>
   </tr>
   <tr>
     <td><b>Province</b></td>
