@@ -52,7 +52,7 @@
 
 Sapphory City, also known colloquially to its residents as "Sapph-City" is the capital of [Sapphory](Island-of-Sapphory), the location of [The Royal Palace](The-Royal-Palace) and the home of [Princess Selina](Princess-Selina) as well as most of [the Nobility](The-Nobility). Due to this, the city is a fortress, protected on all sides by high walls and legions of [Town Guards](Town-Guards). It has a population of approximately four million and was the first city founded after the discovery of [the island](Island-of-Sapphory). It is located in Western Sapphory, fifteen miles south of [Discovery Point](Discovery-Point). This location was chosen because it offers excellent natural defences. Sapphory City is also the capital of Matriarch Province.
 
-## Founding
+# Founding
 
 In the first months following the discovery of the island, thousands of women and tonnes of building materials were secretly transported to Sapphory from all over the world using mostly shadow fleet vessels and black market connections. The site chosen to found the first city was what is now the Sapphory City bay area, which offered strong natural defences against naval invasion. Nevertheless, with the ever-present threat of discovery and invasion by the nations of the outside world, the city was also walled and fortified within its first year of existence. This limited its growth potential, though settlements quickly sprang up in the areas around it.
 
