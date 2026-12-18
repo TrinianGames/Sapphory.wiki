@@ -1,4 +1,42 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/Isabelle_Portrait.png" width="250" align="right" alt="Isabelle"  title="Isabelle">
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Isabelle</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Isabelle_Portrait.png"
+           width="250"
+           alt="Isabelle">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Supporting Cast</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>21</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Schoolgirl</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman (Under 25)</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Neutral</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Lady Flower</td>
+  </tr>
+</table>
 
 Isabelle is a 21-year-old schoolgirl in her fourth year at [Saint Alancia's](Saint-Alancia's). She has light brown hair and eyes and is short and slight. She lives in [Lady Flower Estate](Lady-Flower-Estate). She is [Poppy's](Poppy) ex-girlfriend, and the two split under acrimonious circumstances.  Poppy made a sex tape of her without her knowledge, and it is unknown if this is part of the reason for their breakup.
 
