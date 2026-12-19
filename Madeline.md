@@ -1,3 +1,43 @@
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Madeline</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Madeline_Portrait.png"
+           width="250"
+           alt="Madeline">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Tertiary Antagonist</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>26</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Djuna</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Scammer</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Legal Slave</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Not at School</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Red Light District</td>
+  </tr>
+</table>
+
 Madeline is a 26-year-old [Sapphorian](Homo-sapphorians) woman. She has red hair and green eyes and is of average height, weight and build. She is a [legal slave](Legal-Slavery) in [Sapphory City](Sapphory-City).
 
 ### Appearances in-game
