@@ -1,4 +1,42 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/Malia_Portrait.png" width="250" align="right" alt="Malia"  title="Malia">
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Malia</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/Malia_Portrait.png"
+           width="250"
+           alt="Malia">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Party Animal</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>22</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Schoolgirl</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman (Under 25)</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Popular Girl</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Honeypot Fields</td>
+  </tr>
+</table>
 
 Malia Mesami is a 22-year-old schoolgirl who attends [Saint Alancia's](Saint-Alancia's) where she is in [Miss Cuchucha's](Valerie-Cuchucha) fourth year class.  She is [Abbie's](Abbie) sister, and a member of the [Popular Girls](Popular-Girls).  She is short and stocky, but not overweight, a trait she gets from her progenitor mother [Janette](Janette), and has red hair and green eyes, which she has inherited from her natal mother [Carmella](Carmella).  She is exceptionally intelligent and quick-witted, which, along with her good looks all but assured her a place in the popular girls, but she has a soft spot for [Missy](Missy-(Character)) and is constantly saying how cute she is.
 
