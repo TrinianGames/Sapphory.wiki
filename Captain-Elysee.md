@@ -1,4 +1,42 @@
-<img src="https://github.com/TrinianGames/Sapphory/blob/main/AudreyElysee_Portrait.png" width="250" align="right" alt="Audrey Elysee">
+<table align="right" width="270">
+  <tr>
+    <th colspan="2" align="center">Audrey Elysee</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github.com/TrinianGames/Sapphory/blob/main/AudreyElysee_Portrait.png"
+           width="250"
+           alt="Audrey Elysee">
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2" align="center">Captain of the Guard</th>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>38</td>
+  </tr>
+  <tr>
+    <td><b>Birthplace</b></td>
+    <td>Sapphory City</td>
+  </tr>
+  <tr>
+    <td><b>Occupation</b></td>
+    <td>Guard Captain</td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td>Free woman</td>
+  </tr>
+  <tr>
+    <td><b>Alignment</b></td>
+    <td>Not at School</td>
+  </tr>
+  <tr>
+    <td><b>Lives in</b></td>
+    <td>Mount Pleasant</td>
+  </tr>
+</table>
 
 Audrey Elysee is a 38-year-old Sapphorian Woman and is Captain of the [Guard](Town-Guards) in [Sapphory City](Sapphory-City). This makes her one of the most trusted women outside of the Nobility, as she is charged with maintaining order in the capital. She reports directly to the Minister of Justice, a Noblewoman in the [Princess's](Princess-Selina) inner circle.
 
