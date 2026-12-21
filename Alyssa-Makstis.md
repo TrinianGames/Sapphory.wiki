@@ -1,4 +1,4 @@
-Captain Alyssa Makstis is a 46-year-old [Sapphorian](Homo-sapphorians) Woman and the current serving Captain of the [Fivaviana](Fivaviana) [Town Guard](Town-Guards). She has appeared in game, but her spite and face set are placeholder assets at the present time.
+Captain Alyssa Makstis is a 46-year-old [Sapphorian](Homo-sapphorians) Woman and the current serving Captain of the [Fivaviana](Fivaviana) [Town Guard](Town-Guards). She has appeared in game, but her sprite and face set are placeholder assets at the present time.
 
 Captain Makstis is a career guardswoman, joining at the age of 26 upon completion of her university studies. She rose through the ranks, finally catching the attention of [Governess Kisimi](Governess-Kisimi) and earning promotion to Captain after her predecessor's retirement.
 
