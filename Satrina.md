@@ -6,6 +6,7 @@ Satrina Tyree is a 46-year-old Sapphorian woman. She is an indicted illegal slav
 
 _This section contains major spoilers for the main storyline._
 
+<details>
 <summary>Reveal spoiler</summary>
 
 **Chapter Three: In Loco Parentis**
