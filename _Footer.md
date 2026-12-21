@@ -147,7 +147,8 @@ Fifth Year<br>
 [Mount Pleasant](Mount-Pleasant) | 
 [Kusankhana Hospital](Kusankhana-Hospital) | 
 [Fallulah Park](Fallulah-Park) | 
-[Sapphory City Docks](Sapphory-City-Docks)
+[Sapphory City Docks](Sapphory-City-Docks) | 
+[Iron Maiden Prison](Iron-Maiden-Correctional-Institution)
 
 ### [Fivaviana](Fivaviana)
 
