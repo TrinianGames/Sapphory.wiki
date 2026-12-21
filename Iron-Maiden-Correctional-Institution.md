@@ -1,0 +1,3 @@
+_This article is a stub.  It will be expanded in the future._
+
+Iron Maiden Correctional Institution is a maximum security prison located just outside [Sapphory City](Sapphory-City). It houses Matriarch Province's worst offenders and is feared and renowned for both its harsh regime and extremely tight security. It will be the setting of Chapter Seven and become and in-game visitable location once this quest is implemented.
