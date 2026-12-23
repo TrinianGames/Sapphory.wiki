@@ -96,3 +96,10 @@ Introduced Characters: Redhead slaver, blue-haired slaver, Slaver Boss.
 Added Quest: _Best Frenemies_
 
 Added Locations: Abandoned Shop, The Catacombs, Slaver Base II, The Great Hall.
+
+## 0.11 - Charity Begins at School.
+Release Dates: 7th December 2026 (Supporters) 23rd December 2026 (Public)
+
+Added Quest: _Charity Begins at School_
+
+Added Locations: The Great Hall (Coffee Morning and Auction versions)
